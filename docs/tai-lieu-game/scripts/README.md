@@ -75,3 +75,11 @@ Bốn dạng TFCard1–4, chuỗi magical girl 125 → chọn dạng → 127; X 
 Animation đã trở về chuyển động ban đầu: bốn lá bài, 48/32 frame cho 125/127; giữ mặt lưng bài mới không lộ hình nhân vật. Các thử nghiệm thêm bài, xoay riêng, xòe quạt và vòng sáu lá đã được bỏ. Xem phần **Khôi phục chuyển động ban đầu** của tài liệu biến hình ở trên.
 
 Phản hồi NPC theo biến hình (21/11/2026) dùng script chung trong slot 206, tự nhận diện NPC/hitbox, tiếp tục phản hồi khi còn biến hình và random không lặp; thoại thường trở lại sau hủy phép: xem phần **Phản hồi NPC** trong [tài liệu biến hình](transform-review-2026-11-20.md).
+
+Invaders có bảy event: Pháo hoa, Boss xoắn ốc, Mưa quỷ đỏ, Sóng, Vòng vây chém, Hố trọng lực và Boss phân thân. Mưa dùng rèm đạn có khe cho Shift; hố hút vật thể từ ngoài màn hình rồi hất ra. Boss xoắn ốc **Locktopus** có 500 HP, luôn nhận sát thương và dùng bốn kiểu đạn từ đầu; HP thấp tăng lượng và tốc độ. Boss phân thân **Anemate** cũng có 500 HP và bốn chiêu; qua các mốc 375/250/125 HP, phân thân ngẫu nhiên đông hơn, nhiều HP hơn, bay và bắn nhanh hơn. Tiêu diệt phân thân làm yếu phần tấn công tương ứng. Cả hai boss có thanh máu, tên và số HP ở sát đáy màn hình, cùng các vết vỡ trên sprite khi mất máu. Đạn đang bay được hoàn tất trước khi đổi pha. **Map069 E44** cho thử riêng cả bảy event hoặc chơi minigame đầy đủ, có X quay lại và khôi phục điểm cũ khi thoát. Không dùng director 12 đợt đã hủy. Xem [báo cáo rà lỗi](compatibility-audit.md) và [Test Hub](../production/test-hub.md).
+
+HUD arcade đã áp dụng: tim/nửa tim, ngôi sao bom, icon/cấp súng, vòng thời gian và hiệu ứng ngắn; bỏ các dải chữ thường trực. SE bắn mới 60–80 ms có giới hạn nhịp riêng với đạn. Xem phần **HUD arcade và SE sau khi duyệt thiết kế** trong cùng báo cáo.
+
+Buff Alien2 ngày 01/12: quỷ có cánh khép/mở cánh để cast phép, phát xung cam vàng; địch nhận buff có rune, ánh phép và vệt chuyển động cục bộ. Bỏ tint đỏ toàn màn hình, giữ nguyên hệ số 1,35 và gameplay. Dùng lại art gốc, không animate đạo cụ của event. Xem **animation buff của quỷ có cánh** trong cùng báo cáo.
+
+Game Over hiện toàn bộ art gốc, đã bỏ số đếm chuẩn bị trên HUD (01/12). Mưa cà phê và hố trọng lực vào thẳng gameplay, không có pha intro riêng (02/12). Đường đạn boss xoắn ốc mới chỉ được review, chưa sửa. Nguồn nghiên cứu Sparen giữ trong báo cáo.

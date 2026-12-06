@@ -27,7 +27,9 @@ end
 module Galv_SI
   SCORE_VAR=19;HIGH_SCORE_VAR=20;DSE=['dummy',80,100]
 end
-class Scene_Invaders;end
+class Scene_Invaders
+  def play_arcade_se(*args);end
+end
 module Input;Z=:Z;end
 source=File.read(File.join(__dir__,'../Scripts/Transform Form Selection.rb'),encoding:'UTF-8').gsub("\r\n","\n")
 eval(source[/^module TransformMagic\n.*?^end/m],TOPLEVEL_BINDING)

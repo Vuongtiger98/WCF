@@ -106,8 +106,8 @@ Ngày 15/11/2026, `Game_Map` (slot 31) được sửa để các truy vấn even
 
 | Slot | Script | Nguồn gốc | Công dụng |
 |---:|---|---|---|
-| 199 | BulletHell | Custom merged WCF; header không đủ để xác nhận toàn bộ nguồn nền | Invader mini game, wave/enemy/projectile và state chết/chơi lại |
-| 200 | Random Event Patch | Custom merged; header gọi “Galv Invader”, cần xác minh bản gốc | Bổ sung event ngẫu nhiên cho BulletHell, gravity well và gimmick |
+| 199 | BulletHell | Custom merged WCF; header không đủ để xác nhận toàn bộ nguồn nền | Invader mini game; hitbox/focus, hold fire/beam, bảo vệ sát thương, Zzzz, HUD, cleanup/retry; khóa nuke trong event. Alien2 cast bằng cánh và hiệu ứng buff cục bộ thay tint màn hình, giữ cơ chế tăng tốc 1,35 (01/12) |
+| 200 | Random Event Patch | Custom merged; bản gốc cần xác minh nguồn; WCF thêm boss phân thân 06/12 | Giữ các pattern cũ. Mưa quỷ đỏ theo rèm đạn có khe và quạt chẵn; hố sinh ngoài toàn màn hình rồi xoay/gom/hất ra. Boss alien0 có bốn chiêu, phân thân bị hạ làm yếu đợt đánh và đợi đạn bay hết trước khi đổi đợt. E44 thử đủ bảy event và bản đầy đủ, khôi phục điểm khi thoát. Chọn thường bằng túi tránh lặp |
 | 209 | Catto Petting Minigame | Project/custom; header không ghi cá nhân | Vuốt mèo; Variable kết quả 0 nghĩa là chưa ghi ra database |
 | 211 | Atlantis Shrimp Fishing | WCF/custom; header không ghi cá nhân | Câu tôm lấy cà phê Atlantis |
 | 213 | Atlantis Mirror Maze Chase | WCF/custom; header không ghi cá nhân | Manager mê cung/clone/choáng/bẫy, chase QTE và overlay quái vật/cutscene Atlantis |

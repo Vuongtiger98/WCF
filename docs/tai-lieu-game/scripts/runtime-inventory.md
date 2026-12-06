@@ -208,8 +208,8 @@ Snapshot đối chiếu trực tiếp `Data/Scripts.rvdata2`. Slot là chỉ s�
 | 196 | [Move the Menu](<../../../Scripts/Move the Menu.rb>) | Có mã | exact | `deac30decd8b` |
 | 197 | [Cutscene Group Chat](<../../../Scripts/Cutscene Group Chat.rb>) | Có mã | exact | `888f8ece463d` |
 | 198 | [Custom Menu](<../../../Scripts/Custom Menu.rb>) | Có mã | exact | `5755669bf259` |
-| 199 | [BulletHell](<../../../Scripts/BulletHell.rb>) | Có mã | line-endings-only | `5f046f2e6063` |
-| 200 | [Random Event Patch](<../../../Scripts/Random Event Patch.rb>) | Có mã | line-endings-only | `72e08c8015f5` |
+| 199 | [BulletHell](<../../../Scripts/BulletHell.rb>) | Có mã | exact | `03c876a5a30f` |
+| 200 | [Random Event Patch](<../../../Scripts/Random Event Patch.rb>) | Có mã | exact | `ebbb55139af2` |
 | 201 | [Easy Script Importer-Exporter  ](<../../../Scripts/Easy Script Importer-Exporter  .rb>) | Có mã | exact | `fb255a4fadff` |
 | 202 | [Galv's Cam Slide Control](<../../../Scripts/Galv's Cam Slide Control.rb>) | Comment/tài liệu | exact | `20defc298c45` |
 | 203 | [Pop Message](<../../../Scripts/Pop Message.rb>) | Có mã | exact | `d7a99a1660b7` |

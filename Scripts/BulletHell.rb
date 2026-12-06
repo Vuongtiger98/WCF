@@ -1,3 +1,4 @@
+# encoding: UTF-8
 #==============================================================================#
 #  Christmas Fiesta - Invader Mini Game (Merged Custom Version)
 #------------------------------------------------------------------------------#
@@ -16,7 +17,7 @@
 #  - All 5 enemy types can spawn from the start, with weighted early balance
 #  - Enemy gimmicks and special abilities by alien type
 #  - Powerups, bonus shields, nuke item, score, and high score support
-#  - Alien2 global speed aura with red screen tint feedback
+#  - Alien2 speed aura with wing casting and local buff feedback
 #  - Alien4 / Alien4S reflection state with reflected bullet graphic
 #
 #------------------------------------------------------------------------------#
@@ -26,17 +27,20 @@
 #      Move the ship (diagonal movement supported)
 #
 #  Z / Enter / Space
-#      Fire current weapon
+#      Hold to fire; Lv6 beam still toggles once per press
 #
 #  If using Penetrating Lazor Lv6:
 #      Press shoot once to turn beam ON
 #      Press shoot again to turn beam OFF
 #
-#  A
-#      Use held item (currently nuke)
-#
 #  X / Esc
+#      Use one held nuke
+#
+#  A
 #      Exit the mini game
+#
+#  Shift
+#      Focus: slow movement and a smaller hitbox
 #
 #------------------------------------------------------------------------------#
 #  PLAYER WEAPONS
@@ -63,11 +67,11 @@
 #      If shields are already full, adds bonus shields instead.
 #
 #  Zzzz
-#      Reduces current enemy spawn/shoot pressure by half.
-#      It does NOT fully reset the game anymore.
+#      Doubles normal spawn/shot intervals for 10 seconds.
+#      The countdown pauses during special-event preparation and combat.
 #
 #  Nuke
-#      Stored item. Press A to destroy all enemies currently on screen.
+#      Stored item. Press X to use; special-event rules remain event-specific.
 #
 #  Lazors
 #      Switches to Lazor weapon, or increases Lazor level if already equipped.
@@ -92,7 +96,7 @@
 #  Alien2
 #      Supports other enemies.
 #      While at least one alien2 is alive, other enemies move faster.
-#      The screen gets a slight red tint while this aura is active.
+#      Wing casting, magic pulses and local trails show the active buff.
 #
 #  Alien3
 #      Advanced enemy.
@@ -142,6 +146,12 @@ module Galv_SI
 
   PLAYER_SHIELDS = 10     # Base shield amount before game over
   MAX_SHOTS      = 15     # Max normal player projectiles on screen at once
+  DAMAGE_IFRAMES   = 45   # Shared damage protection, including event hazards
+  FIRE_INTERVAL    = 8    # Held-fire cadence; beam stays press-to-toggle
+  RELIEF_FRAMES    = 600  # 10 seconds of normal-wave pressure relief
+  RELIEF_INTERVAL_MULTIPLIER = 2.0
+  WEAPON_NAMES = ["Tia laser", "Cầu laser", "Tia xuyên"]
+
   MAX_GUN_LEVEL    = 6
   MAX_GUN_LEVEL_EX = MAX_GUN_LEVEL
   Max_Gun_Level    = MAX_GUN_LEVEL
@@ -151,7 +161,7 @@ module Galv_SI
 
   SHIP_SPEED       = 5    # Player move speed
   LAZOR_SPEED      = 5    # Standard player shot speed
-  PENETRATE_SPEED  = 4    # Moving penetrate shot speed before Lv6 beam mode
+  PENETRATE_SPEED  = 8    # Moving penetrate shot speed at levels 1-5; Lv6 beam is stationary
 
   LAZOR_DAMAGE     = 1    # Damage to player from enemy bullets / reflected shots
   COLLIDE_DAMAGE   = 1    # Damage to player from colliding with enemy
@@ -231,13 +241,17 @@ module Galv_SI
   BAD_PUP_SPEED       = 2     # Falling speed of alien1 bad item
 
   ALIEN2_AURA_MULT    = 1.35  # Speed multiplier applied while any alien2 is alive
-  AURA_TINT_OPACITY   = 40    # Red screen tint opacity during alien2 aura
+  BUFF_CAST_PERIOD   = 120   # Visual casting loop; does not delay the speed buff
 
   ORBIT_RADIUS        = 34    # Alien3 orbit bullet radius
   ORBIT_SPEED         = 0.06  # Alien3 orbit bullet rotation speed
   ORBIT_CONTACT_DMG   = 1     # Damage if player touches alien3 orbit bullet
 
   ALIEN4_SWAP_TIME    = 180   # Frames before alien4 swaps alien4 <-> alien4S
+  ALIEN1_MOTION       = [0,1,2,1,0,3]
+  ALIEN3_MOTION       = [0,1,2,1,0,3]
+  ALIEN4_MOTION       = [0,1,0,2,0,3]
+  ANIMATED_ALIEN_TYPES = [1,3,4]
 
   #--------------------------------------------------------------------------#
   # ENEMY SHOT PATTERNS
@@ -260,16 +274,16 @@ module Galv_SI
   #--------------------------------------------------------------------------#
 
   RESET_PUP           = 80    # Seconds between Zzzz powerup appearances
-  RESET_RATIO         = 0.5   # Zzzz now halves current pressure instead of full reset
+  RESET_RATIO         = 0.5   # Legacy addon compatibility; relief uses timed intervals
   POWERUP_CHANCE      = 994   # Lower = more frequent normal powerup spawn
 
   #--------------------------------------------------------------------------#
   # SOUND
   #--------------------------------------------------------------------------#
 
-  SE   = ["Attack2",60,150]    # Player Lazor
-  SE1  = ["Heal5",60,160]      # Player Lazor Ball
-  SE2  = ["Attack3",60,140]    # Player Penetrating Lazor / beam toggle
+  SE   = ["WCF_Invader_Shot",24,105]    # Player Lazor
+  SE1  = ["WCF_Invader_Ball",24,100]      # Player Lazor Ball
+  SE2  = ["WCF_Invader_Beam",22,100]    # Player Penetrating Lazor / beam toggle
   NSE  = ["Explosion3",80,100] # Nuke
 
   PSE  = ["Damage5",60,150]    # Player damaged
@@ -278,8 +292,8 @@ module Galv_SI
   BSE  = ["Down4",80,150]      # Bonus shield gain
   PUSE = ["Item1",80,150]      # Powerup obtained
 
-  ASE  = ["Attack2",80,110]    # Enemy shooting / reflect sound
-  DSE  = ["Fire3",40,150]      # Enemy destroyed
+  ASE  = ["WCF_Invader_Shot",14,90]    # Enemy shooting / reflect sound
+  DSE  = ["WCF_Invader_Hit",25,100]      # Enemy destroyed
 
   SOUND_TIMER = 5              # Prevents enemy shot sound spam
 
@@ -306,7 +320,262 @@ module Cache
   def self.space(filename)
     load_bitmap("Graphics/Invaders/", filename)
   end
+
+  # Bend the outer columns of the whole sprite so the wing roots stay joined.
+  # Frames borrow the existing art and remain owned by Cache.
+  def self.invader_demon_cast(index)
+    return space('alien2') if index==0
+    @cache ||= {}
+    key='WCF Invaders demon wings '+index.to_s
+    return @cache[key] if include?(key)
+    original=space('alien2');frame=Bitmap.new(original.width,original.height)
+    lift=[0,-2,-4,-6][index]
+    original.width.times do |x|
+      weight=if x<15
+        (15-x).to_f/15
+      elsif x>=35
+        (x-34).to_f/15
+      else
+        0.0
+      end
+      invader_copy_column(frame,original,x,(lift*weight).round)
+    end
+    @cache[key]=frame
+  end
+
+  # Alien0 pulses like a jellyfish. Only these four 50x50 bitmaps are built;
+  # live sprites swap cached frames without allocating a bitmap per update.
+  def self.invader_jelly_pulse(index)
+    return space('alien0') if index==0
+    @cache ||= {}
+    key='WCF Invaders alien0 pulse '+index.to_s
+    return @cache[key] if include?(key)
+    original=space('alien0');frame=Bitmap.new(original.width,original.height)
+    frame.blt(0,0,original,original.rect)
+
+    # The lower bell contracts, then relaxes past its resting width.
+    scale=[1.0,0.95,0.88,1.04][index]
+    frame.clear_rect(0,21,50,27)
+    50.times do |x|
+      source_x=(25+(x-25)/scale).round
+      source_x=[[source_x,0].max,49].min
+      frame.blt(x,21,original,Rect.new(source_x,21,1,27))
+    end
+
+    # Small side wings follow the bell, with a slight delay at the release.
+    wing_offset=[0,-1,-2,1][index]
+    frame.clear_rect(0,13,9,8)
+    frame.clear_rect(41,13,9,8)
+    frame.blt(0,13+wing_offset,original,Rect.new(0,13,9,8))
+    frame.blt(41,13+wing_offset,original,Rect.new(41,13,9,8))
+    @cache[key]=frame
+  end
+
+  def self.invader_copy_column(frame, original, x, shift)
+    source_y=shift<0 ? -shift : 0
+    target_y=shift>0 ? shift : 0
+    height=original.height-shift.abs
+    frame.blt(x,target_y,original,Rect.new(x,source_y,1,height)) if height>0
+  end
+
+  def self.invader_copy_row(frame, original, y, shift)
+    source_x=shift<0 ? -shift : 0
+    target_x=shift>0 ? shift : 0
+    width=original.width-shift.abs
+    frame.blt(target_x,y,original,Rect.new(source_x,y,width,1)) if width>0
+  end
+
+  # Three small pixel-art poses per species; index 0 is the original image.
+  # Alien4's shield uses its own source so the icon is never animated away.
+  def self.invader_motion(type, index, shield=false)
+    name = type==4 && shield ? 'alien4S' : 'alien'+type.to_s
+    return space(name) if index==0
+    @cache ||= {}
+    key='WCF Invaders motion '+name+' '+index.to_s
+    return @cache[key] if include?(key)
+    original=space(name);frame=Bitmap.new(original.width,original.height)
+    case type
+    when 1,3 # Shift whole pixel columns; the wing/tentacle roots stay joined.
+      amplitude=type==1 ? [0,-2,-4,2][index] : [0,-1,-3,2][index]
+      inner=type==1 ? 17 : 19
+      right=original.width-inner
+      original.width.times do |x|
+        weight=if x<inner
+          (inner-x).to_f/inner
+        elsif x>=right
+          (x-right+1).to_f/inner
+        else
+          0.0
+        end
+        invader_copy_column(frame,original,x,(amplitude*weight).round)
+      end
+    when 4 # A whole-row bend keeps ears, forelock and tail joined to the cat.
+      head=[0,-2,2,-1][index]
+      tail=[0,2,-2,3][index]
+      original.height.times do |y|
+        top=y<22 ? (22-y).to_f/22 : 0.0
+        bottom=y>35 ? (y-35).to_f/14 : 0.0
+        invader_copy_row(frame,original,y,(head*top+tail*bottom).round)
+      end
+    end
+    @cache[key]=frame
+  end
 end # module Cache
+
+# Visuals only: no movement, timers, HP, shot logic or buff stacking changes.
+# A sparse transparent canvas replaces the former full-screen red tint.
+class InvaderBuffEffects
+  def initialize(bitmap)
+    @bitmap=bitmap;@clock=0;@sources={};@targets={};@pulses=[];@particles=[]
+    @dirty=false
+    @amber=8.times.map{|i|Color.new(255,165,69,i*32)}
+    @gold=8.times.map{|i|Color.new(255,233,151,i*32)}
+    @shadow=8.times.map{|i|Color.new(89,36,76,i*32)}
+  end
+  def ink(alpha,gold=false)
+    (gold ? @gold : @amber)[[[alpha.to_i/32,0].max,7].min]
+  end
+  def diamond(x,y,alpha=180,size=2)
+    x=x.round;y=y.round;color=ink(alpha,true)
+    edge=@shadow[[[alpha.to_i/32,0].max,7].min]
+    @bitmap.fill_rect(x-size-1,y-1,size*2+3,3,edge)
+    @bitmap.fill_rect(x-1,y-size-1,3,size*2+3,edge)
+    @bitmap.fill_rect(x-size,y,size*2+1,1,color)
+    @bitmap.fill_rect(x,y-size,1,size*2+1,color)
+  end
+  def magic_dot(x,y,alpha)
+    x=x.round;y=y.round
+    @bitmap.fill_rect(x-1,y-1,4,4,@shadow[[[alpha.to_i/32,0].max,7].min])
+    @bitmap.fill_rect(x,y,2,2,ink(alpha))
+  end
+  def motes(x,y,count=5)
+    count.times do |i|
+      break if @particles.size>=64
+      angle=i*Math::PI*2/count
+      @particles<<[x,y,Math.cos(angle)*1.3,Math.sin(angle)*1.0-0.4,20]
+    end
+  end
+  def restore_source(enemy,data)
+    enemy.bitmap=data[:bitmap] unless enemy.disposed?
+  end
+  def clear
+    @sources.each{|enemy,data|restore_source(enemy,data)}
+    @sources.clear;@targets.clear;@pulses.clear;@particles.clear
+    @bitmap.clear if @dirty && !@bitmap.disposed?
+    @dirty=false
+  end
+  def dispose;clear;end
+  def update(enemies,active,disabled=false)
+    @clock+=1
+    if disabled
+      clear;return
+    end
+    # Event props can reuse alien2's art; they are not animated as casters.
+    live=enemies.select{|e|e && !e.disposed? && !(e.respond_to?(:event_enemy?) && e.event_enemy?)}
+    sources=live.select{|e|e.type==2 && e.y> -20 && e.y<Graphics.height+25}
+    @sources.keys.each do |enemy|
+      unless sources.include?(enemy)
+        data=@sources.delete(enemy);restore_source(enemy,data)
+        motes(data[:x],data[:y]) if active==false
+      end
+    end
+    if sources.empty? && @targets.empty? && @particles.empty? && @pulses.empty? && !active
+      @bitmap.clear if @dirty;@dirty=false;return
+    end
+    @bitmap.clear;@dirty=true
+    sources.each{|enemy|cast(enemy)}
+    @targets.keys.each do |enemy|
+      @targets.delete(enemy) unless live.include?(enemy)
+    end
+    live.each do |enemy|
+      next if enemy.type==2
+      if active && enemy.speed_mul>1.0
+        receive(enemy)
+      elsif @targets[enemy]
+        old=@targets.delete(enemy);motes(old[:x],old[:y],4)
+      end
+    end
+    draw_pulses;draw_particles
+  end
+  def cast(enemy)
+    data=@sources[enemy] ||= {:age=>0,:bitmap=>enemy.bitmap,:x=>enemy.x,:y=>enemy.y}
+    phase=data[:age]%Galv_SI::BUFF_CAST_PERIOD
+    frame=if phase<24
+      [0,1,2][phase/8]
+    elsif phase<48
+      [3,2,1,0,1,2][(phase-24)/4]
+    else
+      [1,0,0,1,2,1][(phase-48)/12]
+    end
+    enemy.bitmap=Cache.invader_demon_cast(frame)
+    x=enemy.x;y=enemy.y
+    if phase<30
+      12.times do |i|
+        angle=i*Math::PI/6+phase*0.04
+        magic_dot(x+Math.cos(angle)*20,y+24+Math.sin(angle)*5,190)
+      end
+      4.times do |i|
+        angle=i*Math::PI/2+phase*0.11;r=24-phase*0.45
+        diamond(x+Math.cos(angle)*r,y-17+Math.sin(angle)*r*0.5,100+phase*4,1)
+      end
+      diamond(x,y-18,220,phase>=18 ? 3 : 1)
+    end
+    @pulses<<[x,y,0] if phase==24 && @pulses.size<8
+    data[:age]+=1;data[:x]=x;data[:y]=y
+  end
+  def receive(enemy)
+    data=@targets[enemy] ||= {:age=>0,:history=>[],:x=>enemy.x,:y=>enemy.y}
+    # Two low-opacity afterimages follow actual motion, not a scripted path.
+    if @clock%4==0
+      data[:history]<<[enemy.x,enemy.y]
+      data[:history].shift while data[:history].size>3
+    end
+    data[:history].first(2).each_with_index do |position,i|
+      next if (position[0]-enemy.x).abs+(position[1]-enemy.y).abs<3
+      x=(position[0]-enemy.ox*enemy.zoom_x).round;y=(position[1]-enemy.oy*enemy.zoom_y).round
+      if enemy.zoom_x==1.0 && enemy.zoom_y==1.0
+        @bitmap.blt(x,y,enemy.bitmap,enemy.bitmap.rect,16+i*12)
+      else
+        @bitmap.stretch_blt(Rect.new(x,y,enemy.width.round,enemy.height.round),
+          enemy.bitmap,enemy.bitmap.rect,16+i*12)
+      end
+    end
+    if data[:age]<32
+      # A short upward rune on receiving the buff; no permanent HUD labels.
+      x=enemy.x.round;y=(enemy.y-enemy.height/2-4-data[:age]*0.25).round
+      color=ink(220-data[:age]*4,true)
+      edge=@shadow[[[color.alpha.to_i/32,0].max,7].min]
+      @bitmap.fill_rect(x-1,y-1,4,9,edge)
+      @bitmap.fill_rect(x-3,y+1,8,4,edge)
+      @bitmap.fill_rect(x,y,2,7,color)
+      @bitmap.fill_rect(x-2,y+2,2,2,color);@bitmap.fill_rect(x+2,y+2,2,2,color)
+    end
+    angle=(@clock+enemy.object_id%120)*0.05
+    diamond(enemy.x+Math.cos(angle)*(enemy.width/2+3),
+      enemy.y+Math.sin(angle)*(enemy.height/2+3),135,1)
+    data[:age]+=1;data[:x]=enemy.x;data[:y]=enemy.y
+  end
+  def draw_pulses
+    @pulses.each do |pulse|
+      x,y,age=pulse;r=28+age*2.1
+      32.times do |i|
+        angle=i*Math::PI/16
+        px=x+Math.cos(angle)*r;py=y+Math.sin(angle)*r*0.85
+        magic_dot(px,py,224-age*7)
+        diamond(px,py,224-age*7,2) if i%8==0
+      end
+      pulse[2]+=1
+    end
+    @pulses.reject!{|p|p[2]>=26}
+  end
+  def draw_particles
+    @particles.each do |p|
+      diamond(p[0],p[1],p[4]*10,1)
+      p[0]+=p[2];p[1]+=p[3];p[4]-=1
+    end
+    @particles.reject!{|p|p[4]<=0}
+  end
+end
 
 #-------------------------------------------------------------------------------
 #  SCENE
@@ -362,7 +631,7 @@ class Scene_Invaders < Scene_Base
   def create_backdrop
     @backdrop = Plane.new
     @backdrop.bitmap = Cache.space("backdrop")
-    @backdrop.z = -1
+    @backdrop.z = -2
     @flash = Sprite.new
     @flash.bitmap = Bitmap.new(Graphics.width,Graphics.height)
     @flash.bitmap.fill_rect(@flash.bitmap.rect,Color.new(255,255,255))
@@ -372,10 +641,6 @@ class Scene_Invaders < Scene_Base
 
   def create_sprites
     @player = Sprite_Player.new(@viewport1)
-    @item_held = Sprite.new
-    @item_held.x = Graphics.width / 4 + 40
-    @item_held.y = 15
-    @item_held.z = 100
   end
 
   def draw_item_held
@@ -386,8 +651,73 @@ class Scene_Invaders < Scene_Base
   end
 
   def create_stats
-    @score_window = Window_InvaderScore.new
+    @score_window = Window_InvaderScore.new(self)
     @score_window
+  end
+
+  # Shared timers tick once per scene update, regardless of the hazard source.
+  def update_shared_timers
+    return if @dead
+    @fire_cooldown -= 1 if @fire_cooldown.to_i > 0
+    @penetrate_fire_cooldown -= 1 if @penetrate_fire_cooldown.to_i > 0
+    @damage_cooldown -= 1 if @damage_cooldown.to_i > 0
+    if @player && !@player.disposed?
+      @player.opacity = @damage_cooldown.to_i > 0 && (@damage_cooldown / 5).even? ? 130 : 255
+    end
+    @pressure_relief_frames -= 1 if pressure_relief?
+  end
+
+  def play_arcade_se(group, sound)
+    @arcade_se_frames ||= {}
+    now=@game_time.to_i
+    interval={:player=>24,:enemy=>30,:kill=>15,:beam_off=>24}[group] || 24
+    previous=@arcade_se_frames[group]
+    return false if previous && now-previous<interval
+    @arcade_se_frames[group]=now
+    RPG::SE.new(*sound).play
+    true
+  end
+
+  def pressure_relief?
+    @pressure_relief_frames.to_i > 0 && !@event_preparing && !@event_active && !@dead
+  end
+
+  def invader_hud_state
+    earned = defined?(TransformMagic) && $game_map.map_id == 19 ? TransformMagic.unlocked?(:gamemerr) : nil
+    [ $game_variables[Galv_SI::SCORE_VAR], $game_variables[Galv_SI::HIGH_SCORE_VAR],
+      @player_shields, @bonus_shields, @gun_type, @guns, @nuke_count.to_i, !!@dead,
+      (@pressure_relief_frames.to_i / 60.0).ceil, !!(@event_preparing || @event_active),
+      ($galv_invader_reverse_controls_frames.to_i / 60.0).ceil, earned,
+      0, @pressure_relief_frames.to_i, @game_time.to_i,
+      respond_to?(:survival_event?) && survival_event?, invader_boss_hud_state ]
+  end
+
+  def invader_boss_hud_state
+    return nil unless @event_active && !@dead
+    role, name = case @event_type
+    when :clone_boss then [:clone_boss, 'Anemate']
+    when :spiral_fan_boss then [:event_spiral_boss, 'Locktopus']
+    when :bat_boss then [:bat_boss, 'Dơi con']
+    when :beanie_boss then [:beanie_boss, 'Beanie']
+    when :vierie_boss then [:vierie_boss, 'Vierie']
+    else return nil
+    end
+    boss = @enemies.find do |enemy|
+      enemy && !enemy.disposed? && enemy.respond_to?(:event_role) &&
+        enemy.event_role == role
+    end
+    if boss
+      mode = @event_type == :vierie_boss && @vierie_phase == :absorb ? :absorb : nil
+      [name, [boss.hp.to_i, 0].max, boss.mhp.to_i, mode]
+    end
+  end
+
+  def dispose_invader_sprite(sprite, owns_bitmap = false)
+    return unless sprite
+    if owns_bitmap && sprite.bitmap && !sprite.bitmap.disposed?
+      sprite.bitmap.dispose
+    end
+    sprite.dispose unless sprite.disposed?
   end
 
   def play_time
@@ -395,6 +725,7 @@ class Scene_Invaders < Scene_Base
   end
 
   def update
+    update_shared_timers
     update_flash
     @game_time += 1
     @reset_pup -= 1
@@ -454,14 +785,16 @@ class Scene_Invaders < Scene_Base
   end
 
   def update_player
-    @player.update
+    @player.update unless @dead
     update_player_actions
   end
 
   def init_game_over
     RPG::BGM.fade(10)
     @game_over = Sprite.new
-    @game_over.bitmap = Cache.space("game-over")
+    art = Cache.space("game-over")
+    # Display the complete original artwork; this scene owns its copy.
+    @game_over.bitmap = art.clone
     @game_over.opacity = 0
     @game_over.z = 500
   end
@@ -495,7 +828,7 @@ class Scene_Invaders < Scene_Base
   def player_shoot
     case @gun_type
     when 0  # Normal Lazers
-      RPG::SE.new(Galv_SI::SE[0],Galv_SI::SE[1],Galv_SI::SE[2]).play
+      play_arcade_se(:player, Galv_SI::SE)
       case @guns
       when 1
         @plazors << Sprite_Lazor.new(@viewport1,@player.x,@player.y)
@@ -517,7 +850,7 @@ class Scene_Invaders < Scene_Base
         }
       end
     when 1  # Lazor Ball
-      RPG::SE.new(Galv_SI::SE1[0],Galv_SI::SE1[1],Galv_SI::SE1[2]).play
+      play_arcade_se(:player, Galv_SI::SE1)
       case @guns
       when 1
         @plazors << Sprite_Lazor.new(@viewport1,@player.x,@player.y,1,0)
@@ -531,7 +864,7 @@ class Scene_Invaders < Scene_Base
         }
       end
     when 2  # Penetrating Lazor
-      RPG::SE.new(Galv_SI::SE2[0],Galv_SI::SE2[1],Galv_SI::SE2[2]).play
+      play_arcade_se(:player, Galv_SI::SE2)
       @plazors << Sprite_Lazor.new(@viewport1, @player.x, @player.y, 2, 0, @guns)
     end
   end
@@ -569,14 +902,20 @@ class Scene_Invaders < Scene_Base
       enemy.update
       if enemy_hit?(enemy) || @nukeall
         enemy.hp -= @nukeall ? enemy.mhp : 1
+        show_invader_boss_damage(enemy) if enemy.hp > 0 &&
+          enemy.respond_to?(:event_spiral_boss?) && enemy.event_spiral_boss?
         if enemy.hp <= 0
           destroy_enemy(enemy.mhp)
           @explodes << Sprite_Splosion.new(@viewport1,enemy.x,enemy.y)
           enemy.dispose
           @enemies[i] = nil
         else
-          RPG::SE.new(Galv_SI::PSE[0],Galv_SI::PSE[1],Galv_SI::PSE[2]).play
-          enemy.flash(Color.new(255,155,155),20)
+          if enemy.respond_to?(:event_spiral_boss?) && enemy.event_spiral_boss?
+            show_invader_boss_impact(enemy)
+          else
+            RPG::SE.new(Galv_SI::PSE[0],Galv_SI::PSE[1],Galv_SI::PSE[2]).play
+            enemy.flash(Color.new(255,155,155),20)
+          end
         end
       elsif player_hit?(enemy.x,enemy.y)
         destroy_enemy(enemy.mhp)
@@ -586,7 +925,7 @@ class Scene_Invaders < Scene_Base
         damage_player(Galv_SI::COLLIDE_DAMAGE)
       elsif rand(1000) > (Galv_SI::SHOOT_CHANCE - @shoot_difficulty)
         if @sound_timer >= Galv_SI::SOUND_TIMER
-          RPG::SE.new(Galv_SI::ASE[0],Galv_SI::ASE[1],Galv_SI::ASE[2]).play
+          play_arcade_se(:enemy, Galv_SI::ASE)
           @sound_timer = 0
         end
         enemy_shoot(enemy)
@@ -627,7 +966,7 @@ class Scene_Invaders < Scene_Base
       next if pup.nil?
       pup.update
       if enemy_hit?(pup,false) && Galv_SI::DESTROY_PUPS
-        RPG::SE.new(Galv_SI::DSE[0],Galv_SI::DSE[1],Galv_SI::DSE[2]).play
+        play_arcade_se(:kill, Galv_SI::DSE)
         @explodes << Sprite_Splosion.new(@viewport1,pup.x,pup.y)
         pup.dispose
         @pups[i] = nil
@@ -697,7 +1036,7 @@ class Scene_Invaders < Scene_Base
   end
 
   def destroy_enemy(score)
-    RPG::SE.new(Galv_SI::DSE[0],Galv_SI::DSE[1],Galv_SI::DSE[2]).play
+    play_arcade_se(:kill, Galv_SI::DSE)
     $game_variables[Galv_SI::SCORE_VAR] += score
     if $game_variables[Galv_SI::SCORE_VAR] > $game_variables[Galv_SI::HIGH_SCORE_VAR]
       $game_variables[Galv_SI::HIGH_SCORE_VAR] += score
@@ -717,13 +1056,15 @@ class Scene_Invaders < Scene_Base
   end
 
   def update_splosions
-    @explodes.each_with_index { |ex,i|
-      ex.update
-      if ex.finished?
-        ex.dispose
-        @explodes.delete_at(i)
+    @explodes.each_with_index do |explosion, index|
+      next unless explosion
+      explosion.update
+      if explosion.finished?
+        explosion.dispose
+        @explodes[index] = nil
       end
-    }
+    end
+    @explodes.compact!
   end
 
   def player_hit?(x,y)
@@ -971,7 +1312,12 @@ class Sprite_ELazor < Sprite
 
   def update(player_x, player_y)
     super()
+    old_x = self.x
+    old_y = self.y
     update_position(player_x, player_y)
+    dx = self.x - old_x
+    dy = self.y - old_y
+    self.angle = Math.atan2(dx, dy) * 180.0 / Math::PI if dx != 0 || dy != 0
   end
 
   def setup_lazor_image
@@ -1201,48 +1547,188 @@ end # Sprite_Powerup < Sprite
 #-------------------------------------------------------------------------------
 
 class Window_InvaderScore < Window_Base
-  def initialize
-    super(0, 0, Graphics.width, Graphics.height)
-    self.opacity = 0
-    refresh
+  def initialize(scene = nil)
+    @invader_scene=scene;@last_hud_state=nil;@hud_effect=0;@hud_kind=nil
+    @hud_icons={}
+    super(0,0,Graphics.width,Graphics.height)
+    self.opacity=0
+    self.z=600
+    make_hud_icons
+    refresh;update_hud
   end
-
-  def refresh(shields = Galv_SI::PLAYER_SHIELDS.to_f,bonus_shields = 0)
-    contents.clear
-    draw_score("Score: ", score, 4, 0, contents.width - 8, 2)
-    draw_score("Best: ", high_score, -(Graphics.width / 2) + 70, 0, contents.width - 8, 2)
-    draw_shields(shields, 4, 0)
-    draw_bonus_shields(bonus_shields)
+  def make_hud_icons
+    [['heart','powerup0',24],['star','item_nuke',19]].each do |key,file,size|
+      source=Cache.space(file)
+      icon=Bitmap.new(size,size)
+      if key=='star'
+        # item_nuke.png has a 19x19 star followed by transparent padding.
+        icon.blt(0,0,source,Rect.new(0,0,19,19))
+      else
+        icon.stretch_blt(icon.rect,source,source.rect)
+      end
+      dark=Bitmap.new(size,size)
+      blue=Bitmap.new(size,size)
+      size.times do |x|
+        size.times do |y|
+          alpha=icon.get_pixel(x,y).alpha
+          dark.set_pixel(x,y,Color.new(14,22,33,alpha))
+          blue.set_pixel(x,y,Color.new(88,201,255,alpha))
+        end
+      end
+      @hud_icons[key]=icon;@hud_icons[key+'_dark']=dark;@hud_icons[key+'_blue']=blue
+    end
   end
-
-  def draw_shields(shields, x, y, width = Graphics.width / 4)
-    draw_gauge(x, y, width, shields / Galv_SI::PLAYER_SHIELDS.to_f, text_color(1),
-    text_color(4))
-  end
-
-  def draw_bonus_shields(x,width = Graphics.width / 4)
-    w = width * x / Galv_SI::PLAYER_SHIELDS.to_f
-    rect = Rect.new(4, 0, w, 12)
-    contents.fill_rect(rect, text_color(1))
-  end
-
-  def score
-    $game_variables[Galv_SI::SCORE_VAR]
-  end
-  def high_score
-    $game_variables[Galv_SI::HIGH_SCORE_VAR]
-  end
-
-  def draw_score(value, unit, x, y, width, align)
-    cx = text_size(unit).width
-    draw_text(x, y, width - cx - 2, line_height, value, align)
-    draw_text(x, y, width, line_height, unit, align)
-  end
-
-  def open
-    refresh
+  def dispose
+    @hud_icons.each_value{|bitmap|bitmap.dispose unless bitmap.disposed?}
+    @hud_icons.clear
     super
   end
+  def refresh(shields=10,bonus=0)
+    @hud_shields=shields;@hud_bonus=bonus
+  end
+  def update
+    super
+    @hud_effect-=1 if @hud_effect>0
+    update_hud
+  end
+  def update_hud
+    values=@invader_scene ? @invader_scene.invader_hud_state :
+      [score,high_score,@hud_shields,@hud_bonus,0,1,0,false,0,false,0,nil,0,0,999]
+    if @previous_values
+      if values[2]!=@previous_values[2] || values[3]!=@previous_values[3]
+        @hud_kind=values[2]<@previous_values[2] || values[3]<@previous_values[3] ? :hurt : :heal
+        @hud_effect=20
+      elsif values[6]<@previous_values[6]
+        @hud_kind=:bomb;@hud_effect=24
+      elsif values[4,2]!=@previous_values[4,2]
+        @hud_kind=:gun;@hud_effect=20
+      elsif values[11] && !@previous_values[11]
+        @hud_kind=:card;@hud_effect=30
+      end
+    end
+    @previous_values=values.dup
+    elapsed=values[14].to_i
+    key=values[0,13]+[values[13].to_i/25,elapsed<180,
+      values[2].to_i<=2 ? elapsed/30 : 0,@hud_effect,values[16]]
+    return if key==@last_hud_state
+    @last_hud_state=key
+    draw_hud(values)
+  end
+  def icon(bitmap,x,y,w,h,opacity=255)
+    contents.stretch_blt(Rect.new(x,y,w,h),bitmap,bitmap.rect,opacity)
+  end
+  def heart_row(amount,y,blue=false)
+    5.times do |index|
+      fraction=[[amount/2.0-index,0].max,1].min
+      x=2+index*28;size=24
+      if @hud_effect>0 && index==[[amount/2,0].max,4].min
+        size=28 if @hud_kind==:heal
+        if @hud_kind==:hurt
+          x+=(@hud_effect%4<2 ? -2 : 2)
+        elsif @hud_kind==:heal
+          size+=(@hud_effect/5)%2*3
+        end
+      end
+      icon(@hud_icons['heart_dark'],x,y,size,size)
+      if fraction>0
+        source=@hud_icons[blue ? 'heart_blue' : 'heart']
+        width=(24*fraction).ceil
+        opacity=amount<=2 && !blue && @previous_values[14].to_i%60>=30 ? 165 : 255
+        contents.stretch_blt(Rect.new(x,y,(size*fraction).round,size),source,Rect.new(0,0,width,24),opacity)
+      end
+      if @hud_kind==:hurt && @hud_effect>0 && index==[amount/2,4].min
+        3.times{|n|contents.fill_rect(x+3+n*6,y+25+(20-@hud_effect)*(n+1)/2,2,3,Color.new(240,102,153,@hud_effect*12))}
+      end
+    end
+  end
+  def ring(x,y,progress,color)
+    20.times do |n|
+      angle=-Math::PI/2+n*Math::PI/10
+      contents.fill_rect((x+16*Math.cos(angle)).round,(y+16*Math.sin(angle)).round,3,3,
+        n<20*progress ? color : Color.new(25,45,65,100))
+    end
+  end
+  def draw_boss_health(data)
+    name,hp,maximum,mode=data
+    return if maximum <= 0
+    panel_x=28;panel_y=contents.height-54;panel_width=contents.width-56
+    contents.fill_rect(panel_x,panel_y,panel_width,52,Color.new(9,10,17,95))
+    contents.fill_rect(panel_x,panel_y,panel_width,1,Color.new(168,139,109,205))
+    contents.font.size=21;contents.font.bold=true
+    change_color(Color.new(241,229,211))
+    draw_text(panel_x+15,panel_y+3,300,25,name)
+    contents.font.size=18;contents.font.bold=false
+    change_color(Color.new(239,220,204))
+    draw_text(panel_x+panel_width-164,panel_y+3,148,25,"#{hp} / #{maximum}",2)
+    bar_x=panel_x+16;bar_y=panel_y+33;bar_width=panel_width-32
+    contents.fill_rect(bar_x,bar_y,bar_width,14,Color.new(125,102,87,225))
+    contents.fill_rect(bar_x+1,bar_y+1,bar_width-2,12,Color.new(33,20,26,240))
+    fill=([[hp,0].max,maximum].min.to_f/maximum*(bar_width-4)).round
+    if fill>0
+      base=mode==:absorb ? Color.new(40,106,180) : Color.new(155,39,50)
+      light=mode==:absorb ? Color.new(93,196,255) : Color.new(208,76,79)
+      contents.fill_rect(bar_x+2,bar_y+3,fill,8,base)
+      contents.fill_rect(bar_x+2,bar_y+3,fill,2,light)
+    end
+  end
+  def draw_hud(v)
+    current,best,hp,bonus,gun,level,bombs,dead,zzz,paused,reverse,earned=v
+    contents.clear
+    heart_row(hp,0)
+    heart_row(bonus,27,true) if bonus.to_i>0
+    bomb_y=bonus.to_i>0 ? 57 : 30
+    5.times do |n|
+      opacity=paused ? 65 : (n<bombs ? 255 : 145)
+      star=@hud_icons[n<bombs ? 'star' : 'star_dark']
+      contents.blt(5+n*25,bomb_y,star,star.rect,opacity)
+    end
+    if @hud_kind==:bomb && @hud_effect>0
+      contents.blt(5+bombs*25,bomb_y+24-@hud_effect,@hud_icons['star'],@hud_icons['star'].rect,@hud_effect*10)
+    end
+    contents.font.size=26;contents.font.bold=true
+    change_color(Color.new(255,239,190))
+    draw_text(contents.width/2-80,0,160,32,'%06d'%current,1)
+    contents.font.bold=false
+    unless earned.nil?
+      x=contents.width/2-55
+      contents.fill_rect(x,32,110,3,Color.new(30,45,65,110))
+      contents.fill_rect(x,32,([current,1000].min*110/1000).to_i,3,Color.new(232,183,75))
+      atlas=Cache.animation('TransformMagic',0)
+      contents.stretch_blt(Rect.new(x+122,1,17,26),atlas,Rect.new(39,393,114,174))
+      if @hud_kind==:card && @hud_effect>0
+        change_color(Color.new(255,226,132));contents.font.size=18
+        draw_text(x-10,42,150,24,'Nhận thẻ!',1)
+      end
+    end
+    weapon=Cache.space(['powerup1','powerup2','powerup4'][gun])
+    bump=@hud_kind==:gun && @hud_effect>0 ? 3 : 0
+    icon(weapon,contents.width-51-bump,0,26+bump*2,26+bump*2,v[15] ? 70 : 255)
+    6.times{|n|contents.fill_rect(contents.width-68+n*10,33,7,7,n<level ? Color.new(255,220,128) : Color.new(33,49,65,160))}
+    if zzz>0
+      icon(Cache.space('powerup999'),contents.width-47,64,22,22)
+      ring(contents.width-37,74,v[13].to_i/600.0,paused ? Color.new(160,170,185) : Color.new(65,170,174))
+    end
+    if reverse>0
+      icon(Cache.space('powerup_bad'),contents.width-47,108,22,22)
+      ring(contents.width-37,118,$galv_invader_reverse_controls_frames.to_i/180.0,Color.new(224,95,211))
+    end
+    contents.font.size=20
+    if dead
+      change_color(Color.new(58,38,67))
+      draw_text(0,contents.height-65,contents.width,26,"Kỷ lục: #{best}",1)
+      draw_text(0,contents.height-34,contents.width,26,'Z: Chơi lại     A: Thoát',1)
+    elsif v[16]
+      draw_boss_health(v[16])
+    elsif v[14].to_i<180
+      contents.font.size=16;change_color(Color.new(245,248,255))
+      hint=v[15] ? 'Di chuyển: Né đạn   Shift: Chậm   A: Thoát' :
+        (gun==2 && level>=6 ? 'Z: Bật/tắt tia   X: Bom   Shift: Chậm   A: Thoát' : 'Giữ Z: Bắn   X: Bom   Shift: Chậm   A: Thoát')
+      draw_text(0,contents.height-26,contents.width,26,hint,1)
+    end
+  end
+  def score;$game_variables[Galv_SI::SCORE_VAR];end
+  def high_score;$game_variables[Galv_SI::HIGH_SCORE_VAR];end
+  def open;refresh;update_hud;super;end
 end # Window_InvaderScore < Window_Base
 
 
@@ -1345,7 +1831,8 @@ class Sprite_Lazor < Sprite
         @hit_width = Galv_SI::TOGGLE_BEAM_WIDTH
         @hit_height = Graphics.height
         @penetrating = true
-        self.z = 150
+        # Keep the beam behind the ship while remaining above the backdrop.
+        self.z = -1
         return
       else
         self.oy = bitmap.height / 2
@@ -1476,12 +1963,22 @@ class Sprite_PatternBullet < Sprite
     self.y = y
     @vx = vx
     @vy = vy
+    @point_along_velocity = graphic == "elazor"
+    point_along_velocity if @point_along_velocity
+  end
+
+  def point_along_velocity
+    return if @vx == 0 && @vy == 0
+    # The bright tip of elazor.png is at the bottom. RGSS rotates positive
+    # angles counterclockwise, so a rightward shot needs +90 degrees.
+    self.angle = Math.atan2(@vx, @vy) * 180.0 / Math::PI
   end
 
   def update(player_x = nil, player_y = nil)
     super()
     self.x += @vx
     self.y += @vy
+    point_along_velocity if @point_along_velocity
   end
 end
 
@@ -1612,6 +2109,10 @@ class Sprite_Alien < Sprite
     shot
   end
 
+  def delay_next_shot(multiplier)
+    @shot_timer = (@shot_timer.to_i * multiplier).ceil
+  end
+
   def setup_pattern
     case @type
     when 0
@@ -1673,13 +2174,11 @@ class Sprite_Alien < Sprite
 
   def refresh_alien4_bitmap
     return unless @type == 4
-    cx = self.x
-    cy = self.y
-    self.bitmap = Cache.space(@shield_mode ? "alien4S" : "alien4")
+    image = Cache.invader_motion(4, @alien_animation_frame || 0, @shield_mode)
+    return if bitmap.equal?(image)
+    self.bitmap = image
     self.ox = bitmap.width / 2
     self.oy = bitmap.height / 2
-    self.x = cx
-    self.y = cy
   end
 
   def update
@@ -1688,10 +2187,60 @@ class Sprite_Alien < Sprite
     update_alien4_state if @type == 4
     update_move
     update_shot_logic
+    update_alien0_animation if @type == 0
+    update_invader_animation if Galv_SI::ANIMATED_ALIEN_TYPES.include?(@type)
+  end
+
+  def update_alien0_animation
+    return unless @type == 0
+    return if self.x < -50 || self.x > Graphics.width+50
+    return if self.y < -50 || self.y > Graphics.height+50
+    cycle=[0,1,2,1,0,3,0]
+    frame=cycle[((Graphics.frame_count+@id*4)/6)%cycle.size]
+    return if @alien0_frame == frame
+    self.bitmap=Cache.invader_jelly_pulse(frame)
+    @alien0_frame=frame
+  end
+
+  # Firework targets reuse alien2's art but are deliberately excluded from
+  # the buff system. Animate their wings without creating a buff source.
+  def update_event_alien2_animation
+    return unless @type == 2
+    return if self.x < -50 || self.x > Graphics.width+50
+    return if self.y < -50 || self.y > Graphics.height+50
+    cycle=[0,1,2,3,2,1]
+    frame=cycle[((Graphics.frame_count+@id*4)/8)%cycle.size]
+    image=Cache.invader_demon_cast(frame)
+    self.bitmap=image unless bitmap.equal?(image)
+  end
+
+  def update_invader_animation
+    return unless Galv_SI::ANIMATED_ALIEN_TYPES.include?(@type)
+    return if self.x < -50 || self.x > Graphics.width+50
+    return if self.y < -50 || self.y > Graphics.height+50
+    case @type
+    when 1 then cycle=Galv_SI::ALIEN1_MOTION;hold=5
+    when 3 then cycle=Galv_SI::ALIEN3_MOTION;hold=8
+    else        cycle=Galv_SI::ALIEN4_MOTION;hold=12
+    end
+    frame=cycle[((Graphics.frame_count+@id*4)/hold)%cycle.size]
+    image = if @type == 3 && @boss_damage_frames
+      @boss_damage_frames[frame]
+    else
+      Cache.invader_motion(@type, frame, @type == 4 && @shield_mode)
+    end
+    return if bitmap.equal?(image)
+    self.bitmap=image
+    @alien_animation_frame=frame
   end
 
   def current_speed
-    (@base_speed || 1.0) * (@speed_mul || 1.0)
+    speed=(@base_speed || 1.0) * (@speed_mul || 1.0)
+    return speed unless @type == 0 && !@mini
+    return speed if respond_to?(:event_enemy?) && event_enemy?
+    # A bell contraction gives a short push, followed by a slower drift.
+    phase=(Graphics.frame_count+@id*4)%42
+    speed*(1.0+Math.sin((phase-4)*Math::PI/21.0)*0.28)
   end
 
   def update_alien4_state
@@ -1889,12 +2438,14 @@ class Scene_Invaders < Scene_Base
   end
 
   def remove_toggle_beam
+    had_beam = toggle_beam_active?
     @plazors.each_with_index do |lazor, i|
       next unless lazor && lazor.beam?
       lazor.dispose
       @plazors[i] = nil
     end
     @plazors.compact!
+    play_arcade_se(:beam_off, ["WCF_Invader_Beam",16,90]) if had_beam && !@dead
   end
 
   def update_toggle_beam_position
@@ -1924,7 +2475,7 @@ class Scene_Invaders < Scene_Base
 
   def current_spawn_range
     t = invader_time_seconds
-    if t < 25
+    range = if t < 25
       [Galv_SI::START_SPAWN_MIN, Galv_SI::START_SPAWN_MAX]
     elsif t < 60
       [Galv_SI::MID_SPAWN_MIN, Galv_SI::MID_SPAWN_MAX]
@@ -1933,6 +2484,7 @@ class Scene_Invaders < Scene_Base
     else
       [Galv_SI::END_SPAWN_MIN, Galv_SI::END_SPAWN_MAX]
     end
+    pressure_relief? ? range.map { |frames| (frames * Galv_SI::RELIEF_INTERVAL_MULTIPLIER).ceil } : range
   end
 
   def alien_type
@@ -1988,10 +2540,15 @@ class Scene_Invaders < Scene_Base
     end
   end
 
+  def penetrate_screen_travel_frames
+    # Sprite_Lazor starts 20 px above the ship and is removed at y < -64.
+    ((@player.y - 20 + 64) / Galv_SI::PENETRATE_SPEED.to_f).ceil + 2
+  end
+
   def player_shoot
     case @gun_type
     when 0
-      RPG::SE.new(Galv_SI::SE[0], Galv_SI::SE[1], Galv_SI::SE[2]).play
+      play_arcade_se(:player, Galv_SI::SE)
       case @guns
       when 1
         @plazors << Sprite_Lazor.new(@viewport1, @player.x, @player.y)
@@ -2007,7 +2564,7 @@ class Scene_Invaders < Scene_Base
         6.times { |i| @plazors << Sprite_Lazor.new(@viewport1, @player.x - 37 + i * 15, @player.y) }
       end
     when 1
-      RPG::SE.new(Galv_SI::SE1[0], Galv_SI::SE1[1], Galv_SI::SE1[2]).play
+      play_arcade_se(:player, Galv_SI::SE1)
       case @guns
       when 1
         @plazors << Sprite_Lazor.new(@viewport1, @player.x, @player.y, 1, 0, 1)
@@ -2019,10 +2576,11 @@ class Scene_Invaders < Scene_Base
         5.times { |i| @plazors << Sprite_Lazor.new(@viewport1, @player.x, @player.y, 1, i, 6) }
       end
     when 2
-      RPG::SE.new(Galv_SI::SE2[0], Galv_SI::SE2[1], Galv_SI::SE2[2]).play
+      play_arcade_se(:player, Galv_SI::SE2)
       level = @guns >= 6 ? 6 : @guns
       y = @guns >= 6 ? beam_fire_y : @player.y
       @plazors << Sprite_Lazor.new(@viewport1, @player.x, y, 2, 0, level)
+      @penetrate_fire_cooldown = penetrate_screen_travel_frames if level < 6
     end
   end
 
@@ -2057,7 +2615,7 @@ class Scene_Invaders < Scene_Base
     shot_type ||= enemy.consume_shot_request
     return if shot_type.nil?
     if @sound_timer >= Galv_SI::SOUND_TIMER
-      RPG::SE.new(Galv_SI::ASE[0],Galv_SI::ASE[1],Galv_SI::ASE[2]).play
+      play_arcade_se(:enemy, Galv_SI::ASE)
       @sound_timer = 0
     end
     case shot_type
@@ -2143,7 +2701,7 @@ class Scene_Invaders < Scene_Base
       if pup.y > Graphics.height + 20
         pup.dispose
         @bad_pups[i] = nil
-      elsif enemy_hit?(pup, false) && Galv_SI::DESTROY_PUPS
+      elsif Galv_SI::DESTROY_PUPS && enemy_hit?(pup, false)
         pup.dispose
         @bad_pups[i] = nil
       elsif player_hit?(pup.x, pup.y)
@@ -2189,19 +2747,30 @@ class Scene_Invaders < Scene_Base
 
       if enemy_hit?(enemy) || @nukeall
         enemy.hp -= @nukeall ? enemy.mhp : 1
+        show_invader_boss_damage(enemy) if enemy.hp > 0 &&
+          enemy.respond_to?(:event_spiral_boss?) && enemy.event_spiral_boss?
         if enemy.hp <= 0
           handle_enemy_death(enemy)
           enemy.dispose
           @enemies[i] = nil
         else
-          RPG::SE.new(Galv_SI::PSE[0],Galv_SI::PSE[1],Galv_SI::PSE[2]).play
-          enemy.flash(Color.new(255,155,155),20)
+          if enemy.respond_to?(:event_spiral_boss?) && enemy.event_spiral_boss?
+            show_invader_boss_impact(enemy)
+          else
+            RPG::SE.new(Galv_SI::PSE[0],Galv_SI::PSE[1],Galv_SI::PSE[2]).play
+            enemy.flash(Color.new(255,155,155),20)
+          end
         end
       elsif player_hit?(enemy.x, enemy.y)
-        handle_enemy_death(enemy)
-        enemy.dispose
-        @enemies[i] = nil
-        damage_player(Galv_SI::COLLIDE_DAMAGE)
+        if enemy.respond_to?(:event_spiral_boss?) && enemy.event_spiral_boss?
+          # Ramming the boss hurts the ship, but cannot defeat it.
+          push_player_from_invader_boss(enemy) if damage_player(Galv_SI::COLLIDE_DAMAGE)
+        else
+          handle_enemy_death(enemy)
+          enemy.dispose
+          @enemies[i] = nil
+          damage_player(Galv_SI::COLLIDE_DAMAGE)
+        end
       else
         shot_type = enemy.consume_shot_request
         enemy_shoot(enemy, shot_type) if shot_type
@@ -2215,6 +2784,15 @@ class Scene_Invaders < Scene_Base
     end
     @enemies.compact!
     @nukeall = false
+  end
+
+  def push_player_from_invader_boss(enemy)
+    dx=@player.hitbox_x-enemy.x;dy=@player.hitbox_y-enemy.y
+    dx=0;dy=1 if dx==0 && dy==0
+    distance=Math.hypot(dx,dy)
+    @player.x+=dx/distance*32;@player.y+=dy/distance*32
+    @player.x=[[@player.x,@player.width/2].max,Graphics.width-@player.width/2].min
+    @player.y=[[@player.y,@player.height].max,Graphics.height].min
   end
 
   def handle_enemy_death(enemy)
@@ -2241,26 +2819,31 @@ class Scene_Invaders < Scene_Base
   def update_pups
     if @reset_pup <= 0
       @pups << Sprite_Powerup.new(@viewport1, @pups_count, 999)
+      @pups_count += 1
       @reset_pup = (Galv_SI::RESET_PUP + @enemy_wave) * 60
     end
     if rand(1000) > Galv_SI::POWERUP_CHANCE && !@dead
       @pups << Sprite_Powerup.new(@viewport1, @pups_count, rand(5))
       @pups_count += 1
     end
-    @pups.each_with_index do |pup, i|
-      next if pup.nil?
+    @pups.each_with_index do |pup, index|
+      next unless pup
       pup.update
-      if enemy_hit?(pup, false) && Galv_SI::DESTROY_PUPS
-        RPG::SE.new(Galv_SI::DSE[0],Galv_SI::DSE[1],Galv_SI::DSE[2]).play
+      if pup.y - pup.height / 2.0 > Graphics.height
+        pup.dispose
+        @pups[index] = nil
+      elsif Galv_SI::DESTROY_PUPS && enemy_hit?(pup, false)
+        play_arcade_se(:kill, Galv_SI::DSE)
         @explodes << Sprite_Splosion.new(@viewport1, pup.x, pup.y)
         pup.dispose
-        @pups[i] = nil
+        @pups[index] = nil
       elsif player_hit?(pup.x, pup.y)
         do_powerup(pup.type)
         pup.dispose
-        @pups[i] = nil
+        @pups[index] = nil
       end
     end
+    @pups.compact!
   end
 
   def do_powerup(type)
@@ -2315,19 +2898,17 @@ class Scene_Invaders < Scene_Base
 
   def damage_player(amount)
     remove_toggle_beam if toggle_beam_active?
-    RPG::SE.new(Galv_SI::PSE[0],Galv_SI::PSE[1],Galv_SI::PSE[2]).play
+    RPG::SE.new(*Galv_SI::PSE).play
     @player.flash(Color.new(255,155,155),20)
-    if @bonus_shields > 0
-      @bonus_shields = [@bonus_shields - amount, 0].max
-    else
-      @player_shields -= amount
-    end
+    absorbed = [@bonus_shields, amount].min
+    @bonus_shields -= absorbed
+    @player_shields = [@player_shields - (amount - absorbed), 0].max
     @score_window.refresh(@player_shields.to_f, @bonus_shields)
     destroy_player if @player_shields <= 0
   end
 
   def destroy_enemy(score)
-    RPG::SE.new(Galv_SI::DSE[0],Galv_SI::DSE[1],Galv_SI::DSE[2]).play
+    play_arcade_se(:kill, Galv_SI::DSE)
     $game_variables[Galv_SI::SCORE_VAR] += score
     if $game_variables[Galv_SI::SCORE_VAR] > $game_variables[Galv_SI::HIGH_SCORE_VAR]
       $game_variables[Galv_SI::HIGH_SCORE_VAR] = $game_variables[Galv_SI::SCORE_VAR]
@@ -2381,44 +2962,32 @@ class Scene_Invaders < Scene_Base
     return if @aura_overlay
     @aura_overlay = Sprite.new
     @aura_overlay.bitmap = Bitmap.new(Graphics.width, Graphics.height)
-    @aura_overlay.bitmap.fill_rect(0, 0, Graphics.width, Graphics.height, Color.new(255, 0, 0))
-    @aura_overlay.opacity = 0
-    @aura_overlay.z = 999
+    @aura_overlay.opacity = 255
+    @aura_overlay.z = 0
+    @buff_effects=InvaderBuffEffects.new(@aura_overlay.bitmap)
   end
 
   def update_aura_overlay
     return unless @aura_overlay
-    target = alien2_alive? ? Galv_SI::AURA_TINT_OPACITY : 0
-    if @aura_overlay.opacity < target
-      @aura_overlay.opacity = [@aura_overlay.opacity + 4, target].min
-    elsif @aura_overlay.opacity > target
-      @aura_overlay.opacity = [@aura_overlay.opacity - 4, target].max
-    end
+    @aura_overlay.opacity=255
+    @buff_effects.update(@enemies,alien2_alive?,@dead || @event_preparing || @event_active)
   end
 
   def dispose_graphics
-    if @aura_overlay
-      @aura_overlay.bitmap.dispose if @aura_overlay.bitmap && !@aura_overlay.bitmap.disposed?
-      @aura_overlay.dispose unless @aura_overlay.disposed?
-      @aura_overlay = nil
+    @buff_effects.dispose if @buff_effects
+    @buff_effects=nil
+    [@plazors, @elazors, @enemies, @explodes, @pups, @bad_pups, @orbit_bullets].each do |array|
+      dispose_sprite_array(array)
     end
-    @item_held.bitmap.dispose if @item_held.bitmap
-    @plazors.each { |object| object.dispose if object }
-    @elazors.each { |object| object.dispose if object }
-    @enemies.each { |object| object.dispose if object }
-    @explodes.each { |object| object.dispose if object }
-    @pups.each { |object| object.dispose if object }
-    @bad_pups.each { |object| object.dispose if object } if @bad_pups
-    @orbit_bullets.each { |object| object.dispose if object } if @orbit_bullets
-    @backdrop.bitmap.dispose
-    @backdrop.dispose
-    @player.bitmap.dispose
-    @player.dispose
-    if @game_over
-      @game_over.bitmap.dispose
-      @game_over.dispose
-    end
-    @score_window.dispose
+    dispose_invader_sprite(@flash, true)
+    dispose_invader_sprite(@aura_overlay, true)
+    dispose_invader_sprite(@item_held, true)
+    # Cache bitmaps are borrowed; only the sprites/plane belong to this scene.
+    dispose_invader_sprite(@backdrop)
+    dispose_invader_sprite(@player)
+    dispose_invader_sprite(@game_over, true)
+    @score_window.dispose if @score_window && !@score_window.disposed?
+    @flash = @aura_overlay = @item_held = @backdrop = @player = @game_over = @score_window = nil
   end
 end
 
@@ -2485,20 +3054,30 @@ class Scene_Invaders < Scene_Base
 
       if enemy_hit?(enemy) || @nukeall
         enemy.hp -= @nukeall ? enemy.mhp : 1
+        show_invader_boss_damage(enemy) if enemy.hp > 0 &&
+          enemy.respond_to?(:event_spiral_boss?) && enemy.event_spiral_boss?
         if enemy.hp <= 0
           handle_enemy_death(enemy)
           enemy.dispose
           @enemies[i] = nil
         else
-          RPG::SE.new(Galv_SI::PSE[0],Galv_SI::PSE[1],Galv_SI::PSE[2]).play
-          enemy.flash(Color.new(255,155,155),20)
+          if enemy.respond_to?(:event_spiral_boss?) && enemy.event_spiral_boss?
+            show_invader_boss_impact(enemy)
+          else
+            RPG::SE.new(Galv_SI::PSE[0],Galv_SI::PSE[1],Galv_SI::PSE[2]).play
+            enemy.flash(Color.new(255,155,155),20)
+          end
         end
 
       elsif player_hit?(enemy.x, enemy.y)
-        handle_enemy_death(enemy)
-        enemy.dispose
-        @enemies[i] = nil
-        damage_player(Galv_SI::COLLIDE_DAMAGE)
+        if enemy.respond_to?(:event_spiral_boss?) && enemy.event_spiral_boss?
+          push_player_from_invader_boss(enemy) if damage_player(Galv_SI::COLLIDE_DAMAGE)
+        else
+          handle_enemy_death(enemy)
+          enemy.dispose
+          @enemies[i] = nil
+          damage_player(Galv_SI::COLLIDE_DAMAGE)
+        end
 
       else
         shot_type = enemy.consume_shot_request
@@ -2524,9 +3103,10 @@ class Scene_Invaders < Scene_Base
     return if @dead
     shot_type ||= enemy.consume_shot_request
     return if shot_type.nil?
+    enemy.delay_next_shot(Galv_SI::RELIEF_INTERVAL_MULTIPLIER) if pressure_relief?
 
     if @sound_timer >= Galv_SI::SOUND_TIMER
-      RPG::SE.new(Galv_SI::ASE[0],Galv_SI::ASE[1],Galv_SI::ASE[2]).play
+      play_arcade_se(:enemy, Galv_SI::ASE)
       @sound_timer = 0
     end
 
@@ -2674,6 +3254,9 @@ class Sprite_Player < Sprite
 
   def update_focus_dot
     return unless @focus_dot
+    # Events may raise the ship above their effects after this sprite is made.
+    # Keep the focus marker attached to the ship's actual draw layer.
+    @focus_dot.z = self.z + 5
     if focus_mode?
       cw = @focus_dot.bitmap.width / 3
       @focus_dot.src_rect.set((@cell || 1) * cw, 0, cw, @focus_dot.bitmap.height)
@@ -2692,7 +3275,7 @@ class Sprite_Player < Sprite
   end
 
   def hitbox_y
-    self.y - self.height / 2
+    self.y - self.height / 2.0
   end
 
   def update_position
@@ -2726,7 +3309,7 @@ class Sprite_Player < Sprite
     self.x += dx
     self.y += dy
     self.x = [[self.x, width / 2].max, Graphics.width - width / 2].min
-    self.y = [[self.y, height / 2].max, Graphics.height - height / 2].min
+    self.y = [[self.y, height].max, Graphics.height].min
   end
 end
 
@@ -2740,8 +3323,14 @@ class Scene_Invaders < Scene_Base
   alias danmaku_patch_init_variables init_variables
   def init_variables
     danmaku_patch_init_variables
+    @arcade_se_frames = {}
     @nuke_count = 0
     @item = nil
+    @damage_cooldown = 0
+    @fire_cooldown = 0
+    @penetrate_fire_cooldown = 0
+    @pressure_relief_frames = 0
+    @death_in_progress = false
   end
 
   #--------------------------------------------------------------------------
@@ -2760,43 +3349,23 @@ class Scene_Invaders < Scene_Base
   #--------------------------------------------------------------------------
   def player_hit?(x, y)
     return false unless @player
-    if @player.respond_to?(:focus_mode?) && @player.focus_mode?
-      hx = @player.hitbox_x
-      hy = @player.hitbox_y
-      r = Galv_SI::FOCUS_HITBOX_RADIUS
-      return x.between?(hx - r, hx + r) && y.between?(hy - r, hy + r)
+    hx = @player.hitbox_x
+    hy = @player.hitbox_y
+    if @player.focus_mode?
+      half_w = half_h = Galv_SI::FOCUS_HITBOX_RADIUS
     else
-      return x.between?(@player.x - player_width / 6, @player.x + player_width / 6) &&
-             y.between?(@player.y - player_height / 2, @player.y + player_height / 2)
+      half_w = player_width / 6.0
+      half_h = player_height / 2.0
     end
+    x.between?(hx - half_w, hx + half_w) && y.between?(hy - half_h, hy + half_h)
   end
 
   #--------------------------------------------------------------------------
   # Draw nuke count
   #--------------------------------------------------------------------------
   def draw_item_held
-    return unless @item_held
-
-    if @item_held.bitmap && !@item_held.bitmap.disposed?
-      @item_held.bitmap.dispose
-    end
-
-    if @nuke_count.to_i <= 0
-      @item = nil
-      @item_held.opacity = 0
-      return
-    end
-
-    @item = "nuke"
-    icon = Cache.space("item_nuke")
-    bw = icon.width + 28
-    bh = [icon.height, 24].max
-    bmp = Bitmap.new(bw, bh)
-    bmp.blt(0, 0, icon, icon.rect)
-    bmp.font.size = 20
-    bmp.draw_text(icon.width - 2, 0, 28, bh, @nuke_count.to_s, 1)
-    @item_held.bitmap = bmp
-    @item_held.opacity = 255
+    @item = @nuke_count.to_i > 0 ? "nuke" : nil
+    @score_window.refresh(@player_shields.to_f, @bonus_shields) if @score_window
   end
 
   #--------------------------------------------------------------------------
@@ -2819,6 +3388,7 @@ class Scene_Invaders < Scene_Base
   #--------------------------------------------------------------------------
   def use_nuke
     return if @dead
+    return if @event_preparing || @event_active
     return if @nuke_count.to_i <= 0
 
     @nukeall = true
@@ -2840,26 +3410,25 @@ class Scene_Invaders < Scene_Base
   #--------------------------------------------------------------------------
   def update_player_actions
     $galv_invader_reverse_controls_frames -= 1 if $galv_invader_reverse_controls_frames.to_i > 0
-
-    if Input.trigger?(:C) && !@dead
-      if @gun_type == 2 && @guns >= 6
-        if toggle_beam_active?
-          remove_toggle_beam
-        else
-          player_shoot
-        end
-      else
-        return if Galv_SI::MAX_SHOTS * @guns <= @plazors.count
-        player_shoot
-      end
-    end
-
-    if Input.trigger?(:B)
-      use_nuke
-    end
-
     if Input.trigger?(:X)
       SceneManager.goto(Scene_Map)
+      return
+    end
+    return if @dead
+    use_nuke if Input.trigger?(:B)
+    if @gun_type == 2 && @guns >= 6
+      if Input.trigger?(:C)
+        toggle_beam_active? ? remove_toggle_beam : player_shoot
+      end
+    elsif Input.press?(:C) && @fire_cooldown.to_i <= 0
+      if @gun_type == 2 && @guns < 6
+        return if @penetrate_fire_cooldown.to_i > 0
+        return if @plazors.any? { |shot| shot && shot.type == 2 && !shot.beam? }
+      end
+      if @plazors.count < Galv_SI::MAX_SHOTS * @guns
+        player_shoot
+        @fire_cooldown = Galv_SI::FIRE_INTERVAL
+      end
     end
   end
 
@@ -2914,12 +3483,13 @@ class Scene_Invaders < Scene_Base
 
     when 999
       RPG::SE.new(Galv_SI::PUSE[0],Galv_SI::PUSE[1],Galv_SI::PUSE[2]).play
-      @difficulty *= Galv_SI::RESET_RATIO
-      @shoot_difficulty *= Galv_SI::RESET_RATIO if @shoot_difficulty
-
+      @pressure_relief_frames = Galv_SI::RELIEF_FRAMES
       min_t, max_t = current_spawn_range
-      slower_spawn = max_t + rand(max_t - min_t + 1)
-      @spawn_timer = [@spawn_timer, slower_spawn].max
+      unless pressure_relief?
+        min_t = (min_t * Galv_SI::RELIEF_INTERVAL_MULTIPLIER).ceil
+        max_t = (max_t * Galv_SI::RELIEF_INTERVAL_MULTIPLIER).ceil
+      end
+      @spawn_timer = [@spawn_timer, min_t + rand(max_t - min_t + 1)].max
       @enemy_wave += 1
     end
   end
@@ -2941,8 +3511,11 @@ class Scene_Invaders < Scene_Base
 
   alias wcf_bullethell_damage_player damage_player
   def damage_player(amount)
-    return if @dead || @death_in_progress
+    amount = amount.to_i
+    return false if amount <= 0 || @dead || @death_in_progress || @damage_cooldown.to_i > 0
     wcf_bullethell_damage_player(amount)
+    @damage_cooldown = Galv_SI::DAMAGE_IFRAMES unless @dead
+    true
   end
 
   alias wcf_bullethell_player_hit player_hit?
