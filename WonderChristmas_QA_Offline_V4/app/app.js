@@ -5,10 +5,20 @@
   const OVERRIDES = window.WCF_FRAMES || {};
   const FACES = window.WCF_FACES || [];
   const DIALOGUES = window.WCF_DIALOGUE_DATA || { items: [], stats: {} };
+  const HAS_SCOPE = Boolean(window.WCF_SCOPE);
+  const SCOPE = window.WCF_SCOPE || { ids: {}, frames: {}, retest: [], positionMap: {} };
+  const RETEST_FRAMES = new Set(SCOPE.retest || []);
+  const scopedItems = (type, items) => {
+    if (!HAS_SCOPE) return items;
+    const ids = new Set(SCOPE.ids?.[type] || []);
+    return items.filter(item => ids.has(item.id));
+  };
   const DIALOGUES_BY_MAP = DIALOGUES.items.reduce((result, item) => {
     if (item.mapId != null) (result[String(item.mapId)] ||= []).push(...(item.frames || []));
     return result;
   }, {});
+  // Preserve V3 browser progress when the browser shares local file storage.
+  // A different file origin still needs an exported result.json import.
   const STORAGE_KEY = 'wcf_qa_offline_v3';
   const OLD_STORAGE_KEY = 'wcf_qa_offline_v2';
   const UPDATE_BACKUP_PREFIX = 'wcf_qa_offline_backup_before_content_v';
@@ -18,8 +28,13 @@
     '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
   }[char]));
   const now = () => new Date().toISOString();
-  const types = { route: D.routes, scene: D.scenes, map: D.maps, minigame: D.minigames, dialogue: DIALOGUES.items };
-  const typeLabel = { route: 'Route', scene: 'Scene', map: 'Map tương tác', minigame: 'Minigame', dialogue: 'Toàn bộ thoại' };
+  const types = {
+    route: scopedItems('route', D.routes), scene: scopedItems('scene', D.scenes),
+    map: scopedItems('map', D.maps), minigame: scopedItems('minigame', D.minigames),
+    dialogue: scopedItems('dialogue', DIALOGUES.items)
+  };
+  const frameCache = new Map();
+  const typeLabel = { route: 'Route', scene: 'Scene', map: 'Map tương tác', minigame: 'Minigame', dialogue: 'Thoại cần test' };
   const statusLabels = {
     untested: 'Chưa test', testing: 'Đang test', pass: 'Hoàn tất', bug: 'Có báo cáo'
   };
@@ -58,9 +73,17 @@
   }
 
   function normalizeState(value) {
+    const previousVersion = Number(value.contentVersion || 2);
+    const positions = { ...(value.positions || {}) };
+    if (previousVersion < D.meta.version) {
+      Object.entries(positions).forEach(([key, index]) => {
+        const mapping = SCOPE.positionMap?.[key];
+        if (mapping?.length) positions[key] = mapping[Math.max(0, Math.min(Number(index) || 0, mapping.length - 1))];
+      });
+    }
     return {
       ...blankState(), ...value, version: 3, contentVersion: D.meta.version,
-      frames: value.frames || {}, positions: value.positions || {},
+      frames: value.frames || {}, positions,
       issues: value.issues || [], proposals: value.proposals || []
     };
   }
@@ -119,7 +142,15 @@
   }
 
   function itemFrames(type, item) {
-    if (Array.isArray(item.frames) && item.frames.length) return item.frames;
+    const key = itemKey(type, item);
+    if (frameCache.has(key)) return frameCache.get(key);
+    const active = HAS_SCOPE ? new Set(SCOPE.frames[key] || []) : null;
+    const inScope = frame => !active || active.has(frame.id);
+    if (Array.isArray(item.frames) && item.frames.length) {
+      const frames = item.frames.filter(inScope);
+      frameCache.set(key, frames);
+      return frames;
+    }
     const override = OVERRIDES[itemKey(type, item)];
     const setup = {
       id: 'setup', kind: 'description', title: 'Đi tới điểm bắt đầu',
@@ -136,16 +167,25 @@
       };
     });
     const baseFrames = override?.length ? [...override] : [setup, ...checks];
-    if (type !== 'map' && type !== 'scene') return baseFrames;
+    if ((type !== 'map' && type !== 'scene') || !item.includeMapDialogues) {
+      const frames = baseFrames.filter(inScope);
+      frameCache.set(key, frames);
+      return frames;
+    }
 
     const mapMatch = `${item.id || ''} ${item.title || ''}`.match(/map\s*0*(\d+)/i);
-    if (!mapMatch) return baseFrames;
+    if (!mapMatch) return baseFrames.filter(inScope);
     const extracted = DIALOGUES_BY_MAP[String(Number(mapMatch[1]))] || [];
-    return [...baseFrames, ...extracted];
+    const frames = [...baseFrames, ...extracted].filter(inScope);
+    frameCache.set(key, frames);
+    return frames;
   }
 
   function frameIsOk(type, item, frame) {
-    return Boolean(state.frames[frameKey(type, item, frame)]?.ok || (frame.checkKey && state.frames[`check:${frame.checkKey}`]?.ok));
+    const key = frameKey(type, item, frame);
+    const record = state.frames[key];
+    if (RETEST_FRAMES.has(key)) return Boolean(record?.ok && Number(record.contentVersion || 0) >= D.meta.version);
+    return Boolean(record?.ok || (frame.checkKey && state.frames[`check:${frame.checkKey}`]?.ok));
   }
 
   function itemIssues(type, item) {
@@ -190,7 +230,7 @@
   }
 
   function updateNavCounts() {
-    if ($('#navRoutesCount')) $('#navRoutesCount').textContent = `${completion('route', D.routes).done}/${D.routes.length}`;
+    if ($('#navRoutesCount')) $('#navRoutesCount').textContent = `${completion('route', types.route).done}/${types.route.length}`;
     const count = state.issues.length + state.proposals.length;
     if ($('#navIssuesCount')) $('#navIssuesCount').textContent = count ? String(count) : '';
   }
@@ -256,7 +296,7 @@
     const items = types[type];
     const groups = [...new Set(items.map(item => item.group))];
     const subtitle = type === 'dialogue'
-      ? `${items.length} event/page · ${DIALOGUES.stats?.totalFrames || 0} khung trích trực tiếp từ game`
+      ? `${items.length} event/page · ${items.reduce((total, item) => total + itemFrames(type, item).length, 0)} khung còn cần đối chiếu với game`
       : `${items.length} mục`;
     $('#content').innerHTML = pageHead(typeLabel[type], subtitle) + `
       <div class="toolbar">
@@ -300,10 +340,18 @@
     const frame = frames[index];
     const ok = frameIsOk(type, item, frame);
     const progress = itemProgress(type, item);
+    const routeIds = SCOPE.occurrences?.[frameKey(type, item, frame)] || [];
+    const routeTitles = routeIds.map(routeId => D.routes.find(route => route.id === routeId)?.title || routeId);
+    const aliases = SCOPE.duplicates?.[key] || [];
+    const coverage = [
+      routeTitles.length ? `<details class="scope-note"><summary>Đoạn chung xuất hiện trong ${routeTitles.length} route — chỉ cần đối chiếu một lần</summary><div>${routeTitles.map(title => `<span>${esc(title)}</span>`).join('')}</div></details>` : '',
+      aliases.length ? `<details class="scope-note"><summary>Thoại giống hệt ở ${aliases.length} event khác trên cùng map — chỉ cần đối chiếu một lần</summary><div>${aliases.map(alias => `<span>${esc(alias.start || alias.title)}</span>`).join('')}</div></details>` : ''
+    ].join('');
     $('#content').innerHTML = `
       <div class="test-player">
         <div class="breadcrumbs"><a href="#${type}s">${esc(typeLabel[type])}</a> / ${esc(item.group)}</div>
         <div class="player-head"><div><div class="player-title">${esc(item.title)}</div><div class="player-position">Khung ${index + 1} / ${frames.length} · ${frame.kind === 'dialogue' ? 'Thoại' : 'Mô tả'}</div></div>${statusPill(itemStatus(type, item))}</div>
+        ${coverage}
         ${progressHtml(progress)}
         <div class="single-frame ${frame.kind} ${ok ? 'is-ok' : ''}">
           <div class="frame-ok-mark">✓ Đã OK</div>
@@ -315,13 +363,13 @@
           <button class="btn danger" id="reportBug">Báo lỗi</button>
           <button class="btn suggestion" id="suggestChange">Đề xuất</button>
           <button class="btn ok ${ok ? 'active' : ''}" id="markOk">${ok ? '✓ OK' : 'OK'}</button>
-          <button class="btn primary" id="nextFrame">${index === frames.length - 1 ? 'Hoàn thành' : 'Tiếp tục →'}</button>
+          <button class="btn primary" id="nextFrame">${index === frames.length - 1 ? 'Về danh sách' : 'Tiếp tục →'}</button>
         </div>
       </div>`;
     $('#backFrame').onclick = () => moveTo(type, item, index - 1);
     $('#nextFrame').onclick = () => index === frames.length - 1 ? location.hash = `${type}s` : moveTo(type, item, index + 1);
     $('#markOk').onclick = () => {
-      state.frames[frameKey(type, item, frame)] = { ok: true, updatedAt: now() };
+      state.frames[frameKey(type, item, frame)] = { ok: true, updatedAt: now(), contentVersion: D.meta.version };
       save();
       renderDetail(type, item.id);
     };
@@ -338,9 +386,11 @@
   function renderFrame(frame) {
     if (frame.kind === 'dialogue') {
       const validation = dialogueValidation(frame.text || '', Boolean(frame.face));
-      const validationText = validation.valid
-        ? `✓ ${validation.lines.length}/4 dòng · ${validation.limit} ký tự/dòng${validation.hardLimit > validation.limit ? ` (cho phép tối đa ${validation.hardLimit})` : ''}`
-        : `⚠ Nội dung hiện tại vượt ${validation.hardLimit} ký tự/dòng hoặc 4 dòng — bấm Đề xuất để sửa`;
+      const validationText = !validation.valid
+        ? `⚠ Nội dung có ${validation.lines.length} dòng; mỗi khung tối đa 4 dòng.`
+        : validation.details.some(detail => detail.warning)
+          ? `⚠ Có dòng rộng hơn vùng thoại ước tính ${validation.limit}px; hãy xem trong game.`
+          : `✓ ${validation.lines.length}/4 dòng · độ rộng được ước tính theo font game, không giới hạn cứng 33 ký tự.`;
       return `<div class="rpg-message">
         ${frame.face ? facePortrait(frame.face, frame.faceIndex || 0) : ''}
         <div class="dialogue-copy"><div class="dialogue-meta"><span class="speaker">${esc(frame.speaker || 'Không ghi người nói')}</span>${frame.pop ? '<span class="pop-badge">✓ Pop message</span>' : '<span class="normal-badge">Thoại thường</span>'}</div><div class="dialogue-text">${esc(frame.text)}</div></div>
@@ -413,25 +463,17 @@
     };
   }
 
-  function visibleCharacterCount(text) {
-    const normalized = String(text).normalize('NFC');
-    if (typeof Intl !== 'undefined' && Intl.Segmenter) {
-      return [...new Intl.Segmenter('vi', { granularity: 'grapheme' }).segment(normalized)].length;
-    }
-    // Fallback cho trình duyệt cũ: bỏ các dấu Unicode đứng riêng sau khi tách chữ.
-    return Array.from(normalized.normalize('NFD')).filter(character => !/\p{Mark}/u.test(character)).length;
-  }
-
+  const textMeasure = document.createElement('canvas').getContext('2d');
+  textMeasure.font = '24px Verdana';
   function dialogueValidation(text, hasFace) {
     const lines = String(text).replace(/\r/g, '').split('\n');
-    const limit = hasFace ? 33 : 40;
-    // 33 là độ dài khuyến nghị có face; cho phép 34 vì mô tả thiết kế là “khoảng 33”.
-    const hardLimit = hasFace ? 34 : 40;
+    const limit = hasFace ? 504 : 616;
     const details = lines.map((line, index) => {
-      const length = visibleCharacterCount(line);
-      return { line: index + 1, length, ok: length <= hardLimit, warning: length > limit && length <= hardLimit };
+      const visible = line.replace(/\\(?:bm\[-?\d+\]|cbm|[CIVNPG]\[\d+\]|[{}.!<>^\\])/gi, '');
+      const width = Math.ceil(textMeasure.measureText(visible).width);
+      return { line: index + 1, width, ok: true, warning: width > limit };
     });
-    return { valid: lines.length <= 4 && details.every(detail => detail.ok), lines, limit, hardLimit, details };
+    return { valid: lines.length <= 4, lines, limit, details };
   }
 
   function openSuggestionModal(type, item, frame) {
@@ -459,10 +501,9 @@
       validation = dialogueValidation($('#suggestText').value, Boolean(face));
       $('#textValidation').className = `validation-box ${validation.valid ? 'valid' : 'invalid'}`;
       const hasWarning = validation.details.some(detail => detail.warning);
-      const headline = validation.valid ? (hasWarning ? '✓ Hợp lệ — sát giới hạn' : '✓ Thoại hợp lệ') : 'Cần sửa trước khi lưu';
-      const limitText = validation.hardLimit > validation.limit ? `${validation.limit} khuyến nghị, tối đa ${validation.hardLimit}` : `tối đa ${validation.limit}`;
-      $('#textValidation').innerHTML = `<strong>${headline}</strong><span>Tối đa 4 dòng · ${limitText} ký tự/dòng ${face ? 'khi có face' : 'khi không có face'}. Chữ Việt có dấu chỉ tính là 1 ký tự.</span><div>${validation.details.map(detail => `<span class="line-count ${detail.ok ? (detail.warning ? 'warning' : '') : 'over'}">D${detail.line}: ${detail.length}/${validation.hardLimit}</span>`).join('')}</div>`;
-      $('#facePreview').innerHTML = face ? `${facePortrait(face, faceIndex)}<div><strong>${esc(face)}</strong><br><span class="muted small">Ô face ${faceIndex}</span></div>` : '<span class="muted small">Không dùng face — giới hạn 40 ký tự mỗi dòng.</span>';
+      const headline = !validation.valid ? 'Cần giảm còn tối đa 4 dòng' : hasWarning ? '⚠ Nên đối chiếu độ rộng trong game' : '✓ Thoại hợp lệ';
+      $('#textValidation').innerHTML = `<strong>${headline}</strong><span>Tối đa 4 dòng. Độ rộng ước tính theo Verdana 24: ${validation.limit}px ${face ? 'khi có face' : 'khi không có face'}. Không giới hạn cứng số ký tự; cảnh báo độ rộng không chặn đề xuất.</span><div>${validation.details.map(detail => `<span class="line-count ${detail.warning ? 'warning' : ''}">D${detail.line}: ~${detail.width}/${validation.limit}px</span>`).join('')}</div>`;
+      $('#facePreview').innerHTML = face ? `${facePortrait(face, faceIndex)}<div><strong>${esc(face)}</strong><br><span class="muted small">Ô face ${faceIndex}</span></div>` : '<span class="muted small">Không dùng face — vùng thoại rộng hơn.</span>';
       $('#suggestFaceIndex').disabled = !face;
       $('#saveSuggestion').disabled = !validation.valid;
     };
@@ -473,7 +514,7 @@
     $('#saveSuggestion').onclick = () => {
       const text = $('#suggestText').value;
       if (!text.trim()) return alert('Nội dung đề xuất không được để trống.');
-      if (isDialogue && !validation.valid) return alert('Thoại chưa đạt giới hạn dòng/ký tự.');
+      if (isDialogue && !validation.valid) return alert('Một khung thoại có tối đa 4 dòng.');
       const proposed = isDialogue ? {
         speaker: $('#suggestSpeaker').value.trim(), text,
         face: $('#suggestFace').value, faceIndex: $('#suggestFace').value ? Number($('#suggestFaceIndex').value) : null,
@@ -482,7 +523,7 @@
       state.proposals.push({
         id: nextId('SUG', state.proposals), kind: 'suggestion', ...frameContext(type, item, frame),
         original: { text: frame.text || '', speaker: frame.speaker || '', face: frame.face || '', faceIndex: frame.faceIndex ?? null, pop: Boolean(frame.pop) },
-        proposed, reason: $('#suggestReason').value.trim(), validation: isDialogue ? { maxLines: 4, recommendedCharsPerLine: validation.limit, maxCharsPerLine: validation.hardLimit, counting: 'Unicode grapheme clusters (vi)', lineLengths: validation.details.map(detail => detail.length) } : null,
+        proposed, reason: $('#suggestReason').value.trim(), validation: isDialogue ? { maxLines: 4, estimatedPixelLimit: validation.limit, font: 'Verdana 24', lineWidths: validation.details.map(detail => detail.width), pixelWarningOnly: true } : null,
         createdAt: now()
       });
       save(); close(); renderDetail(type, item.id);

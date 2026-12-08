@@ -12,7 +12,9 @@ module AtlantisShrimpFishing
   TARGET = 10
 
   SHRIMP_GRAPHIC = "shrimp"
-  FISH_GRAPHICS = ["fish1", "fish2"]
+  FISH_GRAPHICS = ["fish1", "fish2", "bom"]
+  MAYU_GRAPHIC = "mayu"
+  SWELL_FISH_GRAPHICS = [MAYU_GRAPHIC, "bom"]
   NORMAL_ROD_GRAPHIC = "rod"
   MAGIC_ROD_GRAPHIC = "rod_gold" # Placeholder cho truong phep Hai Quy
 
@@ -101,9 +103,10 @@ class AtlantisFishingCreature
   attr_accessor :x, :y, :vx, :vy, :state, :sprite
   attr_reader :kind, :graphic, :ripe_state, :struggle_direction
 
-  def initialize(kind)
+  def initialize(kind, graphic = nil)
     @kind = kind
-    @graphic = kind == :shrimp ? SHRIMP_GRAPHIC : FISH_GRAPHICS[rand(FISH_GRAPHICS.size)]
+    @graphic = kind == :shrimp ? SHRIMP_GRAPHIC :
+      (graphic || FISH_GRAPHICS[rand(FISH_GRAPHICS.size)])
     reset_position
     @state = :swim
     @sprite = nil
@@ -291,16 +294,20 @@ class AtlantisFishingCreature
   def start_explosion(scene)
     return if @state == :explode || @state == :dead
     @state = :explode
-    @state_timer = 28
+    @swell_explosion = SWELL_FISH_GRAPHICS.include?(@graphic)
+    @state_timer = @swell_explosion ? 38 : 28
+    @explosion_duration = @state_timer
+    @burst_frame = @swell_explosion ? 12 : 17
     scene.flash_creature(self)
-    AtlantisShrimpFishing.play_se(EXPLODE_SE)
+    AtlantisShrimpFishing.play_se(EXPLODE_SE) unless @swell_explosion
   end
 
   def update_explode(scene)
     @state_timer -= 1
-    if @state_timer == 17
+    if @state_timer == @burst_frame
       scene.spawn_explosion(@x, @y, @graphic)
       @sprite.visible = false if @sprite
+      AtlantisShrimpFishing.play_se(EXPLODE_SE) if @swell_explosion
     elsif @state_timer <= 0
       @state = :dead
     end
@@ -334,7 +341,10 @@ class AtlantisFishingCreature
     when :explode
       pulse = (Graphics.frame_count / 2) % 2 == 0 ? 230 : 30
       @sprite.color.set(255, 30, 20, pulse)
-      zoom = 1.0 + (28 - @state_timer) * 0.018
+      swell_frames = @explosion_duration - @burst_frame
+      progress = [[@explosion_duration - @state_timer, swell_frames].min, 0].max
+      zoom = @swell_explosion ? 1.0 + progress.to_f / swell_frames * 1.35 :
+        1.0 + progress * 0.018
       @sprite.zoom_x = zoom
       @sprite.zoom_y = zoom
       @sprite.x = @x + rand(5) - 2
@@ -344,6 +354,48 @@ class AtlantisFishingCreature
       @sprite.zoom_x = 1.0
       @sprite.zoom_y = 1.0
     end
+  end
+end
+
+class AtlantisFishingDebris < Sprite
+  def initialize(viewport, x, y, source, frame, column, row)
+    super(viewport)
+    frame_width = source.width / 4
+    piece_width = frame_width / 3
+    piece_height = source.height / 2
+    self.bitmap = Bitmap.new(piece_width, piece_height)
+    bitmap.blt(0, 0, source, Rect.new(frame * frame_width + column * piece_width,
+      row * piece_height, piece_width, piece_height))
+    self.ox = piece_width / 2
+    self.oy = piece_height / 2
+    self.x = x + (column - 1) * piece_width
+    self.y = y + (row == 0 ? -piece_height / 2 : piece_height / 2)
+    self.zoom_x = 1.5
+    self.zoom_y = 1.5
+    self.z = 80
+    @vx = (column - 1) * 1.5 + rand * 3.0 - 1.5
+    @vy = (row == 0 ? -2.0 : 0.0) - rand * 2.5
+    @spin = rand(2) == 0 ? -8 - rand(8) : 8 + rand(8)
+    @life = 38 + rand(16)
+  end
+
+  def update
+    super
+    self.x += @vx
+    self.y += @vy
+    @vy += 0.15
+    self.angle += @spin
+    @life -= 1
+    self.opacity = [[@life * 7, 255].min, 0].max
+  end
+
+  def dead?
+    @life <= 0
+  end
+
+  def dispose
+    bitmap.dispose if bitmap && !bitmap.disposed?
+    super
   end
 end
 
@@ -815,17 +867,23 @@ class Scene_AtlantisShrimpFishing < Scene_Base
 
   def update_creatures
     @creatures.each { |creature| creature.update(self) }
+    @creatures.delete_if do |creature|
+      next false if creature.alive?
+      creature.sprite.dispose if creature.sprite && !creature.sprite.disposed?
+      true
+    end
   end
 
   def spawn_pond
     dispose_creatures
     @creatures = []
     SHRIMP_COUNT.times { add_creature(:shrimp) }
-    FISH_COUNT.times { add_creature(:fish) }
+    add_creature(:fish, MAYU_GRAPHIC)
+    (FISH_COUNT - 1).times { add_creature(:fish) }
   end
 
-  def add_creature(kind)
-    creature = AtlantisFishingCreature.new(kind)
+  def add_creature(kind, graphic = nil)
+    creature = AtlantisFishingCreature.new(kind, graphic)
     sprite = Sprite_Base.new(@viewport_main)
     sprite.bitmap = Cache.gfish(creature.graphic)
     sprite.ox = sprite.bitmap.width / 8
@@ -843,6 +901,11 @@ class Scene_AtlantisShrimpFishing < Scene_Base
     @respawn_timer -= 1 if @respawn_timer > 0
     return unless @respawn_timer <= 0
     add_creature(:shrimp) while living_shrimp < SHRIMP_COUNT && (living_shrimp += 1)
+    mayu_present = @creatures.any? { |c| c.alive? && c.graphic == MAYU_GRAPHIC }
+    if !mayu_present && living_fish < FISH_COUNT
+      add_creature(:fish, MAYU_GRAPHIC)
+      living_fish += 1
+    end
     add_creature(:fish) while living_fish < FISH_COUNT && (living_fish += 1)
   end
 
@@ -855,6 +918,16 @@ class Scene_AtlantisShrimpFishing < Scene_Base
       [Color.new(235, 95, 70), Color.new(255, 210, 45), Color.new(90, 45, 35)] :
       [Color.new(245, 55, 45), Color.new(255, 145, 40), Color.new(75, 50, 65)]
     12.times { @particles << AtlantisFishingParticle.new(@viewport_main, x, y, colors[rand(colors.size)]) }
+    if SWELL_FISH_GRAPHICS.include?(graphic)
+      source = Cache.gfish(graphic)
+      frame = rand(4)
+      2.times do |row|
+        3.times do |column|
+          @particles << AtlantisFishingDebris.new(@viewport_main, x, y,
+            source, frame, column, row)
+        end
+      end
+    end
   end
 
   def update_particles

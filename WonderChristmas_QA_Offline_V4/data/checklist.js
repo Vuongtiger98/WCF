@@ -1,10 +1,10 @@
 window.WCF_CONTENT = {
   "meta": {
     "title": "Wonder Christmas Fiesta — Playtest",
-    "version": 4,
+    "version": 5,
     "routeCount": 33,
-    "updatedAt": "2026-09-30",
-    "update": "Đồng bộ toàn bộ thoại từ game và bổ sung playtest mới cho mê cung gương Map28"
+    "updatedAt": "2026-12-08",
+    "update": "Chỉ còn mục chưa test và mục cần thử lại sau sửa thoại, camera, cảnh ăn mì, câu tôm"
   },
   "statusLabels": {
     "untested": "Chưa thử",
@@ -146,12 +146,12 @@ window.WCF_CONTENT = {
       "error": "Tới sai cửa hàng hoặc scene không tự bắt đầu."
     },
     "askleo.map60": {
-      "action": "Tới Map60 (Chuẩn bị quà theo lời Leo).",
+      "action": "Tới Map37 (Chuẩn bị quà theo lời Leo).",
       "result": "Quà vừa mua được giữ đúng; không phát thoại của route mua đá.",
       "error": "Quà/thoại bị đổi route."
     },
     "askleo.outfit": {
-      "action": "Xem cảnh thử đồ ở Map60.",
+      "action": "Xem cảnh thử đồ ở Map37.",
       "result": "Chỉ đổi sang trang phục Giáng sinh sau khi xem xong.",
       "error": "Đổi sprite trước khi cảnh thử đồ kết thúc."
     },
@@ -479,11 +479,6 @@ window.WCF_CONTENT = {
       "action": "Từ Map39 (Văn phòng Wanderer sáng hôm sau), thử phòng họp/phòng chế tạo/phòng riêng.",
       "result": "Phòng họp tới Map61, phòng chế tạo tới Map63 và khi quay lại vẫn là Map39.",
       "error": "Quay về Map13/Map38 sai ngữ cảnh."
-    },
-    "map48.rooms": {
-      "action": "Từ Map48 (Văn phòng route mì cay), thử phòng họp/phòng chế tạo.",
-      "result": "Phòng họp tới Map62, phòng chế tạo tới Map63 và quay lại Map48.",
-      "error": "Đi sai phòng họp hoặc quay sai nơi."
     },
     "map50.rooms": {
       "action": "Từ Map50 (Văn phòng sau route sách Shylvie), thử lối phụ.",
@@ -3192,13 +3187,13 @@ window.WCF_CONTENT = {
       "syncTo": "route.askleo.coffee"
     },
     "routeinst.ask-leo-coffee.03": {
-      "action": "Tới Map60 (Chuẩn bị quà theo lời Leo).",
+      "action": "Tới Map37 (Chuẩn bị quà theo lời Leo).",
       "result": "Quà vừa mua được giữ đúng; không phát thoại của route mua đá.",
       "error": "Quà/thoại bị đổi route.",
       "syncTo": "askleo.map60"
     },
     "routeinst.ask-leo-coffee.04": {
-      "action": "Xem cảnh thử đồ ở Map60.",
+      "action": "Xem cảnh thử đồ ở Map37.",
       "result": "Chỉ đổi sang trang phục Giáng sinh sau khi xem xong.",
       "error": "Đổi sprite trước khi cảnh thử đồ kết thúc.",
       "syncTo": "askleo.outfit"
@@ -3246,13 +3241,13 @@ window.WCF_CONTENT = {
       "syncTo": "route.askleo.weapon"
     },
     "routeinst.ask-leo-weapon.03": {
-      "action": "Tới Map60 (Chuẩn bị quà theo lời Leo).",
+      "action": "Tới Map37 (Chuẩn bị quà theo lời Leo).",
       "result": "Quà vừa mua được giữ đúng; không phát thoại của route mua đá.",
       "error": "Quà/thoại bị đổi route.",
       "syncTo": "askleo.map60"
     },
     "routeinst.ask-leo-weapon.04": {
-      "action": "Xem cảnh thử đồ ở Map60.",
+      "action": "Xem cảnh thử đồ ở Map37.",
       "result": "Chỉ đổi sang trang phục Giáng sinh sau khi xem xong.",
       "error": "Đổi sprite trước khi cảnh thử đồ kết thúc.",
       "syncTo": "askleo.outfit"
@@ -3300,13 +3295,13 @@ window.WCF_CONTENT = {
       "syncTo": "route.askleo.magic"
     },
     "routeinst.ask-leo-magic.03": {
-      "action": "Tới Map60 (Chuẩn bị quà theo lời Leo).",
+      "action": "Tới Map37 (Chuẩn bị quà theo lời Leo).",
       "result": "Quà vừa mua được giữ đúng; không phát thoại của route mua đá.",
       "error": "Quà/thoại bị đổi route.",
       "syncTo": "askleo.map60"
     },
     "routeinst.ask-leo-magic.04": {
-      "action": "Xem cảnh thử đồ ở Map60.",
+      "action": "Xem cảnh thử đồ ở Map37.",
       "result": "Chỉ đổi sang trang phục Giáng sinh sau khi xem xong.",
       "error": "Đổi sprite trước khi cảnh thử đồ kết thúc.",
       "syncTo": "askleo.outfit"
@@ -4046,7 +4041,7 @@ window.WCF_CONTENT = {
       "error": "Crash, sai vị trí hoặc hình còn sót."
     },
     "update.noodle.camera": {
-      "action": "Quan sát camera và chuyển sáng/tối từ Map20 (Tiệm mì cay), Map47 (Phòng chuẩn bị mì) tới Map14 (Nhà bếp Wanderer).",
+      "action": "Quan sát camera và chuyển sáng/tối từ Map20 (Tiệm mì cay), Map37 (Phòng chuẩn bị mì) tới Map14 (Nhà bếp Wanderer).",
       "result": "Camera lần lượt nhấn đúng Hải Quỳ, khu chuẩn bị cạnh giường và khu nấu ăn; không lóe sáng, không tối vĩnh viễn và luôn trả về theo nhân vật khi cần điều khiển.",
       "error": "Camera nhìn sai chỗ, bỏ lại Hải Quỳ, đổi hình khi màn hình còn sáng hoặc cảnh bị kẹt trong màu đen."
     },
@@ -4076,7 +4071,7 @@ window.WCF_CONTENT = {
       "error": "Camera lệch/không trả lại, ảnh quà sai, Gallery không mở hoặc chủ tiệm ma pháp không cử động đúng nhịp."
     },
     "update.askleo.prep": {
-      "action": "Xem Map60 (Phòng Hải Quỳ chuẩn bị quà theo lời Leo).",
+      "action": "Xem Map37 (Phòng Hải Quỳ chuẩn bị quà theo lời Leo).",
       "result": "Hải Quỳ chuẩn bị đúng món vừa mua; ngủ rồi mới thức dậy; cảnh thay đồ chạy xong mới đổi sprite; không phát thoại của route mua đá và màn hình sáng lại trước khi tiếp tục.",
       "error": "Lẫn quà/thoại route đá, đổi sprite quá sớm, lóe hình hoặc màn hình đen không kết thúc."
     },
@@ -4096,7 +4091,7 @@ window.WCF_CONTENT = {
       "error": "Sai đá/người nhận, ảnh không khớp, lời thoại nổi chèn lên ảnh hoặc Gallery không cập nhật."
     },
     "update.shylvie.prep": {
-      "action": "Xem Map65 (Phòng Hải Quỳ chuẩn bị quà đá phong thủy).",
+      "action": "Xem Map37 (Phòng Hải Quỳ chuẩn bị quà đá phong thủy).",
       "result": "Có thể nhìn thấy Hải Quỳ trong cảnh; quà được gói đúng; các lần tối/sáng mượt và chỉ đổi sprite sau khi thay đồ xong.",
       "error": "Chỉ có màn hình kể chuyện, sai quà, đổi sprite sớm, lóe hình hoặc tối vĩnh viễn."
     },
@@ -4119,6 +4114,26 @@ window.WCF_CONTENT = {
       "action": "Dùng TV ở góc trên trái Map42.",
       "result": "Camera zoom vào TV; Hải Quỳ ngồi đúng hình trước/trong Giáng sinh; 10 nền TV chạy theo nhịp tối hoàn toàn–đổi nền–sáng; sau nền thứ 10 tới bad ending “Thêm tập nữa thôi!”.",
       "error": "Hải Quỳ dùng sai hình theo thời điểm, TV che nhân vật, đổi nền lúc còn sáng, thiếu nền hoặc ending tới sai thời điểm."
+    },
+    "noodle.eating.animation": {
+      "action": "Ở nhánh Hải Quỳ tự ăn mì, xem trọn animation trong phòng.",
+      "result": "Có base và shading; frame 8–9 và 24–25 lặp đủ lâu; đoạn cuối 36 → 40 → 37 → 39 → 38 → 41 → 42 khớp thoại.",
+      "error": "Lệch frame/thoại, thiếu hình, animation kết thúc gây crash hoặc lộ map."
+    },
+    "noodle.eating.exit": {
+      "action": "Xem từ lúc Hải Quỳ nằm ườn đến khi chuyển sang cảnh tỉnh dậy.",
+      "result": "Frame 42 còn hiện khi thoại cuối chạy; màn hình tối rồi mới ẩn animation và chuyển cảnh.",
+      "error": "Ảnh biến mất sớm, lóe cảnh phòng hoặc game crash ở cuối."
+    },
+    "fishing.mayu": {
+      "action": "Quan sát Mayu trong bể và câu trúng nó.",
+      "result": "Mỗi lúc tối đa một Mayu; cá phình lên rồi nổ thành mảnh, không tăng số tôm.",
+      "error": "Có hai Mayu cùng lúc, thiếu hiệu ứng hoặc bộ đếm tăng sai."
+    },
+    "fishing.bom": {
+      "action": "Quan sát và câu trúng các cá Bom.",
+      "result": "Nhiều Bom có thể cùng xuất hiện; mỗi con phình lên rồi nổ thành mảnh.",
+      "error": "Bom bị giới hạn một con, nổ ngay không phình hoặc còn sprite sau nổ."
     }
   },
   "routes": [
@@ -5317,8 +5332,8 @@ window.WCF_CONTENT = {
     },
     {
       "id": "scene-prep-37",
-      "title": "Map37 — Chuẩn bị quà siêu thị",
-      "group": "Chuẩn bị quà & ngủ dậy",
+      "title": "Map37 — Chuẩn bị quà chung cho các route",
+      "group": "Chuẩn bị quà",
       "start": "Map37",
       "steps": [
         "Theo route tương ứng tới phòng Hải Quỳ"
@@ -5329,89 +5344,6 @@ window.WCF_CONTENT = {
         "prep.outfit",
         "prep.light",
         "visual.transition"
-      ]
-    },
-    {
-      "id": "scene-prep-47",
-      "title": "Map47 — Chuẩn bị mì cay",
-      "group": "Chuẩn bị quà & ngủ dậy",
-      "start": "Map47",
-      "steps": [
-        "Theo route tương ứng tới phòng Hải Quỳ"
-      ],
-      "end": "Tiếp tục tới văn phòng Wanderer",
-      "checkKeys": [
-        "prep.sleep",
-        "prep.outfit",
-        "prep.light",
-        "visual.transition",
-        "update.noodle.camera"
-      ]
-    },
-    {
-      "id": "scene-prep-49",
-      "title": "Map49 — Chuẩn bị sách cho Shylvie",
-      "group": "Chuẩn bị quà & ngủ dậy",
-      "start": "Map49",
-      "steps": [
-        "Theo route tương ứng tới phòng Hải Quỳ"
-      ],
-      "end": "Tiếp tục tới văn phòng Wanderer",
-      "checkKeys": [
-        "prep.sleep",
-        "prep.outfit",
-        "prep.light",
-        "visual.transition"
-      ]
-    },
-    {
-      "id": "scene-prep-51",
-      "title": "Map51 — Chuẩn bị sách cho Hakase",
-      "group": "Chuẩn bị quà & ngủ dậy",
-      "start": "Map51",
-      "steps": [
-        "Theo route tương ứng tới phòng Hải Quỳ"
-      ],
-      "end": "Tiếp tục tới văn phòng Wanderer",
-      "checkKeys": [
-        "prep.sleep",
-        "prep.outfit",
-        "prep.light",
-        "visual.transition"
-      ]
-    },
-    {
-      "id": "scene-prep-60",
-      "title": "Map60 — Chuẩn bị quà theo lời Leo",
-      "group": "Chuẩn bị quà & ngủ dậy",
-      "start": "Map60",
-      "steps": [
-        "Theo route tương ứng tới phòng Hải Quỳ"
-      ],
-      "end": "Tiếp tục tới văn phòng Wanderer",
-      "checkKeys": [
-        "prep.sleep",
-        "prep.outfit",
-        "prep.light",
-        "visual.transition",
-        "update.askleo.prep"
-      ]
-    },
-    {
-      "id": "scene-prep-stone",
-      "title": "Map65 — Phòng Hải Quỳ chuẩn bị quà đá phong thủy",
-      "group": "Chuẩn bị quà & ngủ dậy",
-      "start": "Map65 (Phòng Hải Quỳ chuẩn bị quà đá phong thủy)",
-      "steps": [
-        "Theo route đá tới đoạn chuẩn bị quà"
-      ],
-      "end": "Map38",
-      "checkKeys": [
-        "prep.sleep",
-        "prep.outfit",
-        "prep.light",
-        "visual.transition",
-        "update.shylvie.prep"
       ]
     },
     {
@@ -5557,6 +5489,7 @@ window.WCF_CONTENT = {
       ],
       "end": "Map57, Map58 hoặc Map59 theo lựa chọn",
       "checkKeys": [
+        "askleo.three",
         "update.askleo.phone",
         "update.askleo.mapping",
         "visual.dialogue",
@@ -5571,8 +5504,9 @@ window.WCF_CONTENT = {
       "steps": [
         "Thử tiệm ma pháp, tiệm cà phê Luminous và cửa hàng vũ khí"
       ],
-      "end": "Map60 (Phòng Hải Quỳ chuẩn bị quà theo lời Leo)",
+      "end": "Map37 (Phòng Hải Quỳ chuẩn bị quà theo lời Leo)",
       "checkKeys": [
+        "askleo.shopauto",
         "update.askleo.mapping",
         "update.askleo.shopcamera",
         "visual.dialogue",
@@ -5588,8 +5522,10 @@ window.WCF_CONTENT = {
       "steps": [
         "Đi vào tiệm và thử bốn lựa chọn người nhận"
       ],
-      "end": "Map65 (Phòng Hải Quỳ chuẩn bị quà đá phong thủy)",
+      "end": "Map37 (Phòng Hải Quỳ chuẩn bị quà đá phong thủy)",
       "checkKeys": [
+        "stone.browse",
+        "stone.unlock",
         "update.shylvie.phonecamera",
         "update.shylvie.gallery",
         "visual.dialogue",
@@ -5627,6 +5563,20 @@ window.WCF_CONTENT = {
         "visual.dialogue",
         "visual.faces",
         "visual.transition"
+      ]
+    },
+    {
+      "id": "scene-noodle-eating-map37",
+      "title": "Map37 — Hải Quỳ ăn mì trong phòng",
+      "group": "Mì cay cho Leo",
+      "start": "Test Hub → chuẩn bị mì cay → chọn Hải Quỳ tự nấu",
+      "steps": [
+        "Xem cảnh ăn mì ở nhà sau đoạn gọi Sting"
+      ],
+      "end": "Hải Quỳ ngủ rồi tỉnh dậy",
+      "checkKeys": [
+        "noodle.eating.animation",
+        "noodle.eating.exit"
       ]
     }
   ],
@@ -5709,7 +5659,9 @@ window.WCF_CONTENT = {
       ],
       "end": "Quay lại khu vực trước",
       "checkKeys": [
+        "super.recipient",
         "map19.interactions",
+        "super.bus",
         "super.view4",
         "super.freeaftergift"
       ]
@@ -5724,6 +5676,7 @@ window.WCF_CONTENT = {
       ],
       "end": "Quay lại khu vực trước",
       "checkKeys": [
+        "noodle.fixedleo",
         "map20.choice",
         "update.noodle.camera"
       ]
@@ -6028,19 +5981,6 @@ window.WCF_CONTENT = {
       ]
     },
     {
-      "id": "map48",
-      "title": "Map48 (Văn phòng route mì cay)",
-      "group": "Wanderer — các phiên bản",
-      "start": "Map48",
-      "steps": [
-        "Khám phá các điểm tương tác chính"
-      ],
-      "end": "Quay lại khu vực trước",
-      "checkKeys": [
-        "map48.rooms"
-      ]
-    },
-    {
       "id": "map50",
       "title": "Map50 (Văn phòng sau route sách Shylvie)",
       "group": "Wanderer — các phiên bản",
@@ -6089,6 +6029,7 @@ window.WCF_CONTENT = {
       ],
       "end": "Quay lại khu vực trước",
       "checkKeys": [
+        "coffee.map40",
         "map40.scene"
       ]
     }
@@ -6191,7 +6132,9 @@ window.WCF_CONTENT = {
         "miniinst.fishing.04",
         "miniinst.fishing.05",
         "miniinst.fishing.06",
-        "miniinst.fishing.07"
+        "miniinst.fishing.07",
+        "fishing.mayu",
+        "fishing.bom"
       ]
     },
     {

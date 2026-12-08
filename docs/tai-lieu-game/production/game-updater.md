@@ -19,7 +19,7 @@ Từ `0.1.0-test.3`, `Game.exe` có màn hình kiểm tra phiên bản trước 
 
 ## Phạm vi file và dữ liệu người chơi
 
-Các file chính thức được quản lý gồm `Game.exe`, `Game.ini`, `Game.rvproj2`, DLL Khas, `Data/*.rvdata2`, tài nguyên ảnh/âm thanh/video, thư viện `System` và bản thân bộ cập nhật. Gói tải chia theo Data, System, từng nhóm Graphics/Audio và phần runtime. Chỉ nhóm có file khác bản cài đặt mới cần tải; sau khi xác minh, chỉ file khác hoặc thiếu được thay.
+Các file chính thức được quản lý gồm `Game.exe`, `Game.ini`, `Game.rvproj2`, DLL Khas, `Data/*.rvdata2`, tài nguyên ảnh/âm thanh/video, thư viện `System`, bản thân bộ cập nhật và từ `0.1.0-test.10` là payload web app V4. Gói tải chia theo Data, System, từng nhóm Graphics/Audio, QA và phần runtime. Chỉ nhóm có file khác bản cài đặt mới cần tải; sau khi xác minh, chỉ file khác hoặc thiếu được thay. Payload `Data/WCF_QA_V4.rvdata2` nằm trong `wcf-qa.zip` để updater của test.9 vẫn chấp nhận manifest. Bản game đầy đủ có sẵn `WonderChristmas_QA_Offline_V4/`; bản cập nhật từ test.9 sẽ giải nén V4 khi game mở lại sau cập nhật, kể cả khi mất mạng.
 
 Manifest mô tả toàn bộ phiên bản đích. Vì vậy có thể cập nhật qua nhiều phiên bản, không cần lần lượt cài từng bản vá. File chính thức bị bỏ ở phiên bản mới chỉ được xóa nếu manifest đã cài trước đó xác nhận nó thuộc game. File lạ không tự động bị xóa. Mod trùng đường dẫn với file chính thức có thể được thay bằng bản chính thức.
 
@@ -32,7 +32,9 @@ Các dữ liệu sau không nằm trong gói cập nhật:
 | `Graphics Settings.cfg` | Giữ thiết lập KUL của máy |
 | `HaiQuy.txt` | Giữ cả trạng thái có hoặc không có file của Easter egg |
 | `gameupdate/config.json` | Chỉ được cấp trong bản game đầy đủ; cập nhật giữ cấu hình hiện tại |
-| Tài liệu, web app QA, script Ruby xuất rời, file nguồn ảnh, backup Data, `.git` | Không đóng gói |
+| Web app QA V4: `index.html`, `README.txt`, `app/*`, `data/*.js`, `faces/*.png` | Có sẵn trong bản đầy đủ; updater cài từ payload đã xác minh |
+| Dữ liệu test trên trình duyệt và `WonderChristmas_QA_Offline_V4/evidence/` | Giữ nguyên; updater không quản lý ảnh/video/save do tester thêm |
+| Tài liệu khác, script Ruby xuất rời, công cụ tạo web app, file nguồn ảnh, backup Data, `.git` | Không đóng gói |
 
 Giữ save không có nghĩa mọi save đều tương thích. Tác giả có thể đánh dấu `requiresNewGame`; updater sẽ hiện yêu cầu chơi mới nhưng vẫn giữ save cũ. Cờ này chỉ thông báo, không tự đổi hoặc xóa dữ liệu save.
 
@@ -47,6 +49,8 @@ Trước khi sửa game, updater tải vào thư mục tạm và đối chiếu 
 Updater kiểm tra game đang chạy và khóa phiên cập nhật để tránh hai tiến trình ghi cùng lúc. Mỗi lần áp dụng đều sao lưu các file sắp thay hoặc xóa vào `gameupdate/backups/txn-...`, ghi journal, rồi thay từng file bằng thao tác thay thế file. `installed.json` chỉ được cập nhật sau các file game.
 
 Nếu ghi lỗi, updater cố phục hồi bản trước. Nếu tiến trình bị tắt giữa chừng, lần chạy kế tiếp phục hồi transaction còn dang dở trước, rồi yêu cầu chạy lại để tiếp tục kiểm tra bản mới. Cần đóng game trong lúc phục hồi. Đây là khả năng phục hồi từ journal, không phải bảo đảm tuyệt đối trước hỏng ổ đĩa hoặc mất cả bản sao lưu.
+
+Khi rollback qua phiên bản có payload QA V4, updater phục hồi lại nội dung web app của payload trước. Nếu rollback về bản trước test.10 không có payload, thư mục V4 đã cài có thể còn lại; nó không tham gia runtime game và dữ liệu tester trong trình duyệt hoặc `evidence/` vẫn được giữ.
 
 Để quay lại lần cập nhật thành công gần nhất, mở PowerShell ở thư mục **bản game** và chạy:
 
@@ -88,7 +92,7 @@ dist/wcf-0.1.0-test.1/
 
 Các nhóm rỗng không tạo ZIP. Bản đầy đủ chứa config và manifest đã cài. Gói bootstrap chứa `Game.rvproj2`, launcher, hai script updater và config; dùng một lần để thêm hoặc nâng bộ cập nhật trong bản game cũ. Bộ cập nhật chỉ dùng các ZIP nhóm, không tải lại ZIP game đầy đủ.
 
-Build lấy đúng trạng thái file đang có, kể cả sửa đổi chưa commit; `sourceCommit` và `sourceDirty` ghi rõ điều đó. Nó không export/repack script, dựng lại map, thay tọa độ event, chỉnh BGM hoặc cập nhật web app. Nên đóng RPG Maker hoặc ngừng lưu project trong lúc build để nguồn không thay đổi giữa các lần đọc.
+Build lấy đúng trạng thái file đang có, kể cả sửa đổi chưa commit; `sourceCommit` và `sourceDirty` ghi rõ điều đó. Nó không export/repack script, dựng lại map, thay tọa độ event, chỉnh BGM hoặc sinh lại nội dung web app; từ test.10 nó đóng gói bản V4 hiện có và tạo payload tương thích updater cũ. Nên đóng RPG Maker hoặc ngừng lưu project trong lúc build để nguồn không thay đổi giữa các lần đọc.
 
 `Game.ini` hiện vẫn có `RTP=RPGVXAce`. Công cụ không thu gom RTP từ máy tác giả; bản đóng gói này vẫn yêu cầu RTP RPG Maker VX Ace. Đây chưa phải bản phát hành độc lập với RTP.
 
@@ -131,6 +135,8 @@ Kết quả xác minh ngày 17/11/2026:
 - Audit nguồn xác nhận thứ tự 222 script và các map vẫn giữ nguyên; updater không thay dữ liệu game trong dự án.
 
 Bản preview chứa những sửa đổi game đang có trên máy, có `sourceDirty=true`; đây chỉ là kiểm tra đóng gói, không phải xác nhận toàn bộ nội dung game đã sẵn sàng phát hành.
+
+Web app V4 đổi đường dẫn so với bản V3 phát rời. Nếu trình duyệt không thấy tiến độ cũ ở đường dẫn mới, tester xuất `result.json` trong V3 rồi nhập vào V4. Thao tác này giữ toàn bộ OK, báo lỗi và đề xuất; không xóa V3 trước khi chuyển dữ liệu.
 
 Kết quả phát hành `0.1.0-test.1`:
 

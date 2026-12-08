@@ -15,7 +15,7 @@ $source=[IO.Path]::GetFullPath($SourceDirectory).TrimEnd('\','/')
 if (!$OutputDirectory) { $OutputDirectory=Join-Path $source ('dist/wcf-'+$Version) }
 $out=[IO.Path]::GetFullPath($OutputDirectory).TrimEnd('\','/')
 if ($out -eq $source -or (Test-Path -LiteralPath $out)) { throw 'Use a new output directory. Existing builds are never overwritten.' }
-foreach ($folder in @('Data','Audio','Graphics','Movies','System','gameupdate')) {
+foreach ($folder in @('Data','Audio','Graphics','Movies','System','gameupdate','WonderChristmas_QA_Offline_V4')) {
     $prefix=(Join-Path $source $folder).TrimEnd('\')+'\'
     if ($out.StartsWith($prefix,[StringComparison]::OrdinalIgnoreCase)) { throw 'Output cannot be placed inside runtime source directories.' }
 }
@@ -71,6 +71,34 @@ function New-WcfBuildZip([string]$Path,[string]$Base,[string[]]$Entries) {
         }
     } finally { $zip.Dispose();$stream.Dispose() }
 }
+# Older public updaters only accept the original managed path types. Carry
+# QA V4 as one ZIP payload under Data/*.rvdata2, while the full game also
+# contains the ready-to-open static files. The updated module installs the
+# payload on the next launch after upgrading an older copy.
+$qaPaths=New-Object 'System.Collections.Generic.List[string]'
+$qaDirectory=Join-Path $source 'WonderChristmas_QA_Offline_V4'
+if (!(Test-Path -LiteralPath $qaDirectory -PathType Container)) { throw 'QA V4 source directory is missing.' }
+foreach ($file in Get-ChildItem -LiteralPath $qaDirectory -Recurse -File) {
+    $relative=$file.FullName.Substring($source.Length+1).Replace('\','/')
+    if (!(Test-WcfQaStaticPath $relative)) { $skipped += $relative; continue }
+    $dest=Resolve-WcfChild $game $relative
+    [IO.Directory]::CreateDirectory([IO.Path]::GetDirectoryName($dest)) | Out-Null
+    [IO.File]::Copy($file.FullName,$dest,$false)
+    $qaPaths.Add($relative)
+}
+foreach ($required in @('WonderChristmas_QA_Offline_V4/index.html','WonderChristmas_QA_Offline_V4/data/scope.js')) {
+    if (!$qaPaths.Contains($required)) { throw "QA V4 source is incomplete: $required" }
+}
+$qaOrdered=$qaPaths.ToArray(); [Array]::Sort($qaOrdered,[StringComparer]::Ordinal)
+$qaPayload='Data/WCF_QA_V4.rvdata2'
+if (Test-Path -LiteralPath (Resolve-WcfChild $source $qaPayload)) { throw 'QA payload path is reserved for the builder.' }
+New-WcfBuildZip (Resolve-WcfChild $game $qaPayload) $game $qaOrdered
+$qaPackage='wcf-qa.zip'
+$groups[$qaPackage]=New-Object 'System.Collections.Generic.List[string]'
+$groups[$qaPackage].Add($qaPayload)
+$payloadFile=Resolve-WcfChild $game $qaPayload
+$files += [pscustomobject]@{path=$qaPayload; size=(Get-Item -LiteralPath $payloadFile).Length; sha256=(Get-WcfHash $payloadFile); package=$qaPackage}
+$ordered=[string[]](@($ordered)+@($qaPayload)); [Array]::Sort($ordered,[StringComparer]::Ordinal)
 $packages=@(); $names=@($groups.Keys); [Array]::Sort($names,[StringComparer]::Ordinal)
 foreach ($name in $names) {
     $zip=Join-Path $release $name
@@ -89,7 +117,7 @@ Write-WcfJson (Join-Path $release 'wcf-update.json') $manifest
 $null=Read-WcfManifest (Join-Path $release 'wcf-update.json')
 [IO.File]::Copy((Join-Path $release 'wcf-update.json'),(Resolve-WcfChild $game 'gameupdate/installed.json'),$false)
 [IO.File]::Copy((Resolve-WcfChild $source 'gameupdate/config.json'),(Resolve-WcfChild $game 'gameupdate/config.json'),$false)
-$fullEntries=@($ordered)+@('gameupdate/config.json','gameupdate/installed.json')
+$fullEntries=@($ordered)+@($qaOrdered)+@('gameupdate/config.json','gameupdate/installed.json')
 New-WcfBuildZip (Join-Path $release ('wcf-game-'+$Version+'.zip')) $game $fullEntries
 # First-time testers can add the updater to an existing unpacked game without
 # downloading the full game. No installed manifest or player data is included.

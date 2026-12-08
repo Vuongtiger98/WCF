@@ -1,13 +1,13 @@
 window.WCF_DIALOGUE_DATA = {
   "schemaVersion": 1,
-  "sourceDigest": "bfdd4cad1cb2d27545993f0442d171448a1f6db393f01b0250bafcff611be403",
+  "sourceDigest": "a0120384a01766aae76af10a17bbe8b126343d73ee1664f0139f7ac9572ca8c3",
   "stats": {
-    "items": 737,
-    "mapMessages": 5227,
-    "commonEventMessages": 6,
+    "items": 740,
+    "mapMessages": 5234,
+    "commonEventMessages": 10,
     "troopMessages": 0,
     "groupChatEntries": 127,
-    "totalFrames": 5471,
+    "totalFrames": 5485,
     "mapsWithDialogue": 51
   },
   "items": [
@@ -106,7 +106,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m003-e003-p01-c0034",
           "kind": "dialogue",
           "speaker": "Alpha C-61",
-          "text": "Huhu Omega D-13,\nBeta-M34 bắt nạt tôi kìa!!\nCậu nói gì đi chứ!",
+          "text": "Huhu Omega D-13,\nBeta M-34 bắt nạt tôi kìa!!\nCậu nói gì đi chứ!",
           "face": "AlphaC61_Emote.png",
           "faceName": "AlphaC61_Emote",
           "faceIndex": 3,
@@ -162,7 +162,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m003-e003-p01-c0050",
           "kind": "dialogue",
           "speaker": "",
-          "text": "Sau khi kiểm tra lại các tệp hồ sơ tôi\nđã hoàn thành thêm lần nữa",
+          "text": "Sau khi kiểm tra lại các tệp hồ sơ tôi\nđã hoàn thành thêm lần nữa,",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -176,7 +176,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m003-e003-p01-c0053",
           "kind": "dialogue",
           "speaker": "",
-          "text": "tôi quyết định khóa tủ và bàn giao chiếc\nchìa khóa tủ hồ sơ cho đồng chí Beta\nM-34, người đang tập trung hết sức gõ\nphím để giải quyết hậu sự lười biếng của",
+          "text": "tôi quyết định khóa tủ và bàn giao chiếc\nchìa khóa tủ hồ sơ cho đồng chí\nBeta M-34, người đang tập trung\nhết sức gõ phím",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -190,7 +190,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m003-e003-p01-c0058",
           "kind": "dialogue",
           "speaker": "",
-          "text": "đồng chí Alpha C-61",
+          "text": "để giải quyết hậu sự lười biếng\ncủa đồng chí Alpha C-61",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -201,7 +201,7 @@ window.WCF_DIALOGUE_DATA = {
           "source": "Map003 / Event 3 SCN-SW-001 OFFICE CUTSCENE [E003] / Trang 1 / Lệnh 58"
         },
         {
-          "id": "m003-e003-p01-c0063",
+          "id": "m003-e003-p01-c0064",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
           "text": "Beta M-34, hồ sơ về khu vực rìa\nlỗ hổng vực sâu 61 đã tổng hợp\nxong. Chìa khóa đây, giữ kỹ nhé.",
@@ -212,13 +212,13 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 0,
           "background": 0,
           "position": 2,
-          "source": "Map003 / Event 3 SCN-SW-001 OFFICE CUTSCENE [E003] / Trang 1 / Lệnh 63"
+          "source": "Map003 / Event 3 SCN-SW-001 OFFICE CUTSCENE [E003] / Trang 1 / Lệnh 64"
         },
         {
-          "id": "m003-e003-p01-c0067",
+          "id": "m003-e003-p01-c0068",
           "kind": "dialogue",
           "speaker": "Beta M-34",
-          "text": "Cảm ơn Omega D-13!\nChúc đồng chí có kỳ nghi vui vẻ!",
+          "text": "Cảm ơn Omega D-13!\nChúc đồng chí có kỳ nghỉ vui vẻ!",
           "face": "BetaM34_Emote.png",
           "faceName": "BetaM34_Emote",
           "faceIndex": 6,
@@ -226,13 +226,13 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 4,
           "background": 0,
           "position": 2,
-          "source": "Map003 / Event 3 SCN-SW-001 OFFICE CUTSCENE [E003] / Trang 1 / Lệnh 67"
+          "source": "Map003 / Event 3 SCN-SW-001 OFFICE CUTSCENE [E003] / Trang 1 / Lệnh 68"
         },
         {
-          "id": "m003-e003-p01-c0070",
+          "id": "m003-e003-p01-c0071",
           "kind": "dialogue",
           "speaker": "Alpha C-61",
-          "text": "Đừng đi mà Omega D-13! Hãy nghĩ\nvề tình đồng chí!! Đồng chí không\nthể nào nghỉ lễ trước bọn tôi\nchứ!!",
+          "text": "Đừng đi mà Omega D-13!\nHãy nghĩ về tình đồng chí!!\nĐồng chí không thể nào\nnghỉ lễ trước bọn tôi chứ!!",
           "face": "AlphaC61_Emote.png",
           "faceName": "AlphaC61_Emote",
           "faceIndex": 2,
@@ -240,10 +240,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 5,
           "background": 0,
           "position": 2,
-          "source": "Map003 / Event 3 SCN-SW-001 OFFICE CUTSCENE [E003] / Trang 1 / Lệnh 70"
+          "source": "Map003 / Event 3 SCN-SW-001 OFFICE CUTSCENE [E003] / Trang 1 / Lệnh 71"
         },
         {
-          "id": "m003-e003-p01-c0076",
+          "id": "m003-e003-p01-c0077",
           "kind": "dialogue",
           "speaker": "Beta M-34",
           "text": "Im đi Alpha C-61!",
@@ -254,13 +254,13 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 4,
           "background": 0,
           "position": 2,
-          "source": "Map003 / Event 3 SCN-SW-001 OFFICE CUTSCENE [E003] / Trang 1 / Lệnh 76"
+          "source": "Map003 / Event 3 SCN-SW-001 OFFICE CUTSCENE [E003] / Trang 1 / Lệnh 77"
         },
         {
-          "id": "m003-e003-p01-c0080",
+          "id": "m003-e003-p01-c0081",
           "kind": "dialogue",
           "speaker": "",
-          "text": "\\cbm Nói dứt lời, Beta M-34 dùng tay gõ thật\nmạnh vào đầu của Alpha C-61 một cái \"\ncốp \"",
+          "text": "\\cbm Nói dứt lời, Beta M-34\ndùng tay gõ thật mạnh vào\nđầu của Alpha C-61 một cái \"cốp \"",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -268,13 +268,13 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 1,
-          "source": "Map003 / Event 3 SCN-SW-001 OFFICE CUTSCENE [E003] / Trang 1 / Lệnh 80"
+          "source": "Map003 / Event 3 SCN-SW-001 OFFICE CUTSCENE [E003] / Trang 1 / Lệnh 81"
         },
         {
-          "id": "m003-e003-p01-c0085",
+          "id": "m003-e003-p01-c0086",
           "kind": "dialogue",
           "speaker": "Beta M-34",
-          "text": "Đồng chí cứ an tâm nghỉ lễ. Việc\ntồn đọng cứ để tôi và tên lười\nbiếng này giải quyết!",
+          "text": "Đồng chí cứ an tâm nghỉ lễ.\nViệc tồn đọng cứ để tôi\nvà tên lười biếng này giải quyết!",
           "face": "BetaM34_Emote.png",
           "faceName": "BetaM34_Emote",
           "faceIndex": 1,
@@ -282,10 +282,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 4,
           "background": 0,
           "position": 2,
-          "source": "Map003 / Event 3 SCN-SW-001 OFFICE CUTSCENE [E003] / Trang 1 / Lệnh 85"
+          "source": "Map003 / Event 3 SCN-SW-001 OFFICE CUTSCENE [E003] / Trang 1 / Lệnh 86"
         },
         {
-          "id": "m003-e003-p01-c0089",
+          "id": "m003-e003-p01-c0090",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
           "text": "Haha, cảm ơn hai đồng chí.\nĐừng làm quá sức nhé.",
@@ -296,10 +296,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 0,
           "background": 0,
           "position": 2,
-          "source": "Map003 / Event 3 SCN-SW-001 OFFICE CUTSCENE [E003] / Trang 1 / Lệnh 89"
+          "source": "Map003 / Event 3 SCN-SW-001 OFFICE CUTSCENE [E003] / Trang 1 / Lệnh 90"
         },
         {
-          "id": "m003-e003-p01-c0092",
+          "id": "m003-e003-p01-c0093",
           "kind": "dialogue",
           "speaker": "",
           "text": "\\cbm Chắc là về được rồi nhỉ",
@@ -310,7 +310,21 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 1,
-          "source": "Map003 / Event 3 SCN-SW-001 OFFICE CUTSCENE [E003] / Trang 1 / Lệnh 92"
+          "source": "Map003 / Event 3 SCN-SW-001 OFFICE CUTSCENE [E003] / Trang 1 / Lệnh 93"
+        },
+        {
+          "id": "m003-e003-p01-c0097",
+          "kind": "dialogue",
+          "speaker": "",
+          "text": "\\cbm Bấm phím D để dùng phép biến hình.",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
+          "pop": false,
+          "popTarget": null,
+          "background": 0,
+          "position": 2,
+          "source": "Map003 / Event 3 SCN-SW-001 OFFICE CUTSCENE [E003] / Trang 1 / Lệnh 97"
         }
       ],
       "mapId": 3,
@@ -356,7 +370,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m003-e007-p01-c0001",
           "kind": "dialogue",
           "speaker": "",
-          "text": "Bảng ghi chú của văn phòng. Chả hiểu sao\nOmicron G-06 lại dán mật khẩu máy tính ở\nđây.",
+          "text": "Bảng ghi chú của văn phòng. Chả hiểu sao\nOmicron G-06 lại dán mật khẩu\nmáy tính ở đây.",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -572,7 +586,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m003-e015-p01-c0001",
           "kind": "dialogue",
           "speaker": "",
-          "text": "Tủ đựng các loại cà phê, bột thức uống\ncủa Silver Wing. Lambda T-79 thường là\nngười pha thức uống cho cả văn phòng.\nMình nhớ vị Matcha Latta của cô ấy pha",
+          "text": "Tủ đựng các loại cà phê, bột thức uống\ncủa Silver Wing. Lambda T-79 thường là\nngười pha thức uống cho cả văn phòng.",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -583,10 +597,10 @@ window.WCF_DIALOGUE_DATA = {
           "source": "Map003 / Event 15 PROP COFFEE CABINET [E015] / Trang 1 / Lệnh 1"
         },
         {
-          "id": "m003-e015-p01-c0006",
+          "id": "m003-e015-p01-c0005",
           "kind": "dialogue",
           "speaker": "",
-          "text": "quá.",
+          "text": "Mình nhớ vị Matcha Latta\ncủa cô ấy pha quá.",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -594,7 +608,7 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map003 / Event 15 PROP COFFEE CABINET [E015] / Trang 1 / Lệnh 6"
+          "source": "Map003 / Event 15 PROP COFFEE CABINET [E015] / Trang 1 / Lệnh 5"
         }
       ],
       "mapId": 3,
@@ -820,7 +834,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Khỏi, tôi biết thừa. Nhưng rồi\nsao không nộp vậy?",
           "face": "Quy_Dongphuc_Emote.png",
           "faceName": "Quy_Dongphuc_Emote",
-          "faceIndex": 5,
+          "faceIndex": 2,
           "pop": true,
           "popTarget": 0,
           "background": 0,
@@ -845,10 +859,10 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m003-e022-p01-c0016",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "Ra là vậy. Thôi thì tháng này cậu\nnên nộp luôn đi, đừng chần chừ.",
+          "text": "Ra là vậy. Thôi thì tháng này\ncậu nên nộp luôn đi, đừng chần\nchừ.",
           "face": "Quy_Dongphuc_Emote.png",
           "faceName": "Quy_Dongphuc_Emote",
-          "faceIndex": 6,
+          "faceIndex": 5,
           "pop": true,
           "popTarget": 0,
           "background": 0,
@@ -856,7 +870,7 @@ window.WCF_DIALOGUE_DATA = {
           "source": "Map003 / Event 22 SCN-SW-003 OFFICE BANTER [E022] / Trang 1 / Lệnh 16"
         },
         {
-          "id": "m003-e022-p01-c0020",
+          "id": "m003-e022-p01-c0021",
           "kind": "dialogue",
           "speaker": "Alpha C-61",
           "text": "Ê, gì ác vậy hai má?",
@@ -867,7 +881,7 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 5,
           "background": 0,
           "position": 2,
-          "source": "Map003 / Event 22 SCN-SW-003 OFFICE BANTER [E022] / Trang 1 / Lệnh 20"
+          "source": "Map003 / Event 22 SCN-SW-003 OFFICE BANTER [E022] / Trang 1 / Lệnh 21"
         }
       ],
       "mapId": 3,
@@ -1287,7 +1301,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m003-e025-p02-c0001",
           "kind": "dialogue",
           "speaker": "",
-          "text": "Có tin nhắn thoại mới. “ Iota F-40 đây.\nOmega D-13 đang nghe đúng không? Hãy\nnhắn lại với cô ấy rằng tôi sẽ đến phụ,\nđừng có mà hủy hẹn với tôi! “.",
+          "text": "Có tin nhắn thoại mới.",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -1298,10 +1312,24 @@ window.WCF_DIALOGUE_DATA = {
           "source": "Map003 / Event 25 OFFICE SWITCH INTERACTION [E025] / Trang 2 / Lệnh 1"
         },
         {
+          "id": "m003-e025-p02-c0003",
+          "kind": "dialogue",
+          "speaker": "",
+          "text": "“Iota F-40 đây.\nOmega D-13 đang nghe đúng không?”",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
+          "pop": false,
+          "popTarget": null,
+          "background": 0,
+          "position": 1,
+          "source": "Map003 / Event 25 OFFICE SWITCH INTERACTION [E025] / Trang 2 / Lệnh 3"
+        },
+        {
           "id": "m003-e025-p02-c0006",
           "kind": "dialogue",
           "speaker": "",
-          "text": "Khả năng nhìn trước tương lai của Iota\nF-40 đáng sợ thật đấy…Sao cô ấy biết tôi\nđang nghe máy vậy? Đành phải báo lại cho\nBeta M-34 thôi.",
+          "text": "“Hãy nhắn lại với cô ấy rằng tôi sẽ đến\nphụ, đừng có mà hủy hẹn với tôi!”",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -1310,6 +1338,34 @@ window.WCF_DIALOGUE_DATA = {
           "background": 0,
           "position": 1,
           "source": "Map003 / Event 25 OFFICE SWITCH INTERACTION [E025] / Trang 2 / Lệnh 6"
+        },
+        {
+          "id": "m003-e025-p02-c0009",
+          "kind": "dialogue",
+          "speaker": "",
+          "text": "Khả năng nhìn trước tương lai của Iota\nF-40 đáng sợ thật đấy…",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
+          "pop": false,
+          "popTarget": null,
+          "background": 0,
+          "position": 1,
+          "source": "Map003 / Event 25 OFFICE SWITCH INTERACTION [E025] / Trang 2 / Lệnh 9"
+        },
+        {
+          "id": "m003-e025-p02-c0012",
+          "kind": "dialogue",
+          "speaker": "",
+          "text": "Sao cô ấy biết tôi đang nghe máy vậy?\nĐành phải báo lại cho Beta M-34 thôi.",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
+          "pop": false,
+          "popTarget": null,
+          "background": 0,
+          "position": 1,
+          "source": "Map003 / Event 25 OFFICE SWITCH INTERACTION [E025] / Trang 2 / Lệnh 12"
         }
       ],
       "mapId": 3,
@@ -1399,7 +1455,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Bất an cái gì cơ?",
           "face": "Quy_Dongphuc_Emote.png",
           "faceName": "Quy_Dongphuc_Emote",
-          "faceIndex": 6,
+          "faceIndex": 2,
           "pop": true,
           "popTarget": 0,
           "background": 0,
@@ -1413,7 +1469,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Nãy giờ ngồi kiểm tra lại đống\ntài liệu này, tôi cứ thấy có gì\nđó sai sai mà không biết nó sai ở\nđâu ấy.",
           "face": "AlphaC61_Emote.png",
           "faceName": "AlphaC61_Emote",
-          "faceIndex": 4,
+          "faceIndex": 3,
           "pop": true,
           "popTarget": 5,
           "background": 0,
@@ -1577,10 +1633,10 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m003-e027-p02-c0005",
           "kind": "dialogue",
           "speaker": "Alpha C-61",
-          "text": "Gamma A-36 với Epsilon B-21 có gì\nđó mờ ám…?",
+          "text": "Gamma A-36 với Epsilon B-21 có\ngì đó mờ ám…?",
           "face": "AlphaC61_Emote.png",
           "faceName": "AlphaC61_Emote",
-          "faceIndex": 4,
+          "faceIndex": 5,
           "pop": true,
           "popTarget": 5,
           "background": 0,
@@ -1622,7 +1678,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Đâu ra! Nếu nói thế thì cậu với\nIota F-40…",
           "face": "AlphaC61_Emote.png",
           "faceName": "AlphaC61_Emote",
-          "faceIndex": 6,
+          "faceIndex": 4,
           "pop": true,
           "popTarget": 5,
           "background": 0,
@@ -2594,7 +2650,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m003-e060-p01-c0001",
           "kind": "dialogue",
           "speaker": "",
-          "text": "Tủ vũ khí của văn phòng. Delta P-97\nkhông những là người bảo dưỡng chúng mà\ncòn là người cung cấp cho văn phòng\nnhiều vũ khí độc lạ mà anh ấy tự sáng",
+          "text": "Tủ vũ khí của văn phòng. Delta P-97\nkhông những là người bảo dưỡng chúng",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -2605,10 +2661,10 @@ window.WCF_DIALOGUE_DATA = {
           "source": "Map003 / Event 60 OFFICE FURNITURE SOUTH M [E060] / Trang 1 / Lệnh 1"
         },
         {
-          "id": "m003-e060-p01-c0006",
+          "id": "m003-e060-p01-c0004",
           "kind": "dialogue",
           "speaker": "",
-          "text": "chế.",
+          "text": "mà còn là người cung cấp cho\nvăn phòng nhiều vũ khí độc lạ\nmà anh ấy tự sáng chế.",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -2616,7 +2672,7 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map003 / Event 60 OFFICE FURNITURE SOUTH M [E060] / Trang 1 / Lệnh 6"
+          "source": "Map003 / Event 60 OFFICE FURNITURE SOUTH M [E060] / Trang 1 / Lệnh 4"
         }
       ],
       "mapId": 3,
@@ -2635,7 +2691,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m003-e061-p01-c0001",
           "kind": "dialogue",
           "speaker": "",
-          "text": "Tủ vũ khí của văn phòng. Delta P-97\nkhông những là người bảo dưỡng chúng mà\ncòn là người cung cấp cho văn phòng\nnhiều vũ khí độc lạ mà anh ấy tự sáng",
+          "text": "Tủ vũ khí của văn phòng. Delta P-97\nkhông những là người bảo dưỡng chúng",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -2646,10 +2702,10 @@ window.WCF_DIALOGUE_DATA = {
           "source": "Map003 / Event 61 OFFICE FURNITURE SOUTH N [E061] / Trang 1 / Lệnh 1"
         },
         {
-          "id": "m003-e061-p01-c0006",
+          "id": "m003-e061-p01-c0004",
           "kind": "dialogue",
           "speaker": "",
-          "text": "chế.",
+          "text": "mà còn là người cung cấp cho\nvăn phòng nhiều vũ khí độc lạ\nmà anh ấy tự sáng chế.",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -2657,7 +2713,7 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map003 / Event 61 OFFICE FURNITURE SOUTH N [E061] / Trang 1 / Lệnh 6"
+          "source": "Map003 / Event 61 OFFICE FURNITURE SOUTH N [E061] / Trang 1 / Lệnh 4"
         }
       ],
       "mapId": 3,
@@ -2752,7 +2808,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m003-e064-p01-c0022",
           "kind": "dialogue",
           "speaker": "",
-          "text": "Bad end: chạm cỏ không phải lúc nào cũng\ntốt",
+          "text": "Bad end:\nchạm cỏ không phải lúc nào cũng tốt",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -2857,10 +2913,10 @@ window.WCF_DIALOGUE_DATA = {
       "end": "Hết nội dung của event/page này",
       "frames": [
         {
-          "id": "m006-e004-p01-c0018",
+          "id": "m006-e004-p01-c0017",
           "kind": "dialogue",
           "speaker": "",
-          "text": "\\cbm Vừa bước khỏi cửa Văn Phòng Silver Wing,\nđôi mắt của tôi ngay lập tức bị ánh nắng\nlàm cho choáng váng suýt ngã lăn ra nền\nđất.",
+          "text": "\\cbm Vừa bước khỏi cửa Văn Phòng\nSilver Wing, đôi mắt của tôi ngay\nlập tức bị ánh nắng làm cho choáng\nváng suýt ngã lăn ra nền đất.",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -2868,13 +2924,13 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 1,
-          "source": "Map006 / Event 4 SCN-CITY-001 EXIT SILVER WING [E004] / Trang 1 / Lệnh 18"
+          "source": "Map006 / Event 4 SCN-CITY-001 EXIT SILVER WING [E004] / Trang 1 / Lệnh 17"
         },
         {
-          "id": "m006-e004-p01-c0025",
+          "id": "m006-e004-p01-c0024",
           "kind": "dialogue",
           "speaker": "",
-          "text": "\\cbm Đã hơn ba ngày rồi tôi không được ngủ vì\nphải liên tục săn lùng quái vật vực sâu\nlẫn giải quyết hồ sơ vụ án tồn đọng\ntrong năm",
+          "text": "\\cbm Đã hơn ba ngày rồi tôi không\nđược ngủ vì phải liên tục săn lùng\nquái vật vực sâu lẫn giải quyết hồ sơ\nvụ án tồn đọng trong năm",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -2882,13 +2938,13 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map006 / Event 4 SCN-CITY-001 EXIT SILVER WING [E004] / Trang 1 / Lệnh 25"
+          "source": "Map006 / Event 4 SCN-CITY-001 EXIT SILVER WING [E004] / Trang 1 / Lệnh 24"
         },
         {
-          "id": "m006-e004-p01-c0030",
+          "id": "m006-e004-p01-c0029",
           "kind": "dialogue",
           "speaker": "",
-          "text": "\\cbm Không biết Shylvie có biết phép thuật\nnào liên quan đến sấy khô quần áo cấp\ntốc không nhỉ? Nếu có thì tôi phải vòi\nhọc cho bằng được!",
+          "text": "\\cbm Không biết Shylvie có biết\nphép thuật nào liên quan đến\nsấy khô quần áo cấp tốc không nhỉ?\nNếu có thì tôi phải học luôn!",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -2896,13 +2952,13 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map006 / Event 4 SCN-CITY-001 EXIT SILVER WING [E004] / Trang 1 / Lệnh 30"
+          "source": "Map006 / Event 4 SCN-CITY-001 EXIT SILVER WING [E004] / Trang 1 / Lệnh 29"
         },
         {
-          "id": "m006-e004-p01-c0044",
+          "id": "m006-e004-p01-c0043",
           "kind": "dialogue",
           "speaker": "",
-          "text": "\\cbm Có tiếng gì quen lắm, mình nghe ở đâu\nrồi nhỉ",
+          "text": "\\cbm Có tiếng gì quen lắm,\nmình nghe ở đâu rồi nhỉ",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -2910,10 +2966,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map006 / Event 4 SCN-CITY-001 EXIT SILVER WING [E004] / Trang 1 / Lệnh 44"
+          "source": "Map006 / Event 4 SCN-CITY-001 EXIT SILVER WING [E004] / Trang 1 / Lệnh 43"
         },
         {
-          "id": "m006-e004-p01-c0047",
+          "id": "m006-e004-p01-c0046",
           "kind": "dialogue",
           "speaker": "",
           "text": "\\cbm À ừ nhỉ! Nó là tiếng báo tin nhắn mà!!",
@@ -2924,13 +2980,13 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map006 / Event 4 SCN-CITY-001 EXIT SILVER WING [E004] / Trang 1 / Lệnh 47"
+          "source": "Map006 / Event 4 SCN-CITY-001 EXIT SILVER WING [E004] / Trang 1 / Lệnh 46"
         },
         {
-          "id": "m006-e004-p01-c0049",
+          "id": "m006-e004-p01-c0048",
           "kind": "dialogue",
           "speaker": "",
-          "text": "\\cbm Đã ba ngày rồi chưa đụng vào điện thoại,\nkhông biết là đã lỡ bao nhiêu tin nhắn\nnhỉ?",
+          "text": "\\cbm Đã ba ngày rồi chưa đụng\nvào điện thoại, không biết là đã\nlỡ bao nhiêu tin nhắn nhỉ?",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -2938,13 +2994,13 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map006 / Event 4 SCN-CITY-001 EXIT SILVER WING [E004] / Trang 1 / Lệnh 49"
+          "source": "Map006 / Event 4 SCN-CITY-001 EXIT SILVER WING [E004] / Trang 1 / Lệnh 48"
         },
         {
-          "id": "m006-e004-p01-c0053",
+          "id": "m006-e004-p01-c0052",
           "kind": "dialogue",
           "speaker": "",
-          "text": "\\cbm Cái chế độ mã hóa chết tiệt! Mắc gì cho\nphép đọc tin nhắn mới ngay bây giờ thôi\nvậy?!",
+          "text": "\\cbm Cái chế độ mã hóa chết tiệt!\nMắc gì cho phép đọc tin nhắn mới\nngay bây giờ thôi vậy?!",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -2952,7 +3008,7 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map006 / Event 4 SCN-CITY-001 EXIT SILVER WING [E004] / Trang 1 / Lệnh 53"
+          "source": "Map006 / Event 4 SCN-CITY-001 EXIT SILVER WING [E004] / Trang 1 / Lệnh 52"
         }
       ],
       "mapId": 6,
@@ -2971,7 +3027,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m007-e002-p01-c0002",
           "kind": "dialogue",
           "speaker": "",
-          "text": "Bài học: đừng nhờn với tự nhiên",
+          "text": "Bad end:\nRút kinh nghiệm, đừng nhờn với tự nhiên.",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -2982,7 +3038,7 @@ window.WCF_DIALOGUE_DATA = {
           "source": "Map007 / Event 2 SCN-CITY-002 BAD ENDING [E002] / Trang 1 / Lệnh 2"
         },
         {
-          "id": "m007-e002-p01-c0004",
+          "id": "m007-e002-p01-c0005",
           "kind": "dialogue",
           "speaker": "",
           "text": "Badend",
@@ -2993,7 +3049,7 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map007 / Event 2 SCN-CITY-002 BAD ENDING [E002] / Trang 1 / Lệnh 4"
+          "source": "Map007 / Event 2 SCN-CITY-002 BAD ENDING [E002] / Trang 1 / Lệnh 5"
         }
       ],
       "mapId": 7,
@@ -3039,7 +3095,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m010-e002-p01-c0008",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "Chuyến xe buýt này đang vắng nên\ncòn trống nhiều chỗ. Vì muốn ngắm\nnhìn phong cảnh bên ngoài nên tôi\nquyết định ngồi ở hàng ghế cuối,",
+          "text": "Chuyến xe buýt này đang vắng nên\ncòn trống nhiều chỗ.",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
           "faceIndex": 1,
@@ -3050,10 +3106,10 @@ window.WCF_DIALOGUE_DATA = {
           "source": "Map010 / Event 2 SCN-BUS-001 CHRISTMAS GIFT PLAN [E002] / Trang 1 / Lệnh 8"
         },
         {
-          "id": "m010-e002-p01-c0013",
+          "id": "m010-e002-p01-c0011",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "ngồi ngay chiếc ghế gần cửa sổ.",
+          "text": "Vì muốn ngắm nhìn phong cảnh\nbên ngoài nên tôi quyết định ngồi\nở hàng ghế cuối, ngay chiếc ghế\ngần cửa sổ.",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
           "faceIndex": 1,
@@ -3061,21 +3117,21 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map010 / Event 2 SCN-BUS-001 CHRISTMAS GIFT PLAN [E002] / Trang 1 / Lệnh 13"
+          "source": "Map010 / Event 2 SCN-BUS-001 CHRISTMAS GIFT PLAN [E002] / Trang 1 / Lệnh 11"
         },
         {
-          "id": "m010-e002-p01-c0017",
+          "id": "m010-e002-p01-c0018",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "Nếu mà nửa kia của tôi mà ngồi ở\nvị trí này thì nó sẽ bị say xe\nđấy. Tại hàng ghế cuối nó sốc\nlắm.",
+          "text": "Nếu mà nửa kia của tôi mà ngồi ở\nvị trí này thì nó sẽ bị say xe.\nTại hàng ghế cuối nó sốc lắm.",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
-          "faceIndex": 1,
+          "faceIndex": 5,
           "pop": false,
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map010 / Event 2 SCN-BUS-001 CHRISTMAS GIFT PLAN [E002] / Trang 1 / Lệnh 17"
+          "source": "Map010 / Event 2 SCN-BUS-001 CHRISTMAS GIFT PLAN [E002] / Trang 1 / Lệnh 18"
         },
         {
           "id": "m010-e002-p01-c0022",
@@ -3095,7 +3151,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m010-e002-p01-c0027",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "Muốn có tuyết rơi thì phải lên\ncác tỉnh vùng cao, khi ấy sẽ thấy\ntuyết rơi trắng xóa ngợp cả bầu\ntrời, phủ một tấm mền trắng lên",
+          "text": "Muốn có tuyết rơi thì phải lên\ncác tỉnh vùng cao, khi ấy sẽ thấy\ntuyết rơi trắng xóa ngợp\ncả bầu trời",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
           "faceIndex": 1,
@@ -3109,7 +3165,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m010-e002-p01-c0032",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "cỏ cây khắp bốn phương trời.",
+          "text": "phủ một tấm mền trắng lên\ncỏ cây khắp bốn phương trời.",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
           "faceIndex": 1,
@@ -3120,10 +3176,10 @@ window.WCF_DIALOGUE_DATA = {
           "source": "Map010 / Event 2 SCN-BUS-001 CHRISTMAS GIFT PLAN [E002] / Trang 1 / Lệnh 32"
         },
         {
-          "id": "m010-e002-p01-c0036",
+          "id": "m010-e002-p01-c0037",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "Văn phòng Wanderer thì nằm trong\nkhu vực nơi mà không có sự khác\nbiệt rõ rệt giữa bốn mùa trong\nnăm. Làm sao để có thể tạo ra bầu",
+          "text": "Văn phòng Wanderer thì nằm\ntrong khu vực nơi mà không\ncó sự khác biệt rõ rệt giữa\nbốn mùa trong năm",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
           "faceIndex": 1,
@@ -3131,13 +3187,13 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map010 / Event 2 SCN-BUS-001 CHRISTMAS GIFT PLAN [E002] / Trang 1 / Lệnh 36"
+          "source": "Map010 / Event 2 SCN-BUS-001 CHRISTMAS GIFT PLAN [E002] / Trang 1 / Lệnh 37"
         },
         {
-          "id": "m010-e002-p01-c0041",
+          "id": "m010-e002-p01-c0042",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "không khí giáng sinh giống hệt\nnhư các phim bộ mà tôi đã xem\nnhỉ?",
+          "text": " Làm sao để có thể tạo ra\nbầu không khí giáng sinh\ngiống hệt như các phim bộ\nmà tôi đã xem nhỉ?",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
           "faceIndex": 1,
@@ -3145,13 +3201,13 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map010 / Event 2 SCN-BUS-001 CHRISTMAS GIFT PLAN [E002] / Trang 1 / Lệnh 41"
+          "source": "Map010 / Event 2 SCN-BUS-001 CHRISTMAS GIFT PLAN [E002] / Trang 1 / Lệnh 42"
         },
         {
-          "id": "m010-e002-p01-c0045",
+          "id": "m010-e002-p01-c0047",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "A đúng rồi! Tôi có Sierra mà!!\nTôi có thể đưa ra yêu cầu cho\nSierra điều chỉnh không gian cho\ncả văn phòng ngập trong tuyết là",
+          "text": "A đúng rồi! Tôi có Sierra mà!!",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
           "faceIndex": 0,
@@ -3159,13 +3215,13 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map010 / Event 2 SCN-BUS-001 CHRISTMAS GIFT PLAN [E002] / Trang 1 / Lệnh 45"
+          "source": "Map010 / Event 2 SCN-BUS-001 CHRISTMAS GIFT PLAN [E002] / Trang 1 / Lệnh 47"
         },
         {
-          "id": "m010-e002-p01-c0050",
+          "id": "m010-e002-p01-c0049",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "được!",
+          "text": "Tôi có thể đưa ra yêu cầu cho\nSierra điều chỉnh không gian của\ncả văn phòng ngập trong\ntuyết là được!",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
           "faceIndex": 0,
@@ -3173,13 +3229,13 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map010 / Event 2 SCN-BUS-001 CHRISTMAS GIFT PLAN [E002] / Trang 1 / Lệnh 50"
+          "source": "Map010 / Event 2 SCN-BUS-001 CHRISTMAS GIFT PLAN [E002] / Trang 1 / Lệnh 49"
         },
         {
-          "id": "m010-e002-p01-c0052",
+          "id": "m010-e002-p01-c0054",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "Sau đó là trang trí theo kiểu\ngiáng sinh nhất có thể! Tôi quả\nlà thiên tài! Sierra là AI tuyệt\nvời nhất mà tôi chôm được từ",
+          "text": "Sau đó là trang trí theo kiểu\ngiáng sinh nhất có thể!",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
           "faceIndex": 1,
@@ -3187,13 +3243,13 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map010 / Event 2 SCN-BUS-001 CHRISTMAS GIFT PLAN [E002] / Trang 1 / Lệnh 52"
+          "source": "Map010 / Event 2 SCN-BUS-001 CHRISTMAS GIFT PLAN [E002] / Trang 1 / Lệnh 54"
         },
         {
           "id": "m010-e002-p01-c0057",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "Poseidon mà! Nhất định Sierra sẽ\nlàm được!!",
+          "text": "Tôi quả là thiên tài!\nSierra là AI tuyệt vời nhất mà\ntôi chôm được từ Poseidon!!\nNhất định Sierra sẽ làm được!!",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
           "faceIndex": 1,
@@ -3204,10 +3260,10 @@ window.WCF_DIALOGUE_DATA = {
           "source": "Map010 / Event 2 SCN-BUS-001 CHRISTMAS GIFT PLAN [E002] / Trang 1 / Lệnh 57"
         },
         {
-          "id": "m010-e002-p01-c0062",
+          "id": "m010-e002-p01-c0064",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "\" The choosen one \"….\" The\nchoosen one \"….Ai sẽ là người\nđược chọn đây?",
+          "text": "\" The choosen one \"",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
           "faceIndex": 5,
@@ -3215,16 +3271,16 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map010 / Event 2 SCN-BUS-001 CHRISTMAS GIFT PLAN [E002] / Trang 1 / Lệnh 62"
+          "source": "Map010 / Event 2 SCN-BUS-001 CHRISTMAS GIFT PLAN [E002] / Trang 1 / Lệnh 64"
         },
         {
           "id": "m010-e002-p01-c0066",
           "kind": "dialogue",
-          "speaker": "Leo",
-          "text": "Người đầu tiên mà tôi nghĩ tới đó\nlà Leo. Leo Murasami, một ma cà\nrồng 2000 tuổi đến từ chiều không\ngian Luminous.",
-          "face": "Leo_Normal_Emote.png",
-          "faceName": "Leo_Normal_Emote",
-          "faceIndex": 0,
+          "speaker": "Hải Quỳ",
+          "text": "….",
+          "face": "HaiQuy_Thuongphuc_Emote.png",
+          "faceName": "HaiQuy_Thuongphuc_Emote",
+          "faceIndex": 5,
           "pop": false,
           "popTarget": null,
           "background": 0,
@@ -3232,13 +3288,27 @@ window.WCF_DIALOGUE_DATA = {
           "source": "Map010 / Event 2 SCN-BUS-001 CHRISTMAS GIFT PLAN [E002] / Trang 1 / Lệnh 66"
         },
         {
-          "id": "m010-e002-p01-c0071",
+          "id": "m010-e002-p01-c0068",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "Không biết ở chiều không gian ấy\nngười ta sẽ tổ chức giáng sinh và\ntặng quà cho nhau như thế nào\nnhỉ? Leo tuy dễ tính nhất",
+          "text": "\" The choosen one \"\nAi sẽ là người được chọn đây?",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
-          "faceIndex": 1,
+          "faceIndex": 5,
+          "pop": false,
+          "popTarget": null,
+          "background": 0,
+          "position": 2,
+          "source": "Map010 / Event 2 SCN-BUS-001 CHRISTMAS GIFT PLAN [E002] / Trang 1 / Lệnh 68"
+        },
+        {
+          "id": "m010-e002-p01-c0071",
+          "kind": "dialogue",
+          "speaker": "Leo",
+          "text": "Leo là người đầu tiên\nmà tôi nghĩ tới.",
+          "face": "Leo_Normal_Emote.png",
+          "faceName": "Leo_Normal_Emote",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
@@ -3246,10 +3316,24 @@ window.WCF_DIALOGUE_DATA = {
           "source": "Map010 / Event 2 SCN-BUS-001 CHRISTMAS GIFT PLAN [E002] / Trang 1 / Lệnh 71"
         },
         {
-          "id": "m010-e002-p01-c0076",
+          "id": "m010-e002-p01-c0074",
+          "kind": "dialogue",
+          "speaker": "Leo",
+          "text": "Leo Murasami, một ma cà\nrồng 2000 tuổi đến từ chiều không\ngian Luminous.",
+          "face": "Leo_Normal_Emote.png",
+          "faceName": "Leo_Normal_Emote",
+          "faceIndex": 0,
+          "pop": false,
+          "popTarget": null,
+          "background": 0,
+          "position": 2,
+          "source": "Map010 / Event 2 SCN-BUS-001 CHRISTMAS GIFT PLAN [E002] / Trang 1 / Lệnh 74"
+        },
+        {
+          "id": "m010-e002-p01-c0078",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "Wanderer nhưng đâu thể nào tặng\nquà tùy tiện cho ổng được.",
+          "text": "Không biết ở chiều không gian ấy\nngười ta sẽ tổ chức giáng sinh và\ntặng quà cho nhau như thế nào\nnhỉ?",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
           "faceIndex": 1,
@@ -3257,13 +3341,13 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map010 / Event 2 SCN-BUS-001 CHRISTMAS GIFT PLAN [E002] / Trang 1 / Lệnh 76"
+          "source": "Map010 / Event 2 SCN-BUS-001 CHRISTMAS GIFT PLAN [E002] / Trang 1 / Lệnh 78"
         },
         {
-          "id": "m010-e002-p01-c0081",
+          "id": "m010-e002-p01-c0083",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "Tặng cho ông ấy một chiếc khăn\nlen cũng là ý hay. Ý định ban đầu\ncủa tôi là tặng cho ông ấy một\nthanh Katana mới nhưng mà tôi tìm",
+          "text": "Leo tuy dễ tính nhất Wanderer\nnhưng đâu thể nào tặng quà\ntùy tiện cho ổng được.",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
           "faceIndex": 1,
@@ -3271,13 +3355,13 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map010 / Event 2 SCN-BUS-001 CHRISTMAS GIFT PLAN [E002] / Trang 1 / Lệnh 81"
+          "source": "Map010 / Event 2 SCN-BUS-001 CHRISTMAS GIFT PLAN [E002] / Trang 1 / Lệnh 83"
         },
         {
-          "id": "m010-e002-p01-c0086",
+          "id": "m010-e002-p01-c0089",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "mãi vẫn chưa có thanh nào tốt\nbằng thanh mà Leo đang dùng hiện\ntại.",
+          "text": "Tặng cho ông ấy một chiếc khăn\nlen cũng là ý hay.",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
           "faceIndex": 1,
@@ -3285,13 +3369,41 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map010 / Event 2 SCN-BUS-001 CHRISTMAS GIFT PLAN [E002] / Trang 1 / Lệnh 86"
+          "source": "Map010 / Event 2 SCN-BUS-001 CHRISTMAS GIFT PLAN [E002] / Trang 1 / Lệnh 89"
         },
         {
-          "id": "m010-e002-p01-c0090",
+          "id": "m010-e002-p01-c0092",
+          "kind": "dialogue",
+          "speaker": "Hải Quỳ",
+          "text": "Ý định ban đầu của tôi là\ntặng cho ông ấy một thanh\nKatana mới",
+          "face": "HaiQuy_Thuongphuc_Emote.png",
+          "faceName": "HaiQuy_Thuongphuc_Emote",
+          "faceIndex": 1,
+          "pop": false,
+          "popTarget": null,
+          "background": 0,
+          "position": 2,
+          "source": "Map010 / Event 2 SCN-BUS-001 CHRISTMAS GIFT PLAN [E002] / Trang 1 / Lệnh 92"
+        },
+        {
+          "id": "m010-e002-p01-c0096",
+          "kind": "dialogue",
+          "speaker": "Hải Quỳ",
+          "text": "nhưng mà tôi tìm mãi vẫn chưa\ncó thanh nào tốt bằng thanh hơn\nLeo đang dùng hiện tại.",
+          "face": "HaiQuy_Thuongphuc_Emote.png",
+          "faceName": "HaiQuy_Thuongphuc_Emote",
+          "faceIndex": 1,
+          "pop": false,
+          "popTarget": null,
+          "background": 0,
+          "position": 2,
+          "source": "Map010 / Event 2 SCN-BUS-001 CHRISTMAS GIFT PLAN [E002] / Trang 1 / Lệnh 96"
+        },
+        {
+          "id": "m010-e002-p01-c0100",
           "kind": "dialogue",
           "speaker": "CV",
-          "text": "Tiếp đến là Shylvie. Shirogane\nShylvie, một pháp sư cận chiến\ndùng khiên sở hữu một mái tóc màu\nxanh dương đậm nhất mà tôi từng",
+          "text": "Tiếp đến là Shylvie.",
           "face": "CV_Normal.png",
           "faceName": "CV_Normal",
           "faceIndex": 1,
@@ -3299,43 +3411,15 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map010 / Event 2 SCN-BUS-001 CHRISTMAS GIFT PLAN [E002] / Trang 1 / Lệnh 90"
-        },
-        {
-          "id": "m010-e002-p01-c0095",
-          "kind": "dialogue",
-          "speaker": "CV",
-          "text": "thấy.",
-          "face": "CV_Normal.png",
-          "faceName": "CV_Normal",
-          "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
-          "background": 0,
-          "position": 2,
-          "source": "Map010 / Event 2 SCN-BUS-001 CHRISTMAS GIFT PLAN [E002] / Trang 1 / Lệnh 95"
-        },
-        {
-          "id": "m010-e002-p01-c0097",
-          "kind": "dialogue",
-          "speaker": "Hải Quỳ",
-          "text": "Suốt từ lúc thành lập văn phòng\nWanderer đến giờ, Shylvie luôn\nnói về niềm đam mê và yêu thích\ncủa mình dành cho những chiếc",
-          "face": "HaiQuy_Thuongphuc_Emote.png",
-          "faceName": "HaiQuy_Thuongphuc_Emote",
-          "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
-          "background": 0,
-          "position": 2,
-          "source": "Map010 / Event 2 SCN-BUS-001 CHRISTMAS GIFT PLAN [E002] / Trang 1 / Lệnh 97"
+          "source": "Map010 / Event 2 SCN-BUS-001 CHRISTMAS GIFT PLAN [E002] / Trang 1 / Lệnh 100"
         },
         {
           "id": "m010-e002-p01-c0102",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
-          "text": "khiên.",
-          "face": "HaiQuy_Thuongphuc_Emote.png",
-          "faceName": "HaiQuy_Thuongphuc_Emote",
+          "speaker": "CV",
+          "text": "Shirogane Shylvie, một pháp sư\ncận chiến dùng khiên sở hữu một\nmái tóc màu xanh dương đậm nhất\nmà tôi từng thấy.",
+          "face": "CV_Normal.png",
+          "faceName": "CV_Normal",
           "faceIndex": 1,
           "pop": false,
           "popTarget": null,
@@ -3344,10 +3428,10 @@ window.WCF_DIALOGUE_DATA = {
           "source": "Map010 / Event 2 SCN-BUS-001 CHRISTMAS GIFT PLAN [E002] / Trang 1 / Lệnh 102"
         },
         {
-          "id": "m010-e002-p01-c0106",
+          "id": "m010-e002-p01-c0107",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "Tôi cũng nghĩ rằng mình nên tặng\nkhiên cho Shylvie. Cơ mà, đợt\nsinh nhật vừa rồi tôi cũng đã\ntặng khiên cho Shylvie rồi, không",
+          "text": "Suốt từ lúc thành lập văn phòng\nWanderer đến giờ, Shylvie luôn\nnói về niềm đam mê",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
           "faceIndex": 1,
@@ -3355,13 +3439,13 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map010 / Event 2 SCN-BUS-001 CHRISTMAS GIFT PLAN [E002] / Trang 1 / Lệnh 106"
+          "source": "Map010 / Event 2 SCN-BUS-001 CHRISTMAS GIFT PLAN [E002] / Trang 1 / Lệnh 107"
         },
         {
           "id": "m010-e002-p01-c0111",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "biết có nên tặng thêm không nhỉ?",
+          "text": "và yêu thích của mình dành\ncho những chiếc khiên.",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
           "faceIndex": 1,
@@ -3372,10 +3456,38 @@ window.WCF_DIALOGUE_DATA = {
           "source": "Map010 / Event 2 SCN-BUS-001 CHRISTMAS GIFT PLAN [E002] / Trang 1 / Lệnh 111"
         },
         {
-          "id": "m010-e002-p01-c0113",
+          "id": "m010-e002-p01-c0116",
+          "kind": "dialogue",
+          "speaker": "Hải Quỳ",
+          "text": "Tôi cũng nghĩ rằng mình nên tặng\nkhiên cho Shylvie. Cơ mà, đợt\nsinh nhật vừa rồi tôi cũng đã\ntặng khiên cho Shylvie rồi...",
+          "face": "HaiQuy_Thuongphuc_Emote.png",
+          "faceName": "HaiQuy_Thuongphuc_Emote",
+          "faceIndex": 1,
+          "pop": false,
+          "popTarget": null,
+          "background": 0,
+          "position": 2,
+          "source": "Map010 / Event 2 SCN-BUS-001 CHRISTMAS GIFT PLAN [E002] / Trang 1 / Lệnh 116"
+        },
+        {
+          "id": "m010-e002-p01-c0121",
+          "kind": "dialogue",
+          "speaker": "Hải Quỳ",
+          "text": "không biết có nên\ntặng thêm không nhỉ?",
+          "face": "HaiQuy_Thuongphuc_Emote.png",
+          "faceName": "HaiQuy_Thuongphuc_Emote",
+          "faceIndex": 1,
+          "pop": false,
+          "popTarget": null,
+          "background": 0,
+          "position": 2,
+          "source": "Map010 / Event 2 SCN-BUS-001 CHRISTMAS GIFT PLAN [E002] / Trang 1 / Lệnh 121"
+        },
+        {
+          "id": "m010-e002-p01-c0124",
           "kind": "dialogue",
           "speaker": "Kohi",
-          "text": "Người kế tiếp là Kohi. Cô Quỷ Cà\nPhê Kohi là một cô quỷ dễ thương\ncó niềm đam mê tột cùng với cà\nphê.",
+          "text": "Người kế tiếp là Kohi. Cô Quỷ Cà\nPhê Kohi là một cô quỷ dễ thương\ncó niềm đam mê tột cùng\nvới cà phê.",
           "face": "Kohi_Giangsinh_Emote2.png",
           "faceName": "Kohi_Giangsinh_Emote2",
           "faceIndex": 1,
@@ -3383,10 +3495,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map010 / Event 2 SCN-BUS-001 CHRISTMAS GIFT PLAN [E002] / Trang 1 / Lệnh 113"
+          "source": "Map010 / Event 2 SCN-BUS-001 CHRISTMAS GIFT PLAN [E002] / Trang 1 / Lệnh 124"
         },
         {
-          "id": "m010-e002-p01-c0118",
+          "id": "m010-e002-p01-c0129",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
           "text": "Nên món quà phù hợp nhất để tặng\ncho Kohi thì nhất định phải là cà\nphê hoặc là những bộ dụng cụ để\npha cà phê. Cơ mà nhắc đến Kohi",
@@ -3397,10 +3509,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map010 / Event 2 SCN-BUS-001 CHRISTMAS GIFT PLAN [E002] / Trang 1 / Lệnh 118"
+          "source": "Map010 / Event 2 SCN-BUS-001 CHRISTMAS GIFT PLAN [E002] / Trang 1 / Lệnh 129"
         },
         {
-          "id": "m010-e002-p01-c0123",
+          "id": "m010-e002-p01-c0134",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
           "text": "tôi mới nhận ra, ngoại trừ Kohi\nthì các thành viên trong Wanderer\nđều có đầy đủ họ tên.",
@@ -3411,10 +3523,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map010 / Event 2 SCN-BUS-001 CHRISTMAS GIFT PLAN [E002] / Trang 1 / Lệnh 123"
+          "source": "Map010 / Event 2 SCN-BUS-001 CHRISTMAS GIFT PLAN [E002] / Trang 1 / Lệnh 134"
         },
         {
-          "id": "m010-e002-p01-c0129",
+          "id": "m010-e002-p01-c0140",
           "kind": "dialogue",
           "speaker": "Hakase",
           "text": "Cuối cùng là Hakase. Hakase\nShoichi, một quỷ vương tiền nhiệm\nvừa mới gia nhập văn phòng\nWanderer.",
@@ -3425,13 +3537,13 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map010 / Event 2 SCN-BUS-001 CHRISTMAS GIFT PLAN [E002] / Trang 1 / Lệnh 129"
+          "source": "Map010 / Event 2 SCN-BUS-001 CHRISTMAS GIFT PLAN [E002] / Trang 1 / Lệnh 140"
         },
         {
-          "id": "m010-e002-p01-c0134",
+          "id": "m010-e002-p01-c0145",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "Hakase có chung sở thích lắp ráp\nmô hình giống tôi. Dạo gần đây\nthì Hakase đang mất kiểm soát sức\nmạnh của mình nên đêm nào tôi",
+          "text": "Hakase có chung sở thích lắp ráp\nmô hình giống tôi. Dạo gần đây\nthì Hakase đang mất kiểm soát sức\nmạnh của mình",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
           "faceIndex": 1,
@@ -3439,13 +3551,13 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map010 / Event 2 SCN-BUS-001 CHRISTMAS GIFT PLAN [E002] / Trang 1 / Lệnh 134"
+          "source": "Map010 / Event 2 SCN-BUS-001 CHRISTMAS GIFT PLAN [E002] / Trang 1 / Lệnh 145"
         },
         {
-          "id": "m010-e002-p01-c0139",
+          "id": "m010-e002-p01-c0150",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "cũng thấy ông ấy ra ngoài sân tập\nkiểm soát sức mạnh.",
+          "text": "nên đêm nào tôi cũng thấy\nông ấy ra ngoài sân tập\nkiểm soát sức mạnh.",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
           "faceIndex": 1,
@@ -3453,13 +3565,13 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map010 / Event 2 SCN-BUS-001 CHRISTMAS GIFT PLAN [E002] / Trang 1 / Lệnh 139"
+          "source": "Map010 / Event 2 SCN-BUS-001 CHRISTMAS GIFT PLAN [E002] / Trang 1 / Lệnh 150"
         },
         {
-          "id": "m010-e002-p01-c0142",
+          "id": "m010-e002-p01-c0154",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "Hay là mua cho ông ấy một cuốn\nsách pháp thuật nhỉ? Sách pháp\nthuật cũng là lựa chọn không tồi\nấy. Vì tôi biết chính xác tôi nên",
+          "text": "Hay là mua cho ông ấy một cuốn\nsách pháp thuật nhỉ?",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
           "faceIndex": 3,
@@ -3467,13 +3579,13 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map010 / Event 2 SCN-BUS-001 CHRISTMAS GIFT PLAN [E002] / Trang 1 / Lệnh 142"
+          "source": "Map010 / Event 2 SCN-BUS-001 CHRISTMAS GIFT PLAN [E002] / Trang 1 / Lệnh 154"
         },
         {
-          "id": "m010-e002-p01-c0147",
+          "id": "m010-e002-p01-c0157",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "mua cho Hakase quyển nào rồi!",
+          "text": "Sách pháp thuật cũng là lựa chọn\nkhông tồi! Vì tôi biết\nchính xác tôi nên mua\ncho Hakase quyển nào rồi!",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
           "faceIndex": 3,
@@ -3481,13 +3593,13 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map010 / Event 2 SCN-BUS-001 CHRISTMAS GIFT PLAN [E002] / Trang 1 / Lệnh 147"
+          "source": "Map010 / Event 2 SCN-BUS-001 CHRISTMAS GIFT PLAN [E002] / Trang 1 / Lệnh 157"
         },
         {
-          "id": "m010-e002-p01-c0149",
+          "id": "m010-e002-p01-c0162",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "Cơ mà trước tiên mình phải tìm\nchỗ để mua quà đã!! Mình nên đi\nđâu nhỉ?",
+          "text": "Cơ mà trước tiên mình phải tìm\nchỗ để mua quà đã!!\nMình nên đi đâu nhỉ?",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
           "faceIndex": 0,
@@ -3495,10 +3607,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map010 / Event 2 SCN-BUS-001 CHRISTMAS GIFT PLAN [E002] / Trang 1 / Lệnh 149"
+          "source": "Map010 / Event 2 SCN-BUS-001 CHRISTMAS GIFT PLAN [E002] / Trang 1 / Lệnh 162"
         },
         {
-          "id": "m010-e002-p01-choice-c0154",
+          "id": "m010-e002-p01-choice-c0167",
           "kind": "choice",
           "title": "Lựa chọn xuất hiện trong game",
           "text": "1. Tới siêu thị\n2. Tới văn phòng Wanderer\n3. Xuống Atlantis\n4. Mua mì cay",
@@ -3508,41 +3620,13 @@ window.WCF_DIALOGUE_DATA = {
             "Xuống Atlantis",
             "Mua mì cay"
           ],
-          "source": "Map010 / Event 2 SCN-BUS-001 CHRISTMAS GIFT PLAN [E002] / Trang 1 / Lệnh 154"
-        },
-        {
-          "id": "m010-e002-p01-c0156",
-          "kind": "dialogue",
-          "speaker": "Hải Quỳ",
-          "text": "Siêu thị có vẻ là lựa chọn an\ntoàn nhất đó! Bởi vì siêu thị có\nquá trời là món phù hợp với đại\nđa số thành viên luôn!! Ừ, hợp lý",
-          "face": "HaiQuy_Thuongphuc_Emote.png",
-          "faceName": "HaiQuy_Thuongphuc_Emote",
-          "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
-          "background": 0,
-          "position": 2,
-          "source": "Map010 / Event 2 SCN-BUS-001 CHRISTMAS GIFT PLAN [E002] / Trang 1 / Lệnh 156"
-        },
-        {
-          "id": "m010-e002-p01-c0161",
-          "kind": "dialogue",
-          "speaker": "Hải Quỳ",
-          "text": "đó! Trạm kế tiếp là đến siêu thị\nrồi! Tự dưng thấy lòng háo hức\nghê!",
-          "face": "HaiQuy_Thuongphuc_Emote.png",
-          "faceName": "HaiQuy_Thuongphuc_Emote",
-          "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
-          "background": 0,
-          "position": 2,
-          "source": "Map010 / Event 2 SCN-BUS-001 CHRISTMAS GIFT PLAN [E002] / Trang 1 / Lệnh 161"
+          "source": "Map010 / Event 2 SCN-BUS-001 CHRISTMAS GIFT PLAN [E002] / Trang 1 / Lệnh 167"
         },
         {
           "id": "m010-e002-p01-c0169",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "Chắc ghé ngang văn phòng để thăm\nmọi người vậy. Tiện thể hỏi ý\nkiến họ xem nên đi đâu và mua gì.",
+          "text": "Siêu thị có vẻ là lựa chọn an\ntoàn nhất đó! Bởi vì siêu thị có\nquá trời là món phù hợp với đại\nđa số thành viên luôn!!",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
           "faceIndex": 1,
@@ -3553,10 +3637,10 @@ window.WCF_DIALOGUE_DATA = {
           "source": "Map010 / Event 2 SCN-BUS-001 CHRISTMAS GIFT PLAN [E002] / Trang 1 / Lệnh 169"
         },
         {
-          "id": "m010-e002-p01-c0188",
+          "id": "m010-e002-p01-c0174",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "Mua sách phép làm quà tặng\ngiáng sinh là ý tưởng không\ntồi!!",
+          "text": " Ừ, hợp lý đó!\nTrạm kế tiếp là đến siêu thị rồi!\nTự dưng thấy lòng háo hức ghê!",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
           "faceIndex": 1,
@@ -3564,13 +3648,13 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map010 / Event 2 SCN-BUS-001 CHRISTMAS GIFT PLAN [E002] / Trang 1 / Lệnh 188"
+          "source": "Map010 / Event 2 SCN-BUS-001 CHRISTMAS GIFT PLAN [E002] / Trang 1 / Lệnh 174"
         },
         {
-          "id": "m010-e002-p01-c0192",
+          "id": "m010-e002-p01-c0182",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "Lâu rồi mình cũng chưa ghé\ntiệm sách phép “ đó “ dưới\nAtlantis! Chắc là mình sẽ về",
+          "text": "Chắc ghé ngang văn phòng để thăm\nmọi người vậy. Tiện thể hỏi ý\nkiến họ xem nên đi đâu và mua gì.",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
           "faceIndex": 1,
@@ -3578,13 +3662,13 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map010 / Event 2 SCN-BUS-001 CHRISTMAS GIFT PLAN [E002] / Trang 1 / Lệnh 192"
+          "source": "Map010 / Event 2 SCN-BUS-001 CHRISTMAS GIFT PLAN [E002] / Trang 1 / Lệnh 182"
         },
         {
-          "id": "m010-e002-p01-c0196",
+          "id": "m010-e002-p01-c0201",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "nhà nghỉ ngơi một xíu rồi đi\ntiệm sách vậy!",
+          "text": "Mua sách phép làm quà tặng\ngiáng sinh là ý tưởng không tồi!!",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
           "faceIndex": 1,
@@ -3592,16 +3676,16 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map010 / Event 2 SCN-BUS-001 CHRISTMAS GIFT PLAN [E002] / Trang 1 / Lệnh 196"
+          "source": "Map010 / Event 2 SCN-BUS-001 CHRISTMAS GIFT PLAN [E002] / Trang 1 / Lệnh 201"
         },
         {
           "id": "m010-e002-p01-c0204",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "\\cbm Tự dưng trong đầu mình nghĩ\nđến mì cay. Mà nghĩ đến mì cay\nthì lại nhớ tới Leo!",
+          "text": "Lâu rồi mình cũng chưa ghé\ntiệm sách phép “ đó “ dưới\nAtlantis!",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
-          "faceIndex": 0,
+          "faceIndex": 1,
           "pop": false,
           "popTarget": null,
           "background": 0,
@@ -3612,6 +3696,34 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m010-e002-p01-c0208",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
+          "text": "Chắc là mình sẽ về nhà nghỉ ngơi\nmột xíu rồi đi tiệm sách vậy!",
+          "face": "HaiQuy_Thuongphuc_Emote.png",
+          "faceName": "HaiQuy_Thuongphuc_Emote",
+          "faceIndex": 1,
+          "pop": false,
+          "popTarget": null,
+          "background": 0,
+          "position": 2,
+          "source": "Map010 / Event 2 SCN-BUS-001 CHRISTMAS GIFT PLAN [E002] / Trang 1 / Lệnh 208"
+        },
+        {
+          "id": "m010-e002-p01-c0216",
+          "kind": "dialogue",
+          "speaker": "Hải Quỳ",
+          "text": "\\cbm Tự dưng trong đầu mình nghĩ\nđến mì cay. Mà nghĩ đến mì cay\nthì lại nhớ tới Leo!",
+          "face": "HaiQuy_Thuongphuc_Emote.png",
+          "faceName": "HaiQuy_Thuongphuc_Emote",
+          "faceIndex": 0,
+          "pop": false,
+          "popTarget": null,
+          "background": 0,
+          "position": 2,
+          "source": "Map010 / Event 2 SCN-BUS-001 CHRISTMAS GIFT PLAN [E002] / Trang 1 / Lệnh 216"
+        },
+        {
+          "id": "m010-e002-p01-c0220",
+          "kind": "dialogue",
+          "speaker": "Hải Quỳ",
           "text": "\\cbm Đây là tín hiệu sao?",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
@@ -3620,10 +3732,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map010 / Event 2 SCN-BUS-001 CHRISTMAS GIFT PLAN [E002] / Trang 1 / Lệnh 208"
+          "source": "Map010 / Event 2 SCN-BUS-001 CHRISTMAS GIFT PLAN [E002] / Trang 1 / Lệnh 220"
         },
         {
-          "id": "m010-e002-p01-c0210",
+          "id": "m010-e002-p01-c0222",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
           "text": "\\cbm Giáng sinh năm nay đãi\nổng một bữa mì cay thập cẩm\nsiêu to khổng lồ mới được!",
@@ -3634,13 +3746,13 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map010 / Event 2 SCN-BUS-001 CHRISTMAS GIFT PLAN [E002] / Trang 1 / Lệnh 210"
+          "source": "Map010 / Event 2 SCN-BUS-001 CHRISTMAS GIFT PLAN [E002] / Trang 1 / Lệnh 222"
         },
         {
-          "id": "m010-e002-p01-c0214",
+          "id": "m010-e002-p01-c0226",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "\\cbm Cái phép thuật phân tích công\nthức món ăn Hakase chỉ sẽ hữu\ndụng đây. Đến quán mì cay mà",
+          "text": "\\cbm Cái phép thuật phân tích\ncông thức món ăn Hakase chỉ\nsẽ hữu dụng đây.",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
           "faceIndex": 0,
@@ -3648,13 +3760,13 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map010 / Event 2 SCN-BUS-001 CHRISTMAS GIFT PLAN [E002] / Trang 1 / Lệnh 214"
+          "source": "Map010 / Event 2 SCN-BUS-001 CHRISTMAS GIFT PLAN [E002] / Trang 1 / Lệnh 226"
         },
         {
-          "id": "m010-e002-p01-c0218",
+          "id": "m010-e002-p01-c0230",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "\\cbm Leo yêu thích thôi!",
+          "text": "\\cbm Đến quán mì cay mà\nLeo yêu thích thôi!",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
           "faceIndex": 0,
@@ -3662,7 +3774,7 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map010 / Event 2 SCN-BUS-001 CHRISTMAS GIFT PLAN [E002] / Trang 1 / Lệnh 218"
+          "source": "Map010 / Event 2 SCN-BUS-001 CHRISTMAS GIFT PLAN [E002] / Trang 1 / Lệnh 230"
         }
       ],
       "mapId": 10,
@@ -3695,7 +3807,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m013-e001-p01-c0014",
           "kind": "dialogue",
           "speaker": "",
-          "text": "Chắc cũng hơn hai tháng rồi tôi không\nđến văn phòng. Công việc bên Silver Wing\nnhiều đến mức tôi còn không có thì giờ\nđể ăn uống nói chi là nhắn tin Leo để",
+          "text": "Chắc cũng hơn hai tháng rồi tôi không\nđến văn phòng. Công việc bên Silver Wing\nnhiều đến mức thời gian ăn uống còn\nkhông có",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -3709,7 +3821,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m013-e001-p01-c0019",
           "kind": "dialogue",
           "speaker": "",
-          "text": "xin nghỉ phép dài hạn.",
+          "text": "Huống chi là thời gian nhắn tin Leo\nxin nghỉ phép dài hạn.",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -3720,7 +3832,7 @@ window.WCF_DIALOGUE_DATA = {
           "source": "Map013 / Event 1 SCN-WANDERER-001 ARRIVAL INIT [E001] / Trang 1 / Lệnh 19"
         },
         {
-          "id": "m013-e001-p01-c0021",
+          "id": "m013-e001-p01-c0022",
           "kind": "dialogue",
           "speaker": "",
           "text": "May mà Leo dễ tính, văn phòng Wanderer\nkhông bắt buộc nhân viên phải đi làm\nthường xuyên chứ không tôi bị đuổi việc\nlâu rồi.",
@@ -3731,10 +3843,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map013 / Event 1 SCN-WANDERER-001 ARRIVAL INIT [E001] / Trang 1 / Lệnh 21"
+          "source": "Map013 / Event 1 SCN-WANDERER-001 ARRIVAL INIT [E001] / Trang 1 / Lệnh 22"
         },
         {
-          "id": "m013-e001-p01-c0026",
+          "id": "m013-e001-p01-c0027",
           "kind": "dialogue",
           "speaker": "",
           "text": "Không biết hôm nay có ai túc trực ở văn\nphòng nhỉ? Bình thường sẽ là Leo hoặc\nShylvie hoặc cả hai.",
@@ -3745,10 +3857,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map013 / Event 1 SCN-WANDERER-001 ARRIVAL INIT [E001] / Trang 1 / Lệnh 26"
+          "source": "Map013 / Event 1 SCN-WANDERER-001 ARRIVAL INIT [E001] / Trang 1 / Lệnh 27"
         },
         {
-          "id": "m013-e001-p01-c0030",
+          "id": "m013-e001-p01-c0031",
           "kind": "dialogue",
           "speaker": "",
           "text": "Ồ, y chóc! Tôi có thể cảm nhận được ma\nlực của hai người ấy đang hiện diện\ntrong văn phòng. Vô chào hỏi xíu nhỉ!",
@@ -3759,7 +3871,7 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map013 / Event 1 SCN-WANDERER-001 ARRIVAL INIT [E001] / Trang 1 / Lệnh 30"
+          "source": "Map013 / Event 1 SCN-WANDERER-001 ARRIVAL INIT [E001] / Trang 1 / Lệnh 31"
         }
       ],
       "mapId": 13,
@@ -4021,7 +4133,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m013-e019-p01-c0001",
           "kind": "dialogue",
           "speaker": "",
-          "text": "Tủ lưu trữ các bản thiết kế vũ khí,\ntrang thiết bị cho Wanderer. Nó bị đóng\nbụi luôn rồi. Chắc là mình sẽ đưa cho\nHakase xem thử để ổng mày mò ra vài món",
+          "text": "Tủ lưu trữ các bản thiết kế vũ khí,\ntrang thiết bị cho Wanderer.\nNó bị đóng bụi luôn rồi.",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -4032,10 +4144,10 @@ window.WCF_DIALOGUE_DATA = {
           "source": "Map013 / Event 19 EV019 / Trang 1 / Lệnh 1"
         },
         {
-          "id": "m013-e019-p01-c0006",
+          "id": "m013-e019-p01-c0005",
           "kind": "dialogue",
           "speaker": "",
-          "text": "trang bị xịn xò mới.",
+          "text": " Chắc là mình sẽ đưa cho Hakase xem thử\nđể ổng mày mò ra vài món trang bị\nxịn xò mới.",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -4043,7 +4155,7 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map013 / Event 19 EV019 / Trang 1 / Lệnh 6"
+          "source": "Map013 / Event 19 EV019 / Trang 1 / Lệnh 5"
         }
       ],
       "mapId": 13,
@@ -4130,7 +4242,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m013-e022-p01-c0001",
           "kind": "dialogue",
           "speaker": "",
-          "text": "Tủ lưu trữ bản sao hồ sơ thông tin khách\nhàng.",
+          "text": "Tủ lưu trữ bản sao hồ sơ\nthông tin khách hàng.",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -4265,7 +4377,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m013-e027-p01-c0001",
           "kind": "dialogue",
           "speaker": "",
-          "text": "Sao lại có con chuột đỏ nhồi bông ở đây\nvậy?",
+          "text": "Sao lại có con chuột đỏ nhồi bông\nở đây vậy?",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -4709,7 +4821,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m013-e042-p01-c0001",
           "kind": "dialogue",
           "speaker": "",
-          "text": "Bàn làm việc đã được cải tạo của Leo.\nỔng đã cải tạo ngăn kéo duy nhất của bàn\nthành một tủ lạnh có không gian vô hạn\nchỉ để ướp lạnh Sting – thức uống yêu",
+          "text": "Bàn làm việc đã được cải tạo của Leo.\nỔng đã cải tạo ngăn kéo duy nhất của bàn\nthành một tủ lạnh có không gian vô hạn",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -4720,10 +4832,10 @@ window.WCF_DIALOGUE_DATA = {
           "source": "Map013 / Event 42 EV042 / Trang 1 / Lệnh 1"
         },
         {
-          "id": "m013-e042-p01-c0006",
+          "id": "m013-e042-p01-c0005",
           "kind": "dialogue",
           "speaker": "",
-          "text": "thích của ổng.",
+          "text": "chỉ để ướp lạnh Sting – thức uống\nyêu thích của ổng.",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -4731,7 +4843,7 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map013 / Event 42 EV042 / Trang 1 / Lệnh 6"
+          "source": "Map013 / Event 42 EV042 / Trang 1 / Lệnh 5"
         }
       ],
       "mapId": 13,
@@ -4912,7 +5024,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m013-e049-p01-c0001",
           "kind": "dialogue",
           "speaker": "",
-          "text": "Ảnh chụp chung của Wanderer dịp hè vừa\nrồi.",
+          "text": "Ảnh chụp chung của Wanderer\ndịp hè vừa rồi.",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -4993,7 +5105,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m013-e052-p01-c0001",
           "kind": "dialogue",
           "speaker": "",
-          "text": "Tủ sách ma thuật nâng cao dành cho em\nbé.",
+          "text": "Tủ sách ma thuật nâng cao\ndành cho em bé.",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -5074,7 +5186,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m013-e055-p01-c0001",
           "kind": "dialogue",
           "speaker": "",
-          "text": "Máy in kiêm robot hút bụi được tặng bởi\nEden.",
+          "text": "Máy in kiêm robot hút bụi\nđược tặng bởi Eden.",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -5209,7 +5321,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m013-e060-p01-c0001",
           "kind": "dialogue",
           "speaker": "",
-          "text": "Milo viên, phô mai que, khô bò, khô gà\ncùng trứng ăn liền được nhét đầy hai\nngăn tủ. Mỗi lần mà Eden ghé qua là cả\nnhóm sẽ lôi hết mớ đồ ăn vặt trong tủ và",
+          "text": "Milo viên, phô mai que, khô bò, khô gà\ncùng trứng ăn liền được nhét đầy hai\nngăn tủ.",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -5220,10 +5332,10 @@ window.WCF_DIALOGUE_DATA = {
           "source": "Map013 / Event 60   / Trang 1 / Lệnh 1"
         },
         {
-          "id": "m013-e060-p01-c0006",
+          "id": "m013-e060-p01-c0005",
           "kind": "dialogue",
           "speaker": "",
-          "text": "ngồi ệch xuống sàn để ngồi chơi\nboardgame.",
+          "text": "Mỗi lần mà Eden ghé qua là cả\nnhóm sẽ lôi hết mớ đồ ăn vặt trong tủ\nvà ngồi ệch xuống sàn để ngồi chơi\nboardgame.",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -5231,7 +5343,7 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map013 / Event 60   / Trang 1 / Lệnh 6"
+          "source": "Map013 / Event 60   / Trang 1 / Lệnh 5"
         }
       ],
       "mapId": 13,
@@ -5411,11 +5523,11 @@ window.WCF_DIALOGUE_DATA = {
         {
           "id": "m013-e067-p01-c0002",
           "kind": "dialogue",
-          "speaker": "Face1",
+          "speaker": "Wanderer",
           "text": "Xác nhận danh tính Anizoa\nDrosallie Hexacoral Actini Dahria",
-          "face": "Face1.png",
-          "faceName": "Face1",
-          "faceIndex": 2,
+          "face": "Wanderer_Normal.png",
+          "faceName": "Wanderer_Normal",
+          "faceIndex": 0,
           "pop": true,
           "popTarget": 0,
           "background": 0,
@@ -5955,7 +6067,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m013-e096-p01-c0001",
           "kind": "dialogue",
           "speaker": "",
-          "text": "Tủ sách ngôn ngữ đa chiều không gian.\nBên trên có một cái máy fax thường xuyên\nnhả nhiệm vụ mật của Poseidon giao cho\nmình. Mỗi lần tiếng máy fax vang lên là",
+          "text": "Tủ sách ngôn ngữ đa chiều không gian.\nBên trên có một cái máy fax thường xuyên\nnhả nhiệm vụ mật của Poseidon giao.",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -5966,10 +6078,10 @@ window.WCF_DIALOGUE_DATA = {
           "source": "Map013 / Event 96 EV096 / Trang 1 / Lệnh 1"
         },
         {
-          "id": "m013-e096-p01-c0006",
+          "id": "m013-e096-p01-c0005",
           "kind": "dialogue",
           "speaker": "",
-          "text": "mỗi lần mình cảm thấy mệt mỏi.",
+          "text": "Mỗi lần tiếng máy fax vang lên là\nmỗi lần mình cảm thấy mệt mỏi.",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -5977,7 +6089,7 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map013 / Event 96 EV096 / Trang 1 / Lệnh 6"
+          "source": "Map013 / Event 96 EV096 / Trang 1 / Lệnh 5"
         }
       ],
       "mapId": 13,
@@ -6055,7 +6167,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Ôi, xin thứ lỗi!! Tại vì mình có\nxem stream bạn nên là mới tìm tới\nđây để gặp bạn…!!",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
-          "faceIndex": 5,
+          "faceIndex": 2,
           "pop": true,
           "popTarget": 0,
           "background": 0,
@@ -6077,7 +6189,7 @@ window.WCF_DIALOGUE_DATA = {
           "source": "Map013 / Event 97 SCN-WANDERER-002 LEO [E097] / Trang 1 / Lệnh 16"
         },
         {
-          "id": "m013-e097-p01-c0023",
+          "id": "m013-e097-p01-c0022",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
           "text": "LÀ TUI CHỨ AI?!",
@@ -6088,10 +6200,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 0,
           "background": 0,
           "position": 2,
-          "source": "Map013 / Event 97 SCN-WANDERER-002 LEO [E097] / Trang 1 / Lệnh 23"
+          "source": "Map013 / Event 97 SCN-WANDERER-002 LEO [E097] / Trang 1 / Lệnh 22"
         },
         {
-          "id": "m013-e097-p01-c0025",
+          "id": "m013-e097-p01-c0024",
           "kind": "dialogue",
           "speaker": "Leo",
           "text": "Q…Quỳ!? Trời ơi tui nhận không\nra! Bà đang trong nhiệm vụ hay\nsao mà thay đổi ngoại hình vậy?!",
@@ -6102,10 +6214,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 97,
           "background": 0,
           "position": 2,
-          "source": "Map013 / Event 97 SCN-WANDERER-002 LEO [E097] / Trang 1 / Lệnh 25"
+          "source": "Map013 / Event 97 SCN-WANDERER-002 LEO [E097] / Trang 1 / Lệnh 24"
         },
         {
-          "id": "m013-e097-p01-c0029",
+          "id": "m013-e097-p01-c0028",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
           "text": "Khác biệt vậy luôn á hả?",
@@ -6116,10 +6228,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 0,
           "background": 0,
           "position": 2,
-          "source": "Map013 / Event 97 SCN-WANDERER-002 LEO [E097] / Trang 1 / Lệnh 29"
+          "source": "Map013 / Event 97 SCN-WANDERER-002 LEO [E097] / Trang 1 / Lệnh 28"
         },
         {
-          "id": "m013-e097-p01-c0031",
+          "id": "m013-e097-p01-c0030",
           "kind": "dialogue",
           "speaker": "Leo",
           "text": "Khác, khác quá trời khác. Ủa mà\ntưởng bà nhắn là đang chuẩn bị\nmà?",
@@ -6130,10 +6242,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 97,
           "background": 0,
           "position": 2,
-          "source": "Map013 / Event 97 SCN-WANDERER-002 LEO [E097] / Trang 1 / Lệnh 31"
+          "source": "Map013 / Event 97 SCN-WANDERER-002 LEO [E097] / Trang 1 / Lệnh 30"
         },
         {
-          "id": "m013-e097-p01-c0037",
+          "id": "m013-e097-p01-c0035",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
           "text": "Bộ không được ghé thăm văn phòng\ntrong lúc đang đi chuẩn bị sao?",
@@ -6144,10 +6256,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 0,
           "background": 0,
           "position": 2,
-          "source": "Map013 / Event 97 SCN-WANDERER-002 LEO [E097] / Trang 1 / Lệnh 37"
+          "source": "Map013 / Event 97 SCN-WANDERER-002 LEO [E097] / Trang 1 / Lệnh 35"
         },
         {
-          "id": "m013-e097-p01-c0040",
+          "id": "m013-e097-p01-c0038",
           "kind": "dialogue",
           "speaker": "Leo",
           "text": "Được chứ! Tui chỉ tò mò thôi!!",
@@ -6158,10 +6270,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 97,
           "background": 0,
           "position": 2,
-          "source": "Map013 / Event 97 SCN-WANDERER-002 LEO [E097] / Trang 1 / Lệnh 40"
+          "source": "Map013 / Event 97 SCN-WANDERER-002 LEO [E097] / Trang 1 / Lệnh 38"
         },
         {
-          "id": "m013-e097-p01-c0042",
+          "id": "m013-e097-p01-c0040",
           "kind": "dialogue",
           "speaker": "Leo",
           "text": "Tôi đi dọn vũ khí tiếp, làm cứ\ntưởng có khách chứ",
@@ -6172,7 +6284,7 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 97,
           "background": 0,
           "position": 2,
-          "source": "Map013 / Event 97 SCN-WANDERER-002 LEO [E097] / Trang 1 / Lệnh 42"
+          "source": "Map013 / Event 97 SCN-WANDERER-002 LEO [E097] / Trang 1 / Lệnh 40"
         }
       ],
       "mapId": 13,
@@ -6261,7 +6373,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m013-e097-p02-c0017",
           "kind": "dialogue",
           "speaker": "Leo",
-          "text": "Xời, hai người họ luôn hoàn thành\ncông việc một cách hoàn hảo luôn!\nTui còn đang muốn cho Hakase tiếp\nnhận thêm các yêu cầu xử lý quái",
+          "text": "Xời, hai người họ luôn hoàn\nthành công việc một cách hoàn hảo\nluôn!",
           "face": "Leo_Normal_Emote.png",
           "faceName": "Leo_Normal_Emote",
           "faceIndex": 5,
@@ -6272,10 +6384,10 @@ window.WCF_DIALOGUE_DATA = {
           "source": "Map013 / Event 97 SCN-WANDERER-002 LEO [E097] / Trang 2 / Lệnh 17"
         },
         {
-          "id": "m013-e097-p02-c0022",
+          "id": "m013-e097-p02-c0021",
           "kind": "dialogue",
           "speaker": "Leo",
-          "text": "vật nữa đó! Ổng mạnh kinh hồn!!",
+          "text": "Tui còn đang muốn cho Hakase\ntiếp nhận thêm các yêu cầu xử lý\nquái vật nữa đó! Ổng mạnh kinh\nhồn!!",
           "face": "Leo_Normal_Emote.png",
           "faceName": "Leo_Normal_Emote",
           "faceIndex": 5,
@@ -6283,10 +6395,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 97,
           "background": 0,
           "position": 2,
-          "source": "Map013 / Event 97 SCN-WANDERER-002 LEO [E097] / Trang 2 / Lệnh 22"
+          "source": "Map013 / Event 97 SCN-WANDERER-002 LEO [E097] / Trang 2 / Lệnh 21"
         },
         {
-          "id": "m013-e097-p02-c0024",
+          "id": "m013-e097-p02-c0026",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
           "text": "Khoan! Ổng kiểm soát được sức\nmạnh rồi hả?!",
@@ -6297,10 +6409,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 0,
           "background": 0,
           "position": 2,
-          "source": "Map013 / Event 97 SCN-WANDERER-002 LEO [E097] / Trang 2 / Lệnh 24"
+          "source": "Map013 / Event 97 SCN-WANDERER-002 LEO [E097] / Trang 2 / Lệnh 26"
         },
         {
-          "id": "m013-e097-p02-c0027",
+          "id": "m013-e097-p02-c0029",
           "kind": "dialogue",
           "speaker": "Leo",
           "text": "Không hẳn, nhưng tiến bộ hơn rất\nnhiều so với ngày đầu rồi!!",
@@ -6311,10 +6423,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 97,
           "background": 0,
           "position": 2,
-          "source": "Map013 / Event 97 SCN-WANDERER-002 LEO [E097] / Trang 2 / Lệnh 27"
+          "source": "Map013 / Event 97 SCN-WANDERER-002 LEO [E097] / Trang 2 / Lệnh 29"
         },
         {
-          "id": "m013-e097-p02-c0030",
+          "id": "m013-e097-p02-c0032",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
           "text": "Còn Kohi thì sao?",
@@ -6325,10 +6437,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 0,
           "background": 0,
           "position": 2,
-          "source": "Map013 / Event 97 SCN-WANDERER-002 LEO [E097] / Trang 2 / Lệnh 30"
+          "source": "Map013 / Event 97 SCN-WANDERER-002 LEO [E097] / Trang 2 / Lệnh 32"
         },
         {
-          "id": "m013-e097-p02-c0032",
+          "id": "m013-e097-p02-c0034",
           "kind": "dialogue",
           "speaker": "Leo",
           "text": "Tốc độ làm việc của bà ấy nhanh\nghê gớm luôn! Hồ sơ sổ sách trong\nvăn phòng được bà ấy giải quyết\nnhanh gọn lẹ, chớp nhoáng luôn á.",
@@ -6339,10 +6451,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 97,
           "background": 0,
           "position": 2,
-          "source": "Map013 / Event 97 SCN-WANDERER-002 LEO [E097] / Trang 2 / Lệnh 32"
+          "source": "Map013 / Event 97 SCN-WANDERER-002 LEO [E097] / Trang 2 / Lệnh 34"
         },
         {
-          "id": "m013-e097-p02-c0037",
+          "id": "m013-e097-p02-c0039",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
           "text": "Uầy! Hóa ra hai người họ là cao\nthủ ẩn danh hả?",
@@ -6353,10 +6465,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 0,
           "background": 0,
           "position": 2,
-          "source": "Map013 / Event 97 SCN-WANDERER-002 LEO [E097] / Trang 2 / Lệnh 37"
+          "source": "Map013 / Event 97 SCN-WANDERER-002 LEO [E097] / Trang 2 / Lệnh 39"
         },
         {
-          "id": "m013-e097-p02-c0040",
+          "id": "m013-e097-p02-c0042",
           "kind": "dialogue",
           "speaker": "Leo",
           "text": "Chứ gì nữa.",
@@ -6367,10 +6479,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 97,
           "background": 0,
           "position": 2,
-          "source": "Map013 / Event 97 SCN-WANDERER-002 LEO [E097] / Trang 2 / Lệnh 40"
+          "source": "Map013 / Event 97 SCN-WANDERER-002 LEO [E097] / Trang 2 / Lệnh 42"
         },
         {
-          "id": "m013-e097-p02-c0045",
+          "id": "m013-e097-p02-c0047",
           "kind": "dialogue",
           "speaker": "CV",
           "text": "Tôi có việc đi đây Leo, ông để ý\ntiếp khách nhé",
@@ -6381,10 +6493,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 98,
           "background": 0,
           "position": 2,
-          "source": "Map013 / Event 97 SCN-WANDERER-002 LEO [E097] / Trang 2 / Lệnh 45"
+          "source": "Map013 / Event 97 SCN-WANDERER-002 LEO [E097] / Trang 2 / Lệnh 47"
         },
         {
-          "id": "m013-e097-p02-c0056",
+          "id": "m013-e097-p02-c0058",
           "kind": "dialogue",
           "speaker": "Leo",
           "text": "Không biết Shylvie nộp báo cáo\nchưa mà đã chạy mất tiêu rồi. Để\ntôi kiểm tra xem",
@@ -6395,7 +6507,7 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 97,
           "background": 0,
           "position": 2,
-          "source": "Map013 / Event 97 SCN-WANDERER-002 LEO [E097] / Trang 2 / Lệnh 56"
+          "source": "Map013 / Event 97 SCN-WANDERER-002 LEO [E097] / Trang 2 / Lệnh 58"
         }
       ],
       "mapId": 13,
@@ -6498,7 +6610,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m013-e097-p03-c0021",
           "kind": "dialogue",
           "speaker": "Leo",
-          "text": "Thôi thôi bà nội. Nếu mà bà có\ntặng á, thì tặng cho Shylvie dụng\ncụ làm bếp, tặng Kohi cà phê,\ntặng Hakase sách phép hay mấy",
+          "text": "Thôi thôi bà nội. Nếu mà bà có\ntặng á, thì tặng cho Shylvie dụng\ncụ làm bếp, tặng Kohi cà phê",
           "face": "Leo_Normal_Emote.png",
           "faceName": "Leo_Normal_Emote",
           "faceIndex": 1,
@@ -6509,10 +6621,10 @@ window.WCF_DIALOGUE_DATA = {
           "source": "Map013 / Event 97 SCN-WANDERER-002 LEO [E097] / Trang 3 / Lệnh 21"
         },
         {
-          "id": "m013-e097-p03-c0026",
+          "id": "m013-e097-p03-c0025",
           "kind": "dialogue",
           "speaker": "Leo",
-          "text": "dụng cụ hỗ trợ ma pháp ấy.",
+          "text": "tặng Hakase sách phép hay mấy\ndụng cụ hỗ trợ ma pháp ấy.",
           "face": "Leo_Normal_Emote.png",
           "faceName": "Leo_Normal_Emote",
           "faceIndex": 1,
@@ -6520,7 +6632,7 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 97,
           "background": 0,
           "position": 2,
-          "source": "Map013 / Event 97 SCN-WANDERER-002 LEO [E097] / Trang 3 / Lệnh 26"
+          "source": "Map013 / Event 97 SCN-WANDERER-002 LEO [E097] / Trang 3 / Lệnh 25"
         },
         {
           "id": "m013-e097-p03-c0028",
@@ -6592,7 +6704,7 @@ window.WCF_DIALOGUE_DATA = {
       "end": "Hết nội dung của event/page này",
       "frames": [
         {
-          "id": "m013-e097-p04-c0002",
+          "id": "m013-e097-p04-c0003",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
           "text": "Ọc ọc ọc ọc",
@@ -6603,10 +6715,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 0,
           "background": 0,
           "position": 2,
-          "source": "Map013 / Event 97 SCN-WANDERER-002 LEO [E097] / Trang 4 / Lệnh 2"
+          "source": "Map013 / Event 97 SCN-WANDERER-002 LEO [E097] / Trang 4 / Lệnh 3"
         },
         {
-          "id": "m013-e097-p04-c0004",
+          "id": "m013-e097-p04-c0005",
           "kind": "dialogue",
           "speaker": "Leo",
           "text": "Bà làm trò gì vậy hả Quỳ, biến\nhình thành người mới nói được chớ",
@@ -6617,7 +6729,7 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 97,
           "background": 0,
           "position": 2,
-          "source": "Map013 / Event 97 SCN-WANDERER-002 LEO [E097] / Trang 4 / Lệnh 4"
+          "source": "Map013 / Event 97 SCN-WANDERER-002 LEO [E097] / Trang 4 / Lệnh 5"
         }
       ],
       "mapId": 13,
@@ -6719,7 +6831,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m013-e098-p01-c0011",
           "kind": "dialogue",
           "speaker": "CV",
-          "text": "Không dỗi. Tôi mệt. Tôi thích làm\ncác nhiệm vụ khám phá tàn tích,\nthu hồi vật phẩm cổ đại hơn. Mấy\ncái việc bắn phá, thanh trừng",
+          "text": "Không dỗi. Tôi mệt. Tôi thích\nlàm các nhiệm vụ khám phá tàn\ntích, thu hồi vật phẩm cổ đại\nhơn.",
           "face": "CV_Normal2.png",
           "faceName": "CV_Normal2",
           "faceIndex": 1,
@@ -6733,7 +6845,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m013-e098-p01-c0016",
           "kind": "dialogue",
           "speaker": "CV",
-          "text": "quái vật đáng lý ra bà phải làm\nmới đúng.",
+          "text": "Mấy cái việc bắn phá, thanh\ntrừng quái vật đáng lý ra bà\nphải làm mới đúng.",
           "face": "CV_Normal2.png",
           "faceName": "CV_Normal2",
           "faceIndex": 1,
@@ -6744,10 +6856,10 @@ window.WCF_DIALOGUE_DATA = {
           "source": "Map013 / Event 98 SCN-WANDERER-003 SHYLVIE [E098] / Trang 1 / Lệnh 16"
         },
         {
-          "id": "m013-e098-p01-c0019",
+          "id": "m013-e098-p01-c0020",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "Xời, tưởng như nào. Tàng thư ma\nthuật hơn một nghìn phép chẳng lẽ\nkhông có phép thuật nào “ dọn dẹp\n“ nhanh hơn à?",
+          "text": "Xời, tưởng như nào.\nTàng thư ma thuật hơn một\nnghìn phép chẳng lẽ không có phép\nthuật nào “ dọn dẹp“ nhanh hơn à?",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
           "faceIndex": 3,
@@ -6755,10 +6867,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 0,
           "background": 0,
           "position": 2,
-          "source": "Map013 / Event 98 SCN-WANDERER-003 SHYLVIE [E098] / Trang 1 / Lệnh 19"
+          "source": "Map013 / Event 98 SCN-WANDERER-003 SHYLVIE [E098] / Trang 1 / Lệnh 20"
         },
         {
-          "id": "m013-e098-p01-c0024",
+          "id": "m013-e098-p01-c0025",
           "kind": "dialogue",
           "speaker": "CV",
           "text": "Có nhưng dùng tốn ma năng lắm.\nDùng xong ai cõng tôi về?",
@@ -6769,10 +6881,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 98,
           "background": 0,
           "position": 2,
-          "source": "Map013 / Event 98 SCN-WANDERER-003 SHYLVIE [E098] / Trang 1 / Lệnh 24"
+          "source": "Map013 / Event 98 SCN-WANDERER-003 SHYLVIE [E098] / Trang 1 / Lệnh 25"
         },
         {
-          "id": "m013-e098-p01-c0027",
+          "id": "m013-e098-p01-c0028",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
           "text": "Thì tự lết về đi bạn.",
@@ -6783,10 +6895,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 0,
           "background": 0,
           "position": 2,
-          "source": "Map013 / Event 98 SCN-WANDERER-003 SHYLVIE [E098] / Trang 1 / Lệnh 27"
+          "source": "Map013 / Event 98 SCN-WANDERER-003 SHYLVIE [E098] / Trang 1 / Lệnh 28"
         },
         {
-          "id": "m013-e098-p01-c0029",
+          "id": "m013-e098-p01-c0030",
           "kind": "dialogue",
           "speaker": "CV",
           "text": "Thôi khỏi. Thà không dùng còn\nhơn.",
@@ -6797,7 +6909,7 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 98,
           "background": 0,
           "position": 2,
-          "source": "Map013 / Event 98 SCN-WANDERER-003 SHYLVIE [E098] / Trang 1 / Lệnh 29"
+          "source": "Map013 / Event 98 SCN-WANDERER-003 SHYLVIE [E098] / Trang 1 / Lệnh 30"
         }
       ],
       "mapId": 13,
@@ -7039,10 +7151,10 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m013-e098-p03-c0002",
           "kind": "dialogue",
           "speaker": "CV",
-          "text": "Mà bà trông rảnh ghê. Phụ tôi một\ntay cái coi.",
-          "face": "CV_Normal2.png",
-          "faceName": "CV_Normal2",
-          "faceIndex": 0,
+          "text": "Mà bà trông rảnh ghê. Phụ tôi\nmột tay cái coi.",
+          "face": "CV_Normal.png",
+          "faceName": "CV_Normal",
+          "faceIndex": 6,
           "pop": true,
           "popTarget": 98,
           "background": 0,
@@ -7098,7 +7210,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Cần gợi ý không?",
           "face": "CV_Normal.png",
           "faceName": "CV_Normal",
-          "faceIndex": 6,
+          "faceIndex": 4,
           "pop": true,
           "popTarget": 98,
           "background": 0,
@@ -7154,7 +7266,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Biết gì đâu. Thấy hay hay mới\ngiới thiệu thôi.",
           "face": "CV_Normal.png",
           "faceName": "CV_Normal",
-          "faceIndex": 4,
+          "faceIndex": 2,
           "pop": true,
           "popTarget": 98,
           "background": 0,
@@ -7217,7 +7329,7 @@ window.WCF_DIALOGUE_DATA = {
       "end": "Hết nội dung của event/page này",
       "frames": [
         {
-          "id": "m013-e098-p04-c0002",
+          "id": "m013-e098-p04-c0003",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
           "text": "Ọc ọc ọc ọc",
@@ -7228,21 +7340,21 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 0,
           "background": 0,
           "position": 2,
-          "source": "Map013 / Event 98 SCN-WANDERER-003 SHYLVIE [E098] / Trang 4 / Lệnh 2"
+          "source": "Map013 / Event 98 SCN-WANDERER-003 SHYLVIE [E098] / Trang 4 / Lệnh 3"
         },
         {
-          "id": "m013-e098-p04-c0004",
+          "id": "m013-e098-p04-c0005",
           "kind": "dialogue",
           "speaker": "CV",
           "text": "Bà làm trò gì vậy hả Quỳ, biến\nhình thành người mới nói được chớ",
           "face": "CV_Normal.png",
           "faceName": "CV_Normal",
-          "faceIndex": 5,
+          "faceIndex": 3,
           "pop": true,
           "popTarget": 97,
           "background": 0,
           "position": 2,
-          "source": "Map013 / Event 98 SCN-WANDERER-003 SHYLVIE [E098] / Trang 4 / Lệnh 4"
+          "source": "Map013 / Event 98 SCN-WANDERER-003 SHYLVIE [E098] / Trang 4 / Lệnh 5"
         }
       ],
       "mapId": 13,
@@ -7368,11 +7480,11 @@ window.WCF_DIALOGUE_DATA = {
         {
           "id": "m013-e100-p04-c0001",
           "kind": "dialogue",
-          "speaker": "Face1",
+          "speaker": "Wanderer",
           "text": "Yêu cầu Hải Quỳ trả lại toilet",
-          "face": "Face1.png",
-          "faceName": "Face1",
-          "faceIndex": 2,
+          "face": "Wanderer_Normal.png",
+          "faceName": "Wanderer_Normal",
+          "faceIndex": 0,
           "pop": true,
           "popTarget": 0,
           "background": 0,
@@ -7518,7 +7630,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m014-e006-p01-c0001",
           "kind": "dialogue",
           "speaker": "",
-          "text": "Cả bếp lẫn lò nướng này đều bị cháy một\nlần.",
+          "text": "Cả bếp lẫn lò nướng này\nđều bị cháy một lần.",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -7572,7 +7684,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m014-e008-p01-c0001",
           "kind": "dialogue",
           "speaker": "",
-          "text": "Ấm đun nước đa dụng. Có lần mình và\nHakase đã nấu trực tiếp mì trong ấm. Mì\nngon tét cái nách.",
+          "text": "Ấm đun nước đa dụng. Có lần mình và\nHakase đã nấu trực tiếp mì trong ấm.\nMì ngon tét cái nách.",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -7599,7 +7711,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m014-e009-p01-c0001",
           "kind": "dialogue",
           "speaker": "",
-          "text": "Chiếc tủ yêu thích của Shylvie. Tốc độ\nlàm đá của nó rất nhanh, viên đá được\nlàm ra vô cùng trong suốt không có chút\nbọt khí. Tối nào cũng thấy Shylvie hốc",
+          "text": "Chiếc tủ yêu thích của Shylvie. Tốc độ\nlàm đá của nó rất nhanh, viên đá được\nlàm ra vô cùng trong suốt không có chút\nbọt khí.",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -7613,7 +7725,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m014-e009-p01-c0006",
           "kind": "dialogue",
           "speaker": "",
-          "text": "một mớ.",
+          "text": "Tối nào cũng thấy Shylvie hốc một mớ.",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -7640,7 +7752,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m014-e010-p01-c0001",
           "kind": "dialogue",
           "speaker": "",
-          "text": "Chiếc tủ yêu thích của Shylvie. Tốc độ\nlàm đá của nó rất nhanh, viên đá được\nlàm ra vô cùng trong suốt không có chút\nbọt khí. Tối nào cũng thấy Shylvie hốc",
+          "text": "Chiếc tủ yêu thích của Shylvie. Tốc độ\nlàm đá của nó rất nhanh, viên đá được\nlàm ra vô cùng trong suốt không có chút\nbọt khí.",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -7654,7 +7766,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m014-e010-p01-c0006",
           "kind": "dialogue",
           "speaker": "",
-          "text": "một mớ.",
+          "text": "Tối nào cũng thấy Shylvie hốc một mớ.",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -8033,10 +8145,10 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m014-e025-p01-c0022",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "\\cbm Hoàn thành rồi! Đây sẽ là món\nmì cay duy nhất mà Leo nhung\nnhớ mãi!",
+          "text": "\\cbm Hoàn thành rồi!\nĐây sẽ là món mì cay\nduy nhất mà Leo nhung nhớ mãi!",
           "face": "HaiQuy_Giangsinh_Emote1.png",
           "faceName": "HaiQuy_Giangsinh_Emote1",
-          "faceIndex": 2,
+          "faceIndex": 7,
           "pop": false,
           "popTarget": null,
           "background": 0,
@@ -8047,7 +8159,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m014-e025-p01-c0028",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "\\cbm Chà không sao đâu, Sierra tự\ndọn được mà! TỚI GIỜ TRỔ TÀI\nRỒI!",
+          "text": "\\cbm Chà không sao đâu!\nSierra tự dọn được mà!\nTỚI GIỜ TRỔ TÀI RỒI!",
           "face": "HaiQuy_Giangsinh_Emote.png",
           "faceName": "HaiQuy_Giangsinh_Emote",
           "faceIndex": 0,
@@ -8061,7 +8173,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m014-e025-p01-c0037",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "\\cbm Hoàn thành rồi! Đây sẽ là món\nmì cay tuyệt vời nhất mà Leo\ntừng được ăn!!",
+          "text": "\\cbm Hoàn thành rồi!\nĐây sẽ là món mì cay\ntuyệt vời nhất mà Leo\ntừng được ăn!!",
           "face": "HaiQuy_Giangsinh_Emote.png",
           "faceName": "HaiQuy_Giangsinh_Emote",
           "faceIndex": 0,
@@ -8115,7 +8227,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m015-e004-p01-c0001",
           "kind": "dialogue",
           "speaker": "",
-          "text": "Máy sấy công suất lớn. Mình có thể chui\nvừa vào đây.",
+          "text": "Máy sấy công suất lớn.\nMình có thể chui vừa vào đây.",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -8527,7 +8639,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m015-e016-p01-c0001",
           "kind": "dialogue",
           "speaker": "",
-          "text": "Nến thơm đa sắc. Có mùi oải hương và cam\nthảo.",
+          "text": "Nến thơm đa sắc.\nCó mùi oải hương và cam thảo.",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -8554,7 +8666,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m015-e017-p01-c0001",
           "kind": "dialogue",
           "speaker": "",
-          "text": "– Bồn tắm platium được sản xuất tại\nAtlantis. Ngâm mình trong bồn này sẽ\nkhiến da dẻ trở nên mịn màng và khỏe hơn\nbao giờ hết.",
+          "text": "Bồn tắm platium được sản xuất tại\nAtlantis. Ngâm mình trong bồn này sẽ\nkhiến da dẻ trở nên mịn màng và khỏe hơn\nbao giờ hết.",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -8698,10 +8810,24 @@ window.WCF_DIALOGUE_DATA = {
           "source": "Map019 / Event 3 EV003 / Trang 1 / Lệnh 4"
         },
         {
-          "id": "m019-e003-p01-c0007",
+          "id": "m019-e003-p01-c0008",
+          "kind": "dialogue",
+          "speaker": "",
+          "text": "\\cbm Một ngày nọ, Hải Quỳ nghịch\nTàng Thư Giả Kim Thuật của Hakase.",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
+          "pop": false,
+          "popTarget": null,
+          "background": 0,
+          "position": 2,
+          "source": "Map019 / Event 3 EV003 / Trang 1 / Lệnh 8"
+        },
+        {
+          "id": "m019-e003-p01-c0011",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "\\cbm Một ngày nọ, Hải Quỳ nghịch Tàng\nThư Giả Kim Thuật của Hakase. Cô\nvô tình khiến cho các fan của\nWanderer bị dính lời nguyền hắc",
+          "text": "\\cbm Cô vô tình khiến cho\ncác fan của Wanderer bị dính\nlời nguyền hắc ám.",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
           "faceIndex": 1,
@@ -8709,13 +8835,13 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map019 / Event 3 EV003 / Trang 1 / Lệnh 7"
+          "source": "Map019 / Event 3 EV003 / Trang 1 / Lệnh 11"
         },
         {
-          "id": "m019-e003-p01-c0012",
+          "id": "m019-e003-p01-c0016",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "\\cbm ám.",
+          "text": "\\cbm Để giấu nhẹm chuyện này,\nHải Quỳ quyết định xách súng\nlên và bắn bỏ mọe toàn bộ fan\ncủa Wanderer.",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
           "faceIndex": 1,
@@ -8723,52 +8849,38 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map019 / Event 3 EV003 / Trang 1 / Lệnh 12"
+          "source": "Map019 / Event 3 EV003 / Trang 1 / Lệnh 16"
         },
         {
-          "id": "m019-e003-p01-c0015",
+          "id": "m019-e003-p01-c0021",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
-          "text": "\\cbm Để giấu nhẹm chuyện này, Hải Quỳ\nquyết định xách súng lên và bắn\nbỏ mọe toàn bộ fan của Wanderer.\nÀ nhầm. Để giải cứu họ khỏi lời",
-          "face": "HaiQuy_Thuongphuc_Emote.png",
-          "faceName": "HaiQuy_Thuongphuc_Emote",
-          "faceIndex": 1,
+          "speaker": "",
+          "text": "\\cbm À nhầm.",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map019 / Event 3 EV003 / Trang 1 / Lệnh 15"
+          "source": "Map019 / Event 3 EV003 / Trang 1 / Lệnh 21"
         },
         {
-          "id": "m019-e003-p01-c0020",
+          "id": "m019-e003-p01-c0023",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
-          "text": "\\cbm nguyền hắc ám, Hải Quỳ quyết định",
-          "face": "HaiQuy_Thuongphuc_Emote.png",
-          "faceName": "HaiQuy_Thuongphuc_Emote",
-          "faceIndex": 1,
+          "speaker": "",
+          "text": "\\cbm Để giải cứu họ khỏi lời\nnguyền hắc ám, Hải Quỳ quyết định\nsử dụng \" beam tình bạn \" để giải\ncứu toàn bộ fan của Wanderer.",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map019 / Event 3 EV003 / Trang 1 / Lệnh 20"
+          "source": "Map019 / Event 3 EV003 / Trang 1 / Lệnh 23"
         },
         {
-          "id": "m019-e003-p01-c0022",
-          "kind": "dialogue",
-          "speaker": "Hải Quỳ",
-          "text": "\\cbm sử dụng \" beam tình bạn \" để giải\ncứu toàn bộ fan của Wanderer.",
-          "face": "HaiQuy_Thuongphuc_Emote.png",
-          "faceName": "HaiQuy_Thuongphuc_Emote",
-          "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
-          "background": 0,
-          "position": 2,
-          "source": "Map019 / Event 3 EV003 / Trang 1 / Lệnh 22"
-        },
-        {
-          "id": "m019-e003-p01-c0025",
+          "id": "m019-e003-p01-c0028",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
           "text": "\\cbm Phím mũi tên để di chuyển Phím Z\nđể bắn Phím X để nuke xoá sạch\nđịch nếu có nuke Phím Shift để\nbay chậm lại, giảm hitbox",
@@ -8779,10 +8891,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map019 / Event 3 EV003 / Trang 1 / Lệnh 25"
+          "source": "Map019 / Event 3 EV003 / Trang 1 / Lệnh 28"
         },
         {
-          "id": "m019-e003-p01-c0030",
+          "id": "m019-e003-p01-c0033",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
           "text": "\\cbm Nếu đạt highscore là 1000 điểm sẽ\ncó thưởng",
@@ -8793,7 +8905,7 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map019 / Event 3 EV003 / Trang 1 / Lệnh 30"
+          "source": "Map019 / Event 3 EV003 / Trang 1 / Lệnh 33"
         }
       ],
       "mapId": 19,
@@ -8940,7 +9052,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "……",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
-          "faceIndex": 5,
+          "faceIndex": 7,
           "pop": true,
           "popTarget": 0,
           "background": 0,
@@ -8954,7 +9066,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Hải Sâm Bắc….?",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
-          "faceIndex": 3,
+          "faceIndex": 4,
           "pop": true,
           "popTarget": 0,
           "background": 0,
@@ -10724,7 +10836,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m019-e033-p01-c0007",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "Máy pha cà phê là món quà ổn\náp ấy chứ nhỉ? Vì cả văn phòng\nWanderer ai cũng thích uống cà",
+          "text": "Máy pha cà phê là món quà ổn\náp ấy chứ nhỉ?",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
           "faceIndex": 1,
@@ -10735,10 +10847,10 @@ window.WCF_DIALOGUE_DATA = {
           "source": "Map019 / Event 33 ITEM-MKT-COFFEE [E033] / Trang 1 / Lệnh 7"
         },
         {
-          "id": "m019-e033-p01-c0011",
+          "id": "m019-e033-p01-c0010",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "phê hết. Thành ra là bây giờ\ntôi không biết nên tặng cho\nai.",
+          "text": "Vì cả văn phòng Wanderer ai\ncũng thích uống cà phê hết.\nThành ra là bây giờ tôi không\nbiết nên tặng cho ai.",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
           "faceIndex": 1,
@@ -10746,7 +10858,7 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map019 / Event 33 ITEM-MKT-COFFEE [E033] / Trang 1 / Lệnh 11"
+          "source": "Map019 / Event 33 ITEM-MKT-COFFEE [E033] / Trang 1 / Lệnh 10"
         },
         {
           "id": "m019-e033-p01-c0015",
@@ -10887,20 +10999,6 @@ window.WCF_DIALOGUE_DATA = {
           "background": 0,
           "position": 2,
           "source": "Map019 / Event 33 ITEM-MKT-COFFEE [E033] / Trang 1 / Lệnh 45"
-        },
-        {
-          "id": "m019-e033-p01-c0048",
-          "kind": "dialogue",
-          "speaker": "",
-          "text": "Tôi tí ta tí tởn đi đến khu\nvực mua máy pha cà phê.",
-          "face": "",
-          "faceName": "",
-          "faceIndex": 0,
-          "pop": false,
-          "popTarget": null,
-          "background": 0,
-          "position": 2,
-          "source": "Map019 / Event 33 ITEM-MKT-COFFEE [E033] / Trang 1 / Lệnh 48"
         }
       ],
       "mapId": 19,
@@ -10919,10 +11017,10 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m019-e034-p01-c0002",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "\\cbm - Ô! Hôm nay mặt hàng đồ gia dụng\nđang có ưu đãi giáng sinh nè!\nCombo Dao làm bếp và Chảo chống\ndính siêu sốc? Hừm, giá này cũng",
+          "text": "\\cbm Ô! Hôm nay mặt hàng\nđồ gia dụng đang có ưu đãi\ngiáng sinh nè! Combo Dao làm bếp\nvà Chảo chống dính siêu sốc?",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
-          "faceIndex": 1,
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
@@ -10933,10 +11031,10 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m019-e034-p01-c0007",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "\\cbm ổn mà ha. Đúng là hàng ưu đãi có\nkhác.",
+          "text": "\\cbm Hừm, giá này cũng ổn mà ha.\nĐúng là hàng ưu đãi có khác.",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
-          "faceIndex": 1,
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
@@ -10971,7 +11069,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m019-e035-p01-c0002",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "\\cbm -Chà, bộ dụng cụ đan len cũng\nđang được giảm giá nè. Gì cơ?\nMười cuộn len tùy chọn khi mua\nkèm bộ dụng cụ sẽ được giảm 30%",
+          "text": "\\cbm Chà, bộ dụng cụ đan len cũng\nđang được giảm giá nè. Gì cơ?\nMười cuộn len tùy chọn khi mua\nkèm bộ dụng cụ sẽ được giảm 30%",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
           "faceIndex": 1,
@@ -10988,7 +11086,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "\\cbm hả? Giảm dữ vậy??",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
-          "faceIndex": 1,
+          "faceIndex": 4,
           "pop": false,
           "popTarget": null,
           "background": 0,
@@ -11023,7 +11121,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m019-e036-p01-c0002",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "\\cbm - Bộ dụng cụ phá khóa…? Giảm từ\n389k còn 388k… Là giảm dữ chưa??\nTôi có đang nhìn nhầm không?? Ủa\nmà mua bộ dụng cụ phá khóa để làm",
+          "text": "\\cbm Bộ dụng cụ phá khóa…?\nGiảm từ 389k còn 388k…\nLà giảm dữ chưa??\nTôi có đang nhìn nhầm không??",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
           "faceIndex": 3,
@@ -11037,7 +11135,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m019-e036-p01-c0007",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "\\cbm gì? Nhóm mình có ai cần dùng\nkhông nhỉ?",
+          "text": "\\cbm Ủa mà mua bộ dụng cụ phá\nkhóa để làm gì? Nhóm mình có ai\ncần dùng không nhỉ?",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
           "faceIndex": 3,
@@ -11048,7 +11146,7 @@ window.WCF_DIALOGUE_DATA = {
           "source": "Map019 / Event 36 ITEM-MKT-LOCKPICK [E036] / Trang 1 / Lệnh 7"
         },
         {
-          "id": "m019-e036-p01-choice-c0011",
+          "id": "m019-e036-p01-choice-c0012",
           "kind": "choice",
           "title": "Lựa chọn xuất hiện trong game",
           "text": "1. CÓ CHỨ, MUA! \n2. Thử đi tìm món khác xem",
@@ -11056,7 +11154,7 @@ window.WCF_DIALOGUE_DATA = {
             "CÓ CHỨ, MUA! ",
             "Thử đi tìm món khác xem"
           ],
-          "source": "Map019 / Event 36 ITEM-MKT-LOCKPICK [E036] / Trang 1 / Lệnh 11"
+          "source": "Map019 / Event 36 ITEM-MKT-LOCKPICK [E036] / Trang 1 / Lệnh 12"
         }
       ],
       "mapId": 19,
@@ -11545,7 +11643,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Pha mì ăn đỡ đi!!",
           "face": "Paulie.png",
           "faceName": "Paulie",
-          "faceIndex": 3,
+          "faceIndex": 1,
           "pop": true,
           "popTarget": 7,
           "background": 0,
@@ -11573,7 +11671,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Đi du lịch rồi!!",
           "face": "Paulie.png",
           "faceName": "Paulie",
-          "faceIndex": 3,
+          "faceIndex": 1,
           "pop": true,
           "popTarget": 7,
           "background": 0,
@@ -11601,7 +11699,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Có! Úp mì trứng thịt kho\nchiên xù. Thêm hai cái\ntrứng chiên nữa.",
           "face": "Paulie.png",
           "faceName": "Paulie",
-          "faceIndex": 1,
+          "faceIndex": 6,
           "pop": true,
           "popTarget": 7,
           "background": 0,
@@ -11815,7 +11913,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m022-e016-p01-c0001",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "Ảnh chân dung và album ảnh của\nanh ba và chị tư được trưng\nlên đây. Kế bên là một bình",
+          "text": "Ảnh chân dung và album ảnh của\nanh ba và chị tư được trưng\nlên đây.",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
           "faceIndex": 1,
@@ -11829,7 +11927,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m022-e016-p01-c0005",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "hoa cúc trắng.",
+          "text": "Kế bên là một bình hoa cúc trắng.",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
           "faceIndex": 1,
@@ -11857,7 +11955,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m022-e016-p01-c0011",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "OniOnii mới quyết định cắt tóc\ncho mình. Dè đâu trong lúc cắt\ntóc, cây kéo sượt qua tai",
+          "text": "OniOnii mới quyết định cắt tóc\ncho mình. Dè đâu trong lúc cắt\ntóc, cây kéo sượt qua tai mình",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
           "faceIndex": 1,
@@ -11871,7 +11969,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m022-e016-p01-c0015",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "mình, làm mình khóc ré lên,\ntóc từ màu xanh nhạt chuyển\nthành xanh đậm.",
+          "text": "làm mình khóc ré lên,\ntóc từ màu xanh nhạt chuyển\nthành xanh đậm.",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
           "faceIndex": 1,
@@ -12007,7 +12105,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m022-e020-p01-c0001",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "Tủ đựng nhiều loại túi được\nMomo xếp gọn gàng. Tầng trên\nlà túi vải, tầng dưới là túi",
+          "text": "Tủ đựng nhiều loại túi được\nMomo xếp gọn gàng.",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
           "faceIndex": 1,
@@ -12018,10 +12116,10 @@ window.WCF_DIALOGUE_DATA = {
           "source": "Map022 / Event 20 PROP-HOME-MOMO-BAGS [E020] / Trang 1 / Lệnh 1"
         },
         {
-          "id": "m022-e020-p01-c0005",
+          "id": "m022-e020-p01-c0004",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "được làm từ sợi tổng hợp thân\nthiện với môi trường.",
+          "text": "Tầng trên là túi vải, tầng dưới\nlà túi được làm từ sợi tổng\nhợp thân thiện với môi trường.",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
           "faceIndex": 1,
@@ -12029,7 +12127,7 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map022 / Event 20 PROP-HOME-MOMO-BAGS [E020] / Trang 1 / Lệnh 5"
+          "source": "Map022 / Event 20 PROP-HOME-MOMO-BAGS [E020] / Trang 1 / Lệnh 4"
         }
       ],
       "mapId": 22,
@@ -12359,7 +12457,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m022-e030-p01-c0001",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "Bằng khen của anh ba. Popo kể\nrằng anh ba là người duy nhất\nthừa hưởng được khả năng bắn",
+          "text": "Bằng khen của anh ba. Popo kể\nrằng anh ba là người duy nhất\nthừa hưởng được khả năng",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
           "faceIndex": 1,
@@ -12373,7 +12471,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m022-e030-p01-c0005",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "súng của Popo và mãi tự hào về\nanh ấy.",
+          "text": " bắn súng của Popo và\nmãi tự hào về anh ấy.",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
           "faceIndex": 1,
@@ -12509,11 +12607,11 @@ window.WCF_DIALOGUE_DATA = {
         {
           "id": "m022-e031-p03-c0003",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
+          "speaker": "",
           "text": "Đã bảo không muốn nhớ rồi mà\nsao cứ ép người ta nhớ thế hả?",
-          "face": "HaiQuy_Thuongphuc_Emote.png",
-          "faceName": "HaiQuy_Thuongphuc_Emote",
-          "faceIndex": 1,
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
@@ -12523,11 +12621,11 @@ window.WCF_DIALOGUE_DATA = {
         {
           "id": "m022-e031-p03-c0006",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
+          "speaker": "",
           "text": "Đôi mắt này nhiều chuyện quá\nrồi đó.",
-          "face": "HaiQuy_Thuongphuc_Emote.png",
-          "faceName": "HaiQuy_Thuongphuc_Emote",
-          "faceIndex": 1,
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
@@ -12550,11 +12648,11 @@ window.WCF_DIALOGUE_DATA = {
         {
           "id": "m022-e031-p04-c0001",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
+          "speaker": "",
           "text": "Không nhớ.",
-          "face": "HaiQuy_Thuongphuc_Emote.png",
-          "faceName": "HaiQuy_Thuongphuc_Emote",
-          "faceIndex": 1,
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
@@ -12891,7 +12989,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m022-e041-p01-c0003",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "Chắc là kho chứa đồ hay gì\nđấy.",
+          "text": "Chắc là kho chứa đồ hay gì đấy.",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
           "faceIndex": 1,
@@ -12918,7 +13016,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m022-e041-p02-c0001",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "Mình từng tò mò trong này có\ngì.",
+          "text": "Mình từng tò mò trong này có gì.",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
           "faceIndex": 1,
@@ -12929,10 +13027,10 @@ window.WCF_DIALOGUE_DATA = {
           "source": "Map022 / Event 41 TRANSFER-HOME-STORAGE-LOCKED [E041] / Trang 2 / Lệnh 1"
         },
         {
-          "id": "m022-e041-p02-c0004",
+          "id": "m022-e041-p02-c0003",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "Nhưng khi thấy Popo lấy đồ từ\ntrong đây đem đi bán đồng nát\nthì mình mặc định rằng phòng",
+          "text": "Nhưng khi thấy Popo lấy đồ từ\ntrong đây đem đi bán đồng nát",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
           "faceIndex": 1,
@@ -12940,13 +13038,13 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map022 / Event 41 TRANSFER-HOME-STORAGE-LOCKED [E041] / Trang 2 / Lệnh 4"
+          "source": "Map022 / Event 41 TRANSFER-HOME-STORAGE-LOCKED [E041] / Trang 2 / Lệnh 3"
         },
         {
-          "id": "m022-e041-p02-c0008",
+          "id": "m022-e041-p02-c0006",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "này là phòng kho.",
+          "text": "thì mình mặc định rằng\nphòng này là phòng kho.",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
           "faceIndex": 1,
@@ -12954,7 +13052,7 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map022 / Event 41 TRANSFER-HOME-STORAGE-LOCKED [E041] / Trang 2 / Lệnh 8"
+          "source": "Map022 / Event 41 TRANSFER-HOME-STORAGE-LOCKED [E041] / Trang 2 / Lệnh 6"
         }
       ],
       "mapId": 22,
@@ -13246,7 +13344,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m022-e048-p01-c0004",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "Mì trứng thịt kho chiên xù rất\nngon.",
+          "text": "Mì trứng thịt kho chiên xù\nrất ngon.",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
           "faceIndex": 1,
@@ -13288,10 +13386,10 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m022-e048-p01-c0028",
           "kind": "dialogue",
           "speaker": "Paulie",
-          "text": "Mốt tao mua thêm vài\nthùng.",
+          "text": "Mốt tao mua thêm vài thùng.",
           "face": "Paulie.png",
           "faceName": "Paulie",
-          "faceIndex": 1,
+          "faceIndex": 5,
           "pop": true,
           "popTarget": 7,
           "background": 0,
@@ -13299,7 +13397,7 @@ window.WCF_DIALOGUE_DATA = {
           "source": "Map022 / Event 48 PROP-HOME-NOODLES [E048] / Trang 1 / Lệnh 28"
         },
         {
-          "id": "m022-e048-p01-c0031",
+          "id": "m022-e048-p01-c0030",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
           "text": "Cả hạt với cát cho MSG\nvới Black Pepper nữa!",
@@ -13310,24 +13408,24 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 0,
           "background": 0,
           "position": 2,
-          "source": "Map022 / Event 48 PROP-HOME-NOODLES [E048] / Trang 1 / Lệnh 31"
+          "source": "Map022 / Event 48 PROP-HOME-NOODLES [E048] / Trang 1 / Lệnh 30"
         },
         {
-          "id": "m022-e048-p01-c0035",
+          "id": "m022-e048-p01-c0034",
           "kind": "dialogue",
           "speaker": "Paulie",
           "text": "Cái đó thì mày tự mua\nđi!!",
           "face": "Paulie.png",
           "faceName": "Paulie",
-          "faceIndex": 1,
+          "faceIndex": 3,
           "pop": true,
           "popTarget": 7,
           "background": 0,
           "position": 2,
-          "source": "Map022 / Event 48 PROP-HOME-NOODLES [E048] / Trang 1 / Lệnh 35"
+          "source": "Map022 / Event 48 PROP-HOME-NOODLES [E048] / Trang 1 / Lệnh 34"
         },
         {
-          "id": "m022-e048-p01-c0038",
+          "id": "m022-e048-p01-c0037",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
           "text": "Hoy mà haii, mua dùm\nđiiii",
@@ -13338,10 +13436,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 0,
           "background": 0,
           "position": 2,
-          "source": "Map022 / Event 48 PROP-HOME-NOODLES [E048] / Trang 1 / Lệnh 38"
+          "source": "Map022 / Event 48 PROP-HOME-NOODLES [E048] / Trang 1 / Lệnh 37"
         },
         {
-          "id": "m022-e048-p01-c0042",
+          "id": "m022-e048-p01-c0041",
           "kind": "dialogue",
           "speaker": "Paulie",
           "text": "Mày lại đền bù thiệt hại\ngì gì đó nữa rồi à?",
@@ -13352,10 +13450,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 7,
           "background": 0,
           "position": 2,
-          "source": "Map022 / Event 48 PROP-HOME-NOODLES [E048] / Trang 1 / Lệnh 42"
+          "source": "Map022 / Event 48 PROP-HOME-NOODLES [E048] / Trang 1 / Lệnh 41"
         },
         {
-          "id": "m022-e048-p01-c0046",
+          "id": "m022-e048-p01-c0045",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
           "text": "Đ-Đâu có…",
@@ -13366,10 +13464,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 0,
           "background": 0,
           "position": 2,
-          "source": "Map022 / Event 48 PROP-HOME-NOODLES [E048] / Trang 1 / Lệnh 46"
+          "source": "Map022 / Event 48 PROP-HOME-NOODLES [E048] / Trang 1 / Lệnh 45"
         },
         {
-          "id": "m022-e048-p01-c0049",
+          "id": "m022-e048-p01-c0048",
           "kind": "dialogue",
           "speaker": "Paulie",
           "text": "Không đền bù mà mở mồm\nra nhờ tao. Hay quá ha.",
@@ -13380,13 +13478,13 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 7,
           "background": 0,
           "position": 2,
-          "source": "Map022 / Event 48 PROP-HOME-NOODLES [E048] / Trang 1 / Lệnh 49"
+          "source": "Map022 / Event 48 PROP-HOME-NOODLES [E048] / Trang 1 / Lệnh 48"
         },
         {
-          "id": "m022-e048-p01-c0053",
+          "id": "m022-e048-p01-c0052",
           "kind": "dialogue",
           "speaker": "Paulie",
-          "text": "Rồi lần này mày gây họa\ngì?",
+          "text": "Rồi lần này mày gây họa gì?",
           "face": "Paulie.png",
           "faceName": "Paulie",
           "faceIndex": 1,
@@ -13394,10 +13492,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 7,
           "background": 0,
           "position": 2,
-          "source": "Map022 / Event 48 PROP-HOME-NOODLES [E048] / Trang 1 / Lệnh 53"
+          "source": "Map022 / Event 48 PROP-HOME-NOODLES [E048] / Trang 1 / Lệnh 52"
         },
         {
-          "id": "m022-e048-p01-c0056",
+          "id": "m022-e048-p01-c0054",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
           "text": "\\cbm …!!",
@@ -13408,10 +13506,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map022 / Event 48 PROP-HOME-NOODLES [E048] / Trang 1 / Lệnh 56"
+          "source": "Map022 / Event 48 PROP-HOME-NOODLES [E048] / Trang 1 / Lệnh 54"
         },
         {
-          "id": "m022-e048-p01-c0058",
+          "id": "m022-e048-p01-c0056",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
           "text": "Hahaha…Em lỡ…ờm…Bắn nổ\nnóc tòa nhà hành chính ở\nkhu Icarus…",
@@ -13422,10 +13520,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 0,
           "background": 0,
           "position": 2,
-          "source": "Map022 / Event 48 PROP-HOME-NOODLES [E048] / Trang 1 / Lệnh 58"
+          "source": "Map022 / Event 48 PROP-HOME-NOODLES [E048] / Trang 1 / Lệnh 56"
         },
         {
-          "id": "m022-e048-p01-c0064",
+          "id": "m022-e048-p01-c0062",
           "kind": "dialogue",
           "speaker": "Paulie",
           "text": "Gì?",
@@ -13436,10 +13534,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 7,
           "background": 0,
           "position": 2,
-          "source": "Map022 / Event 48 PROP-HOME-NOODLES [E048] / Trang 1 / Lệnh 64"
+          "source": "Map022 / Event 48 PROP-HOME-NOODLES [E048] / Trang 1 / Lệnh 62"
         },
         {
-          "id": "m022-e048-p01-c0066",
+          "id": "m022-e048-p01-c0064",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
           "text": "Haha…",
@@ -13450,24 +13548,24 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 0,
           "background": 0,
           "position": 2,
-          "source": "Map022 / Event 48 PROP-HOME-NOODLES [E048] / Trang 1 / Lệnh 66"
+          "source": "Map022 / Event 48 PROP-HOME-NOODLES [E048] / Trang 1 / Lệnh 64"
         },
         {
-          "id": "m022-e048-p01-c0069",
+          "id": "m022-e048-p01-c0067",
           "kind": "dialogue",
           "speaker": "Paulie",
           "text": "Mày…bắn nổ nóc tòa nhà\nhành chính…chỗ tao làm?",
           "face": "Paulie.png",
           "faceName": "Paulie",
-          "faceIndex": 4,
+          "faceIndex": 0,
           "pop": true,
           "popTarget": 7,
           "background": 0,
           "position": 2,
-          "source": "Map022 / Event 48 PROP-HOME-NOODLES [E048] / Trang 1 / Lệnh 69"
+          "source": "Map022 / Event 48 PROP-HOME-NOODLES [E048] / Trang 1 / Lệnh 67"
         },
         {
-          "id": "m022-e048-p01-c0072",
+          "id": "m022-e048-p01-c0070",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
           "text": "Dạ…",
@@ -13478,24 +13576,24 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 0,
           "background": 0,
           "position": 2,
-          "source": "Map022 / Event 48 PROP-HOME-NOODLES [E048] / Trang 1 / Lệnh 72"
+          "source": "Map022 / Event 48 PROP-HOME-NOODLES [E048] / Trang 1 / Lệnh 70"
         },
         {
-          "id": "m022-e048-p01-c0075",
+          "id": "m022-e048-p01-c0073",
           "kind": "dialogue",
           "speaker": "Paulie",
           "text": "Mày báo hại tao phải\ntăng ca hôm đó!! Con\nnhóc ăn hại này!!",
           "face": "Paulie.png",
           "faceName": "Paulie",
-          "faceIndex": 1,
+          "faceIndex": 3,
           "pop": true,
           "popTarget": 7,
           "background": 0,
           "position": 2,
-          "source": "Map022 / Event 48 PROP-HOME-NOODLES [E048] / Trang 1 / Lệnh 75"
+          "source": "Map022 / Event 48 PROP-HOME-NOODLES [E048] / Trang 1 / Lệnh 73"
         },
         {
-          "id": "m022-e048-p01-c0081",
+          "id": "m022-e048-p01-c0079",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
           "text": "Ui da!!!",
@@ -13506,16 +13604,30 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 0,
           "background": 0,
           "position": 2,
-          "source": "Map022 / Event 48 PROP-HOME-NOODLES [E048] / Trang 1 / Lệnh 81"
+          "source": "Map022 / Event 48 PROP-HOME-NOODLES [E048] / Trang 1 / Lệnh 79"
+        },
+        {
+          "id": "m022-e048-p01-c0082",
+          "kind": "dialogue",
+          "speaker": "Paulie",
+          "text": "Đáng lý hôm đó tao được nghỉ!!",
+          "face": "Paulie.png",
+          "faceName": "Paulie",
+          "faceIndex": 1,
+          "pop": true,
+          "popTarget": 7,
+          "background": 0,
+          "position": 2,
+          "source": "Map022 / Event 48 PROP-HOME-NOODLES [E048] / Trang 1 / Lệnh 82"
         },
         {
           "id": "m022-e048-p01-c0084",
           "kind": "dialogue",
           "speaker": "Paulie",
-          "text": "Đáng lý hôm đó tao được\nnghỉ!! Nhờ ơn mày mà tao\nphải lết cái thân già",
+          "text": "Nhờ ơn mày mà tao\nphải lết cái thân già này\nlên chỗ làm lúc 1h sáng!",
           "face": "Paulie.png",
           "faceName": "Paulie",
-          "faceIndex": 1,
+          "faceIndex": 3,
           "pop": true,
           "popTarget": 7,
           "background": 0,
@@ -13523,35 +13635,21 @@ window.WCF_DIALOGUE_DATA = {
           "source": "Map022 / Event 48 PROP-HOME-NOODLES [E048] / Trang 1 / Lệnh 84"
         },
         {
-          "id": "m022-e048-p01-c0088",
-          "kind": "dialogue",
-          "speaker": "Paulie",
-          "text": "này lên chỗ làm lúc 1h\nsáng!",
-          "face": "Paulie.png",
-          "faceName": "Paulie",
-          "faceIndex": 1,
-          "pop": true,
-          "popTarget": 7,
-          "background": 0,
-          "position": 2,
-          "source": "Map022 / Event 48 PROP-HOME-NOODLES [E048] / Trang 1 / Lệnh 88"
-        },
-        {
-          "id": "m022-e048-p01-c0093",
+          "id": "m022-e048-p01-c0090",
           "kind": "dialogue",
           "speaker": "Paulie",
           "text": "Sao không dùng phép trói\nbuộc tao dạy mày hả đầu\nđất!!",
           "face": "Paulie.png",
           "faceName": "Paulie",
-          "faceIndex": 1,
+          "faceIndex": 3,
           "pop": true,
           "popTarget": 7,
           "background": 0,
           "position": 2,
-          "source": "Map022 / Event 48 PROP-HOME-NOODLES [E048] / Trang 1 / Lệnh 93"
+          "source": "Map022 / Event 48 PROP-HOME-NOODLES [E048] / Trang 1 / Lệnh 90"
         },
         {
-          "id": "m022-e048-p01-c0097",
+          "id": "m022-e048-p01-c0094",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
           "text": "E-Em không dùng kịp…!!",
@@ -13562,10 +13660,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 0,
           "background": 0,
           "position": 2,
-          "source": "Map022 / Event 48 PROP-HOME-NOODLES [E048] / Trang 1 / Lệnh 97"
+          "source": "Map022 / Event 48 PROP-HOME-NOODLES [E048] / Trang 1 / Lệnh 94"
         },
         {
-          "id": "m022-e048-p01-c0100",
+          "id": "m022-e048-p01-c0097",
           "kind": "dialogue",
           "speaker": "Paulie",
           "text": "Không dùng kịp cái gì mà\nkhông dùng kịp!!",
@@ -13576,10 +13674,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 7,
           "background": 0,
           "position": 2,
-          "source": "Map022 / Event 48 PROP-HOME-NOODLES [E048] / Trang 1 / Lệnh 100"
+          "source": "Map022 / Event 48 PROP-HOME-NOODLES [E048] / Trang 1 / Lệnh 97"
         },
         {
-          "id": "m022-e048-p01-c0104",
+          "id": "m022-e048-p01-c0101",
           "kind": "dialogue",
           "speaker": "Paulie",
           "text": "Mày ỷ nại vào trò bắn\nbeam của mày thì có!!",
@@ -13590,10 +13688,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 7,
           "background": 0,
           "position": 2,
-          "source": "Map022 / Event 48 PROP-HOME-NOODLES [E048] / Trang 1 / Lệnh 104"
+          "source": "Map022 / Event 48 PROP-HOME-NOODLES [E048] / Trang 1 / Lệnh 101"
         },
         {
-          "id": "m022-e048-p01-c0108",
+          "id": "m022-e048-p01-c0105",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
           "text": "Ui da!!",
@@ -13604,13 +13702,13 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 0,
           "background": 0,
           "position": 2,
-          "source": "Map022 / Event 48 PROP-HOME-NOODLES [E048] / Trang 1 / Lệnh 108"
+          "source": "Map022 / Event 48 PROP-HOME-NOODLES [E048] / Trang 1 / Lệnh 105"
         },
         {
-          "id": "m022-e048-p01-c0111",
+          "id": "m022-e048-p01-c0108",
           "kind": "dialogue",
           "speaker": "Paulie",
-          "text": "Thiệt tình, không hiểu\nsao mày với chị Tư đều\nthích cái trò bắn beam",
+          "text": "Thiệt tình!!!",
           "face": "Paulie.png",
           "faceName": "Paulie",
           "faceIndex": 1,
@@ -13618,24 +13716,24 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 7,
           "background": 0,
           "position": 2,
-          "source": "Map022 / Event 48 PROP-HOME-NOODLES [E048] / Trang 1 / Lệnh 111"
+          "source": "Map022 / Event 48 PROP-HOME-NOODLES [E048] / Trang 1 / Lệnh 108"
         },
         {
-          "id": "m022-e048-p01-c0115",
+          "id": "m022-e048-p01-c0110",
           "kind": "dialogue",
           "speaker": "Paulie",
-          "text": "vậy…!",
+          "text": "Không hiểu sao mày với chị Tư\nđều thích cái trò bắn beam vậy…!",
           "face": "Paulie.png",
           "faceName": "Paulie",
-          "faceIndex": 4,
+          "faceIndex": 2,
           "pop": true,
           "popTarget": 7,
           "background": 0,
           "position": 2,
-          "source": "Map022 / Event 48 PROP-HOME-NOODLES [E048] / Trang 1 / Lệnh 115"
+          "source": "Map022 / Event 48 PROP-HOME-NOODLES [E048] / Trang 1 / Lệnh 110"
         },
         {
-          "id": "m022-e048-p01-c0118",
+          "id": "m022-e048-p01-c0114",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
           "text": "Hả gì! Chị Tư cũng thích\nbắn beam hả!",
@@ -13646,10 +13744,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 0,
           "background": 0,
           "position": 2,
-          "source": "Map022 / Event 48 PROP-HOME-NOODLES [E048] / Trang 1 / Lệnh 118"
+          "source": "Map022 / Event 48 PROP-HOME-NOODLES [E048] / Trang 1 / Lệnh 114"
         },
         {
-          "id": "m022-e048-p01-c0122",
+          "id": "m022-e048-p01-c0118",
           "kind": "dialogue",
           "speaker": "Paulie",
           "text": "Ừ. Tao nhớ khi ấy chị Tư\ncố học Aero Blast để làm\nđược trò đó.",
@@ -13660,10 +13758,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 7,
           "background": 0,
           "position": 2,
-          "source": "Map022 / Event 48 PROP-HOME-NOODLES [E048] / Trang 1 / Lệnh 122"
+          "source": "Map022 / Event 48 PROP-HOME-NOODLES [E048] / Trang 1 / Lệnh 118"
         },
         {
-          "id": "m022-e048-p01-c0127",
+          "id": "m022-e048-p01-c0123",
           "kind": "dialogue",
           "speaker": "Paulie",
           "text": "Mỗi lần chị Tư đút cho\ntao ăn toàn hô “ Aero\nTwinkle Blast! “ xong",
@@ -13674,10 +13772,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 7,
           "background": 0,
           "position": 2,
-          "source": "Map022 / Event 48 PROP-HOME-NOODLES [E048] / Trang 1 / Lệnh 127"
+          "source": "Map022 / Event 48 PROP-HOME-NOODLES [E048] / Trang 1 / Lệnh 123"
         },
         {
-          "id": "m022-e048-p01-c0131",
+          "id": "m022-e048-p01-c0127",
           "kind": "dialogue",
           "speaker": "Paulie",
           "text": "đút tọt vào mồm tao.",
@@ -13688,13 +13786,13 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 7,
           "background": 0,
           "position": 2,
-          "source": "Map022 / Event 48 PROP-HOME-NOODLES [E048] / Trang 1 / Lệnh 131"
+          "source": "Map022 / Event 48 PROP-HOME-NOODLES [E048] / Trang 1 / Lệnh 127"
         },
         {
-          "id": "m022-e048-p01-c0133",
+          "id": "m022-e048-p01-c0129",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "\\cbm Trùng hợp vậy! Tôi cũng\ntạo ra chiêu thức “\nAnemone Diamond Shower “",
+          "text": "\\cbm Trùng hợp vậy! Tôi cũng\ntạo ra chiêu thức\n“ Anemone Diamond Shower “",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
           "faceIndex": 1,
@@ -13702,10 +13800,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map022 / Event 48 PROP-HOME-NOODLES [E048] / Trang 1 / Lệnh 133"
+          "source": "Map022 / Event 48 PROP-HOME-NOODLES [E048] / Trang 1 / Lệnh 129"
         },
         {
-          "id": "m022-e048-p01-c0137",
+          "id": "m022-e048-p01-c0133",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
           "text": "\\cbm từ “ Aero Blast “ đó!",
@@ -13716,10 +13814,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map022 / Event 48 PROP-HOME-NOODLES [E048] / Trang 1 / Lệnh 137"
+          "source": "Map022 / Event 48 PROP-HOME-NOODLES [E048] / Trang 1 / Lệnh 133"
         },
         {
-          "id": "m022-e048-p01-c0140",
+          "id": "m022-e048-p01-c0136",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
           "text": "\\cbm Cho tới khi…",
@@ -13730,10 +13828,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map022 / Event 48 PROP-HOME-NOODLES [E048] / Trang 1 / Lệnh 140"
+          "source": "Map022 / Event 48 PROP-HOME-NOODLES [E048] / Trang 1 / Lệnh 136"
         },
         {
-          "id": "m022-e048-p01-c0143",
+          "id": "m022-e048-p01-c0139",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
           "text": "\\cbm Thôi.",
@@ -13744,13 +13842,27 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map022 / Event 48 PROP-HOME-NOODLES [E048] / Trang 1 / Lệnh 143"
+          "source": "Map022 / Event 48 PROP-HOME-NOODLES [E048] / Trang 1 / Lệnh 139"
+        },
+        {
+          "id": "m022-e048-p01-c0142",
+          "kind": "dialogue",
+          "speaker": "Hải Quỳ",
+          "text": "\\cbm Kể nữa chắc không ăn nổi\nmì mất.",
+          "face": "HaiQuy_Thuongphuc_Emote.png",
+          "faceName": "HaiQuy_Thuongphuc_Emote",
+          "faceIndex": 1,
+          "pop": false,
+          "popTarget": null,
+          "background": 0,
+          "position": 2,
+          "source": "Map022 / Event 48 PROP-HOME-NOODLES [E048] / Trang 1 / Lệnh 142"
         },
         {
           "id": "m022-e048-p01-c0146",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "\\cbm Kể nữa chắc không ăn nổi\nmì mất.",
+          "text": "\\cbm Nói xong Oni Onii cắm cúi ăn.\nBầu không khí đột ngột yên\ntĩnh.",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
           "faceIndex": 1,
@@ -13764,7 +13876,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m022-e048-p01-c0150",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "\\cbm Nói xong Oni Onii cắm cúi ăn.\nBầu không khí đột ngột yên\ntĩnh.",
+          "text": "\\cbm Tôi để ý rằng, mỗi lần Oni\nOnii, Popo và Momo tôi vô tình\nnhắc đến chị Tư thì ngay sau",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
           "faceIndex": 1,
@@ -13778,7 +13890,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m022-e048-p01-c0154",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "\\cbm Tôi để ý rằng, mỗi lần Oni\nOnii, Popo và Momo tôi vô tình\nnhắc đến chị Tư thì ngay sau",
+          "text": "\\cbm đó mọi người sẽ lập tức\nim bặt không nói thêm lời nào.",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
           "faceIndex": 1,
@@ -13791,20 +13903,6 @@ window.WCF_DIALOGUE_DATA = {
         {
           "id": "m022-e048-p01-c0158",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
-          "text": "\\cbm đó mọi người sẽ lập tức im bặt\nkhông nói thêm lời nào.",
-          "face": "HaiQuy_Thuongphuc_Emote.png",
-          "faceName": "HaiQuy_Thuongphuc_Emote",
-          "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
-          "background": 0,
-          "position": 2,
-          "source": "Map022 / Event 48 PROP-HOME-NOODLES [E048] / Trang 1 / Lệnh 158"
-        },
-        {
-          "id": "m022-e048-p01-c0162",
-          "kind": "dialogue",
           "speaker": "Paulie",
           "text": "À mà phép biến hình của\nmày lại lỗi nữa hả? Xíu\nnữa kiểm tra lại mỏ neo",
           "face": "Paulie.png",
@@ -13814,10 +13912,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 7,
           "background": 0,
           "position": 2,
-          "source": "Map022 / Event 48 PROP-HOME-NOODLES [E048] / Trang 1 / Lệnh 162"
+          "source": "Map022 / Event 48 PROP-HOME-NOODLES [E048] / Trang 1 / Lệnh 158"
         },
         {
-          "id": "m022-e048-p01-c0166",
+          "id": "m022-e048-p01-c0162",
           "kind": "dialogue",
           "speaker": "Paulie",
           "text": "biến hình đi, không là\ncạn ma lực đấy.",
@@ -13828,10 +13926,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 7,
           "background": 0,
           "position": 2,
-          "source": "Map022 / Event 48 PROP-HOME-NOODLES [E048] / Trang 1 / Lệnh 166"
+          "source": "Map022 / Event 48 PROP-HOME-NOODLES [E048] / Trang 1 / Lệnh 162"
         },
         {
-          "id": "m022-e048-p01-c0169",
+          "id": "m022-e048-p01-c0165",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
           "text": "Dạ, em biết rồi!!",
@@ -13842,10 +13940,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 0,
           "background": 0,
           "position": 2,
-          "source": "Map022 / Event 48 PROP-HOME-NOODLES [E048] / Trang 1 / Lệnh 169"
+          "source": "Map022 / Event 48 PROP-HOME-NOODLES [E048] / Trang 1 / Lệnh 165"
         },
         {
-          "id": "m022-e048-p01-c0173",
+          "id": "m022-e048-p01-c0169",
           "kind": "dialogue",
           "speaker": "Paulie",
           "text": "Chứ nhìn cái dạng hồi\ncòn bé này của mày làm\ntao ớn quá!",
@@ -13856,10 +13954,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 7,
           "background": 0,
           "position": 2,
-          "source": "Map022 / Event 48 PROP-HOME-NOODLES [E048] / Trang 1 / Lệnh 173"
+          "source": "Map022 / Event 48 PROP-HOME-NOODLES [E048] / Trang 1 / Lệnh 169"
         },
         {
-          "id": "m022-e048-p01-c0177",
+          "id": "m022-e048-p01-c0173",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
           "text": "\\cbm Người gì kỳ cục à!!",
@@ -13870,10 +13968,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map022 / Event 48 PROP-HOME-NOODLES [E048] / Trang 1 / Lệnh 177"
+          "source": "Map022 / Event 48 PROP-HOME-NOODLES [E048] / Trang 1 / Lệnh 173"
         },
         {
-          "id": "m022-e048-p01-c0179",
+          "id": "m022-e048-p01-c0175",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
           "text": "\\cbm Thôi được rồi! Rửa đống chén\nnày xong phải nghỉ ngơi một\nchút để còn sửa cái mỏ neo rồi",
@@ -13884,10 +13982,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map022 / Event 48 PROP-HOME-NOODLES [E048] / Trang 1 / Lệnh 179"
+          "source": "Map022 / Event 48 PROP-HOME-NOODLES [E048] / Trang 1 / Lệnh 175"
         },
         {
-          "id": "m022-e048-p01-c0183",
+          "id": "m022-e048-p01-c0179",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
           "text": "\\cbm còn đi mua sách nữa!!",
@@ -13898,10 +13996,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map022 / Event 48 PROP-HOME-NOODLES [E048] / Trang 1 / Lệnh 183"
+          "source": "Map022 / Event 48 PROP-HOME-NOODLES [E048] / Trang 1 / Lệnh 179"
         },
         {
-          "id": "m022-e048-p01-c0186",
+          "id": "m022-e048-p01-c0182",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
           "text": "\\cbm Được rồi! Rửa đống chén này\nxong phải nghỉ ngơi một chút\nđể còn sửa cái mỏ neo rồi còn",
@@ -13912,10 +14010,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map022 / Event 48 PROP-HOME-NOODLES [E048] / Trang 1 / Lệnh 186"
+          "source": "Map022 / Event 48 PROP-HOME-NOODLES [E048] / Trang 1 / Lệnh 182"
         },
         {
-          "id": "m022-e048-p01-c0190",
+          "id": "m022-e048-p01-c0186",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
           "text": "\\cbm đi mua sách nữa!!",
@@ -13926,7 +14024,7 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map022 / Event 48 PROP-HOME-NOODLES [E048] / Trang 1 / Lệnh 190"
+          "source": "Map022 / Event 48 PROP-HOME-NOODLES [E048] / Trang 1 / Lệnh 186"
         }
       ],
       "mapId": 22,
@@ -14176,7 +14274,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m023-e001-p01-c0010",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "Đây chính là tiệm sách phép “\nđó “. Một tiệm bán sách phép\ncũ, huyền thoại đối với tôi.",
+          "text": "Đây chính là tiệm sách phép\n“đó “. Một tiệm bán sách phép\ncũ, huyền thoại đối với tôi.",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
           "faceIndex": 1,
@@ -14246,7 +14344,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m023-e001-p01-c0029",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "đến đều mang một rổ bánh kẹo\nvà bình trà gạo rang cho tôi\nvừa nhâm nhi vừa đọc sách. Thế",
+          "text": "đến đều mang một rổ bánh kẹo\nvà bình trà gạo rang cho tôi\nvừa nhâm nhi vừa đọc sách.",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
           "faceIndex": 1,
@@ -14260,7 +14358,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m023-e001-p01-c0033",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "là cứ tuần này sang tháng nọ,\ntôi mau chóng đọc gần hết sách\nở cửa tiệm.",
+          "text": " Thế là cứ tuần này sang tháng\nnọ, tôi mau chóng đọc gần hết\nsách ở cửa tiệm.",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
           "faceIndex": 1,
@@ -14288,7 +14386,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m023-e001-p01-c0041",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "tặng cho tôi cuốn sách mà bà\nấy thích nhất sau khi tôi trở\nvề. Tiếc rằng lời hứa ấy không",
+          "text": "tặng cho tôi cuốn sách mà bà\nấy thích nhất sau khi tôi trở về.",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
           "faceIndex": 1,
@@ -14299,10 +14397,10 @@ window.WCF_DIALOGUE_DATA = {
           "source": "Map023 / Event 1 SCN-ATL-005 MAGIC SHOP ARRIVAL [E001] / Trang 1 / Lệnh 41"
         },
         {
-          "id": "m023-e001-p01-c0045",
+          "id": "m023-e001-p01-c0044",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "thể hoàn thành. Bẵng đi một\nkhoảng thời gian mà tôi không\nthể xác định, bà lão đã qua",
+          "text": "Tiếc rằng lời hứa ấy không thể\nhoàn thành. Bẵng đi một\nkhoảng thời gian...",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
           "faceIndex": 1,
@@ -14310,13 +14408,13 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map023 / Event 1 SCN-ATL-005 MAGIC SHOP ARRIVAL [E001] / Trang 1 / Lệnh 45"
+          "source": "Map023 / Event 1 SCN-ATL-005 MAGIC SHOP ARRIVAL [E001] / Trang 1 / Lệnh 44"
         },
         {
-          "id": "m023-e001-p01-c0049",
+          "id": "m023-e001-p01-c0048",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "đời.",
+          "text": " bà lão đã qua đời.",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
           "faceIndex": 1,
@@ -14324,13 +14422,13 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map023 / Event 1 SCN-ATL-005 MAGIC SHOP ARRIVAL [E001] / Trang 1 / Lệnh 49"
+          "source": "Map023 / Event 1 SCN-ATL-005 MAGIC SHOP ARRIVAL [E001] / Trang 1 / Lệnh 48"
         },
         {
-          "id": "m023-e001-p01-c0051",
+          "id": "m023-e001-p01-c0050",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "Ngần ấy năm đã trôi qua, cửa\ntiệm đương nhiên sẽ thay đổi.\nNhưng chỗ ngồi năm ấy của tôi",
+          "text": "Ngần ấy năm đã trôi qua, cửa\ntiệm đương nhiên sẽ thay đổi.",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
           "faceIndex": 1,
@@ -14338,13 +14436,13 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map023 / Event 1 SCN-ATL-005 MAGIC SHOP ARRIVAL [E001] / Trang 1 / Lệnh 51"
+          "source": "Map023 / Event 1 SCN-ATL-005 MAGIC SHOP ARRIVAL [E001] / Trang 1 / Lệnh 50"
         },
         {
-          "id": "m023-e001-p01-c0055",
+          "id": "m023-e001-p01-c0053",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "và bà lão vẫn nguyên vẹn, chưa\nbị thời gian chạm vào. Mà\nthôi, không nhung nhớ quá khứ",
+          "text": "Nhưng chỗ ngồi năm ấy của tôi\nvà bà lão vẫn nguyên vẹn, chưa\nbị thời gian chạm vào.",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
           "faceIndex": 1,
@@ -14352,13 +14450,13 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map023 / Event 1 SCN-ATL-005 MAGIC SHOP ARRIVAL [E001] / Trang 1 / Lệnh 55"
+          "source": "Map023 / Event 1 SCN-ATL-005 MAGIC SHOP ARRIVAL [E001] / Trang 1 / Lệnh 53"
         },
         {
-          "id": "m023-e001-p01-c0059",
+          "id": "m023-e001-p01-c0057",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "nữa! Tập trung tìm sách nào!!",
+          "text": "Mà thôi, không nhung nhớ quá khứ\nnữa! Tập trung tìm sách nào!!",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
           "faceIndex": 0,
@@ -14366,7 +14464,7 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map023 / Event 1 SCN-ATL-005 MAGIC SHOP ARRIVAL [E001] / Trang 1 / Lệnh 59"
+          "source": "Map023 / Event 1 SCN-ATL-005 MAGIC SHOP ARRIVAL [E001] / Trang 1 / Lệnh 57"
         }
       ],
       "mapId": 23,
@@ -14443,7 +14541,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Chị ơi, dậy chị ơi!!",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
-          "faceIndex": 0,
+          "faceIndex": 4,
           "pop": true,
           "popTarget": 0,
           "background": 0,
@@ -14499,7 +14597,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Ngủ gì say dữ vậy!!!",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
-          "faceIndex": 0,
+          "faceIndex": 3,
           "pop": false,
           "popTarget": null,
           "background": 0,
@@ -14523,7 +14621,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m023-e002-p03-c0003",
           "kind": "dialogue",
           "speaker": "SHOP OWNER ANCHOR",
-          "text": "Ồ, xin chào quý khác đến\nvới Tiệm Sách Thời Gian\nLay Đọng! Liệu tôi có",
+          "text": "Ồ, xin chào quý khác đến\nvới Tiệm Sách Thời Gian\nLay Đọng!",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -14537,7 +14635,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m023-e002-p03-c0007",
           "kind": "dialogue",
           "speaker": "SHOP OWNER ANCHOR",
-          "text": "thể giúp gì- Ô! Là em\nhả?",
+          "text": "Liệu tôi có thể giúp gì-\nÔ! Là em hả?",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -14565,7 +14663,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m023-e002-p03-c0013",
           "kind": "dialogue",
           "speaker": "SHOP OWNER ANCHOR",
-          "text": "Màu tóc này, tuy hơi\nnhạt một chút, nhưng màu\nmắt này không lẫn vào",
+          "text": "Màu tóc này, tuy hơi\nnhạt một chút, nhưng màu\nmắt này không lẫn vào\nđâu được!",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -14576,10 +14674,10 @@ window.WCF_DIALOGUE_DATA = {
           "source": "Map023 / Event 2 NPC-SHOP-OWNER ANCHOR [E002] / Trang 3 / Lệnh 13"
         },
         {
-          "id": "m023-e002-p03-c0017",
+          "id": "m023-e002-p03-c0018",
           "kind": "dialogue",
           "speaker": "SHOP OWNER ANCHOR",
-          "text": "đâu được! Em là cô bé đó\nhả?",
+          "text": "Em là cô bé đó hả?",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -14587,7 +14685,7 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map023 / Event 2 NPC-SHOP-OWNER ANCHOR [E002] / Trang 3 / Lệnh 17"
+          "source": "Map023 / Event 2 NPC-SHOP-OWNER ANCHOR [E002] / Trang 3 / Lệnh 18"
         },
         {
           "id": "m023-e002-p03-c0020",
@@ -14624,7 +14722,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Vậy ạ?",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
-          "faceIndex": 3,
+          "faceIndex": 6,
           "pop": true,
           "popTarget": 0,
           "background": 0,
@@ -14635,7 +14733,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m023-e002-p03-c0029",
           "kind": "dialogue",
           "speaker": "SHOP OWNER ANCHOR",
-          "text": "Ừa! Từ từ! Chị đang nhớ\ncái gì đó….Hmmm!! À à,\nđúng rồi đúng rồi! “ NÓ",
+          "text": "Ừa! Từ từ!",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -14646,10 +14744,10 @@ window.WCF_DIALOGUE_DATA = {
           "source": "Map023 / Event 2 NPC-SHOP-OWNER ANCHOR [E002] / Trang 3 / Lệnh 29"
         },
         {
-          "id": "m023-e002-p03-c0033",
+          "id": "m023-e002-p03-c0031",
           "kind": "dialogue",
           "speaker": "SHOP OWNER ANCHOR",
-          "text": "“!",
+          "text": "Chị đang nhớ cái gì đó….\nHmmm!! À à, đúng rồi đúng rồi!\n“ NÓ“!",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -14657,7 +14755,7 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map023 / Event 2 NPC-SHOP-OWNER ANCHOR [E002] / Trang 3 / Lệnh 33"
+          "source": "Map023 / Event 2 NPC-SHOP-OWNER ANCHOR [E002] / Trang 3 / Lệnh 31"
         },
         {
           "id": "m023-e002-p03-c0035",
@@ -14690,11 +14788,11 @@ window.WCF_DIALOGUE_DATA = {
         {
           "id": "m023-e002-p03-c0042",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
-          "text": "Chị chủ tiệm vội chạy vô\ntrong. Đợi khoảng một lúc lâu,\nchị ấy chạy ra cùng một hộp",
-          "face": "HaiQuy_Thuongphuc_Emote.png",
-          "faceName": "HaiQuy_Thuongphuc_Emote",
-          "faceIndex": 1,
+          "speaker": "",
+          "text": "Chị chủ tiệm vội chạy vô trong.",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
@@ -14702,32 +14800,32 @@ window.WCF_DIALOGUE_DATA = {
           "source": "Map023 / Event 2 NPC-SHOP-OWNER ANCHOR [E002] / Trang 3 / Lệnh 42"
         },
         {
-          "id": "m023-e002-p03-c0046",
+          "id": "m023-e002-p03-c0044",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
-          "text": "thiếc dán chi chít giấy niêm\nphong đã ố vàng, rách bươm đôi\nchỗ. Chị ấy nhét thẳng chiếc",
-          "face": "HaiQuy_Thuongphuc_Emote.png",
-          "faceName": "HaiQuy_Thuongphuc_Emote",
-          "faceIndex": 1,
+          "speaker": "",
+          "text": "Đợi khoảng một lúc lâu, chị ấy\nchạy ra cùng một hộp thiếc dán\nchi chít giấy niêm phong đã ố vàng,\nrách bươm đôi chỗ.",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map023 / Event 2 NPC-SHOP-OWNER ANCHOR [E002] / Trang 3 / Lệnh 46"
+          "source": "Map023 / Event 2 NPC-SHOP-OWNER ANCHOR [E002] / Trang 3 / Lệnh 44"
         },
         {
-          "id": "m023-e002-p03-c0050",
+          "id": "m023-e002-p03-c0049",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
-          "text": "hộp vào tay tôi.",
-          "face": "HaiQuy_Thuongphuc_Emote.png",
-          "faceName": "HaiQuy_Thuongphuc_Emote",
-          "faceIndex": 1,
+          "speaker": "",
+          "text": "Chị ấy nhét thẳng\nchiếc hộp vào tay tôi.",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map023 / Event 2 NPC-SHOP-OWNER ANCHOR [E002] / Trang 3 / Lệnh 50"
+          "source": "Map023 / Event 2 NPC-SHOP-OWNER ANCHOR [E002] / Trang 3 / Lệnh 49"
         },
         {
           "id": "m023-e002-p03-c0053",
@@ -14803,7 +14901,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m023-e002-p03-c0071",
           "kind": "dialogue",
           "speaker": "SHOP OWNER ANCHOR",
-          "text": "Đúng như bà nói, màu mắt\ncủa em đặc biệt thiệt\nđó! Nhìn phát nhận ra",
+          "text": "Đúng như bà nói, màu mắt\ncủa em đặc biệt thiệt\nđó! Nhìn phát nhận ra luôn!",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -14816,20 +14914,6 @@ window.WCF_DIALOGUE_DATA = {
         {
           "id": "m023-e002-p03-c0075",
           "kind": "dialogue",
-          "speaker": "SHOP OWNER ANCHOR",
-          "text": "luôn!",
-          "face": "",
-          "faceName": "",
-          "faceIndex": 0,
-          "pop": true,
-          "popTarget": 2,
-          "background": 0,
-          "position": 2,
-          "source": "Map023 / Event 2 NPC-SHOP-OWNER ANCHOR [E002] / Trang 3 / Lệnh 75"
-        },
-        {
-          "id": "m023-e002-p03-c0077",
-          "kind": "dialogue",
           "speaker": "Hải Quỳ",
           "text": "Haha…Vậy ạ?",
           "face": "HaiQuy_Thuongphuc_Emote.png",
@@ -14839,13 +14923,13 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 0,
           "background": 0,
           "position": 2,
-          "source": "Map023 / Event 2 NPC-SHOP-OWNER ANCHOR [E002] / Trang 3 / Lệnh 77"
+          "source": "Map023 / Event 2 NPC-SHOP-OWNER ANCHOR [E002] / Trang 3 / Lệnh 75"
         },
         {
-          "id": "m023-e002-p03-c0080",
+          "id": "m023-e002-p03-c0078",
           "kind": "dialogue",
           "speaker": "SHOP OWNER ANCHOR",
-          "text": "Về món quà này, tụi chị\ncũng không biết bên\ntrong có gì! Chỉ biết",
+          "text": "Về món quà này, tụi chị\ncũng không biết bên\ntrong có gì!",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -14853,13 +14937,13 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map023 / Event 2 NPC-SHOP-OWNER ANCHOR [E002] / Trang 3 / Lệnh 80"
+          "source": "Map023 / Event 2 NPC-SHOP-OWNER ANCHOR [E002] / Trang 3 / Lệnh 78"
         },
         {
-          "id": "m023-e002-p03-c0084",
+          "id": "m023-e002-p03-c0082",
           "kind": "dialogue",
           "speaker": "SHOP OWNER ANCHOR",
-          "text": "trong hộp thiếc này là\nmón quà mà bà đã chuẩn\nbị kỹ cho em thôi! Kỹ",
+          "text": "Chỉ biết trong hộp thiếc này là\nmón quà mà bà đã chuẩn\nbị kỹ cho em thôi!",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -14867,13 +14951,13 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map023 / Event 2 NPC-SHOP-OWNER ANCHOR [E002] / Trang 3 / Lệnh 84"
+          "source": "Map023 / Event 2 NPC-SHOP-OWNER ANCHOR [E002] / Trang 3 / Lệnh 82"
         },
         {
-          "id": "m023-e002-p03-c0088",
+          "id": "m023-e002-p03-c0086",
           "kind": "dialogue",
           "speaker": "SHOP OWNER ANCHOR",
-          "text": "đến mức dán quá trời quá\nđất giấy niêm phong, tụi\nchị có lần tò mò mở thử",
+          "text": "Kỹ đến mức dán quá trời quá\nđất giấy niêm phong!!",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -14881,52 +14965,52 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map023 / Event 2 NPC-SHOP-OWNER ANCHOR [E002] / Trang 3 / Lệnh 88"
+          "source": "Map023 / Event 2 NPC-SHOP-OWNER ANCHOR [E002] / Trang 3 / Lệnh 86"
+        },
+        {
+          "id": "m023-e002-p03-c0089",
+          "kind": "dialogue",
+          "speaker": "SHOP OWNER ANCHOR",
+          "text": "tụi chị có lần tò mò mở thử\nmà không được!",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
+          "pop": true,
+          "popTarget": 2,
+          "background": 0,
+          "position": 2,
+          "source": "Map023 / Event 2 NPC-SHOP-OWNER ANCHOR [E002] / Trang 3 / Lệnh 89"
         },
         {
           "id": "m023-e002-p03-c0092",
           "kind": "dialogue",
-          "speaker": "SHOP OWNER ANCHOR",
-          "text": "mà không được!",
+          "speaker": "",
+          "text": "Chị chủ tiệm vừa nói xong,\nnhững tờ giấy niêm phong chiếc\nhộp lần lượt rơi xuống.",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
-          "pop": true,
-          "popTarget": 2,
+          "pop": false,
+          "popTarget": null,
           "background": 0,
           "position": 2,
           "source": "Map023 / Event 2 NPC-SHOP-OWNER ANCHOR [E002] / Trang 3 / Lệnh 92"
         },
         {
-          "id": "m023-e002-p03-c0094",
+          "id": "m023-e002-p03-c0096",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
-          "text": "Chị chủ tiệm vừa nói xong,\nnhững tờ giấy niêm phong chiếc\nhộp lần lượt rơi xuống. Cả tôi",
-          "face": "HaiQuy_Thuongphuc_Emote.png",
-          "faceName": "HaiQuy_Thuongphuc_Emote",
-          "faceIndex": 1,
+          "speaker": "",
+          "text": "Cả tôi và chị chủ tiệm tròn\nxoe mắt nhìn vào chiếc hộp.",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map023 / Event 2 NPC-SHOP-OWNER ANCHOR [E002] / Trang 3 / Lệnh 94"
+          "source": "Map023 / Event 2 NPC-SHOP-OWNER ANCHOR [E002] / Trang 3 / Lệnh 96"
         },
         {
-          "id": "m023-e002-p03-c0098",
-          "kind": "dialogue",
-          "speaker": "Hải Quỳ",
-          "text": "và chị chủ tiệm tròn xoe mắt\nnhìn vào chiếc hộp.",
-          "face": "HaiQuy_Thuongphuc_Emote.png",
-          "faceName": "HaiQuy_Thuongphuc_Emote",
-          "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
-          "background": 0,
-          "position": 2,
-          "source": "Map023 / Event 2 NPC-SHOP-OWNER ANCHOR [E002] / Trang 3 / Lệnh 98"
-        },
-        {
-          "id": "m023-e002-p03-c0103",
+          "id": "m023-e002-p03-c0101",
           "kind": "dialogue",
           "speaker": "SHOP OWNER ANCHOR",
           "text": "Ủa…giấy niêm phong rơi\nra rồi nè…",
@@ -14937,24 +15021,24 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map023 / Event 2 NPC-SHOP-OWNER ANCHOR [E002] / Trang 3 / Lệnh 103"
+          "source": "Map023 / Event 2 NPC-SHOP-OWNER ANCHOR [E002] / Trang 3 / Lệnh 101"
         },
         {
-          "id": "m023-e002-p03-c0106",
+          "id": "m023-e002-p03-c0104",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
+          "speaker": "",
           "text": "Chị chủ tiệm thúc giục tôi.",
-          "face": "HaiQuy_Thuongphuc_Emote.png",
-          "faceName": "HaiQuy_Thuongphuc_Emote",
-          "faceIndex": 1,
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map023 / Event 2 NPC-SHOP-OWNER ANCHOR [E002] / Trang 3 / Lệnh 106"
+          "source": "Map023 / Event 2 NPC-SHOP-OWNER ANCHOR [E002] / Trang 3 / Lệnh 104"
         },
         {
-          "id": "m023-e002-p03-c0109",
+          "id": "m023-e002-p03-c0107",
           "kind": "dialogue",
           "speaker": "SHOP OWNER ANCHOR",
           "text": "Mở ra đi em!!",
@@ -14965,86 +15049,86 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 2,
           "background": 0,
           "position": 2,
+          "source": "Map023 / Event 2 NPC-SHOP-OWNER ANCHOR [E002] / Trang 3 / Lệnh 107"
+        },
+        {
+          "id": "m023-e002-p03-c0109",
+          "kind": "dialogue",
+          "speaker": "",
+          "text": "“ Rồi là quà của chị hay\nlà quà của em? “, tôi nói thầm\ntrong lòng.",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
+          "pop": false,
+          "popTarget": null,
+          "background": 0,
+          "position": 2,
           "source": "Map023 / Event 2 NPC-SHOP-OWNER ANCHOR [E002] / Trang 3 / Lệnh 109"
         },
         {
-          "id": "m023-e002-p03-c0111",
+          "id": "m023-e002-p03-c0113",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
-          "text": "“ Rồi là quà của chị hay là\nquà của em? “, tôi nói thầm\ntrong lòng. Tôi nậy nắp hộp",
-          "face": "HaiQuy_Thuongphuc_Emote.png",
-          "faceName": "HaiQuy_Thuongphuc_Emote",
-          "faceIndex": 1,
+          "speaker": "",
+          "text": "Tôi nậy nắp hộp thiếc ra, bên\ntrong hộp là một quyển sách\ntrông đầy nghi vấn.",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map023 / Event 2 NPC-SHOP-OWNER ANCHOR [E002] / Trang 3 / Lệnh 111"
+          "source": "Map023 / Event 2 NPC-SHOP-OWNER ANCHOR [E002] / Trang 3 / Lệnh 113"
         },
         {
-          "id": "m023-e002-p03-c0115",
+          "id": "m023-e002-p03-c0117",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
-          "text": "thiếc ra, bên trong hộp là một\nquyển sách trông đầy nghi vấn.\nBìa cuốn sách được đóng bằng",
-          "face": "HaiQuy_Thuongphuc_Emote.png",
-          "faceName": "HaiQuy_Thuongphuc_Emote",
-          "faceIndex": 1,
+          "speaker": "",
+          "text": "Bìa cuốn sách được đóng bằng\nloại da sẫm màu của quái vật\nvực sâu có dính một vài vệt\nmàu đỏ làm nổi bật phần xù xì",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map023 / Event 2 NPC-SHOP-OWNER ANCHOR [E002] / Trang 3 / Lệnh 115"
+          "source": "Map023 / Event 2 NPC-SHOP-OWNER ANCHOR [E002] / Trang 3 / Lệnh 117"
         },
         {
-          "id": "m023-e002-p03-c0119",
+          "id": "m023-e002-p03-c0122",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
-          "text": "loại da sẫm màu của quái vật\nvực sâu có dính một vài vệt\nmàu đỏ làm nổi bật phần xù xì",
-          "face": "HaiQuy_Thuongphuc_Emote.png",
-          "faceName": "HaiQuy_Thuongphuc_Emote",
-          "faceIndex": 1,
+          "speaker": "",
+          "text": "của lớp da. Xung quanh cuốn\nsách tỏa ra một luồng ma năng\nbất ổn.",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map023 / Event 2 NPC-SHOP-OWNER ANCHOR [E002] / Trang 3 / Lệnh 119"
+          "source": "Map023 / Event 2 NPC-SHOP-OWNER ANCHOR [E002] / Trang 3 / Lệnh 122"
         },
         {
-          "id": "m023-e002-p03-c0123",
+          "id": "m023-e002-p03-c0127",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
-          "text": "của lớp da. Xung quanh cuốn\nsách tỏa ra một luồng ma năng\nbất ổn. Tôi hơ nhẹ tay lên để",
-          "face": "HaiQuy_Thuongphuc_Emote.png",
-          "faceName": "HaiQuy_Thuongphuc_Emote",
-          "faceIndex": 1,
+          "speaker": "",
+          "text": "Tôi hơ nhẹ tay lên để kiểm tra\nthì cảm nhận được cái\nnóng thiêu đốt đến rát cả da,\nluồng điện giật mạnh làm đầu",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map023 / Event 2 NPC-SHOP-OWNER ANCHOR [E002] / Trang 3 / Lệnh 123"
-        },
-        {
-          "id": "m023-e002-p03-c0128",
-          "kind": "dialogue",
-          "speaker": "Hải Quỳ",
-          "text": "kiểm tra thì cảm nhận được cái\nnóng thiêu đốt đến rát cả da,\nluồng điện giật mạnh làm đầu",
-          "face": "HaiQuy_Thuongphuc_Emote.png",
-          "faceName": "HaiQuy_Thuongphuc_Emote",
-          "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
-          "background": 0,
-          "position": 2,
-          "source": "Map023 / Event 2 NPC-SHOP-OWNER ANCHOR [E002] / Trang 3 / Lệnh 128"
+          "source": "Map023 / Event 2 NPC-SHOP-OWNER ANCHOR [E002] / Trang 3 / Lệnh 127"
         },
         {
           "id": "m023-e002-p03-c0132",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
+          "speaker": "",
           "text": "óc choáng váng từ cuốn sách.",
-          "face": "HaiQuy_Thuongphuc_Emote.png",
-          "faceName": "HaiQuy_Thuongphuc_Emote",
-          "faceIndex": 1,
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
@@ -15054,11 +15138,11 @@ window.WCF_DIALOGUE_DATA = {
         {
           "id": "m023-e002-p03-c0134",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
+          "speaker": "",
           "text": "Đây chắc chắn là tạo vật vực\nsâu, không nhầm lẫn đi đâu\nđược!",
-          "face": "HaiQuy_Thuongphuc_Emote.png",
-          "faceName": "HaiQuy_Thuongphuc_Emote",
-          "faceIndex": 1,
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
@@ -15068,11 +15152,11 @@ window.WCF_DIALOGUE_DATA = {
         {
           "id": "m023-e002-p03-c0138",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
+          "speaker": "",
           "text": "Tiếng chuông cảnh báo sự tấn\ncông của quái vật vực sâu từ\nđiện thoại trong túi tôi và",
-          "face": "HaiQuy_Thuongphuc_Emote.png",
-          "faceName": "HaiQuy_Thuongphuc_Emote",
-          "faceIndex": 1,
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
@@ -15082,11 +15166,11 @@ window.WCF_DIALOGUE_DATA = {
         {
           "id": "m023-e002-p03-c0142",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
-          "text": "loa công cộng bên ngoài cửa\ntiệm ngay lập tức vang lên ầm\nĩ. Giây sau, cuốn sách trong",
-          "face": "HaiQuy_Thuongphuc_Emote.png",
-          "faceName": "HaiQuy_Thuongphuc_Emote",
-          "faceIndex": 1,
+          "speaker": "",
+          "text": "loa công cộng bên ngoài cửa\ntiệm ngay lập tức vang lên ầm ĩ.",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
@@ -15094,27 +15178,27 @@ window.WCF_DIALOGUE_DATA = {
           "source": "Map023 / Event 2 NPC-SHOP-OWNER ANCHOR [E002] / Trang 3 / Lệnh 142"
         },
         {
-          "id": "m023-e002-p03-c0146",
+          "id": "m023-e002-p03-c0145",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
-          "text": "hộp thiếc nổ tung, thổi bay\ntiệm sách cũ và khu vực xung\nquanh tiệm sách. Chỉ trong",
-          "face": "HaiQuy_Thuongphuc_Emote.png",
-          "faceName": "HaiQuy_Thuongphuc_Emote",
-          "faceIndex": 1,
+          "speaker": "",
+          "text": "Giây sau, cuốn sách trong hộp\nthiếc nổ tung, thổi bay\ntiệm sách cũ và khu vực xung\nquanh tiệm sách.",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map023 / Event 2 NPC-SHOP-OWNER ANCHOR [E002] / Trang 3 / Lệnh 146"
+          "source": "Map023 / Event 2 NPC-SHOP-OWNER ANCHOR [E002] / Trang 3 / Lệnh 145"
         },
         {
           "id": "m023-e002-p03-c0150",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
-          "text": "khoảnh khắc ngắn ngủi, tạo vật\nvực sâu này đã xóa sạch mọi\nthứ, cướp đi hàng trăm sinh",
-          "face": "HaiQuy_Thuongphuc_Emote.png",
-          "faceName": "HaiQuy_Thuongphuc_Emote",
-          "faceIndex": 1,
+          "speaker": "",
+          "text": "Chỉ trong khoảnh khắc ngắn ngủi,\ntạo vật vực sâu này đã xóa\nsạch mọi thứ",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
@@ -15124,11 +15208,11 @@ window.WCF_DIALOGUE_DATA = {
         {
           "id": "m023-e002-p03-c0154",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
-          "text": "mạng. Chị chủ tiệm may mắn\nđược tôi tạo khiên chống đỡ\nnên cơ thể chỉ bị xây xát nhẹ.",
-          "face": "HaiQuy_Thuongphuc_Emote.png",
-          "faceName": "HaiQuy_Thuongphuc_Emote",
-          "faceIndex": 1,
+          "speaker": "",
+          "text": "cướp đi hàng trăm sinh mạng.\nChị chủ tiệm may mắn được tôi\ntạo khiên chống đỡ nên cơ thể\nchỉ bị xây xát nhẹ.",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
@@ -15136,7 +15220,7 @@ window.WCF_DIALOGUE_DATA = {
           "source": "Map023 / Event 2 NPC-SHOP-OWNER ANCHOR [E002] / Trang 3 / Lệnh 154"
         },
         {
-          "id": "m023-e002-p03-c0159",
+          "id": "m023-e002-p03-c0160",
           "kind": "dialogue",
           "speaker": "SHOP OWNER ANCHOR",
           "text": "E-Em không sao chứ?",
@@ -15147,10 +15231,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map023 / Event 2 NPC-SHOP-OWNER ANCHOR [E002] / Trang 3 / Lệnh 159"
+          "source": "Map023 / Event 2 NPC-SHOP-OWNER ANCHOR [E002] / Trang 3 / Lệnh 160"
         },
         {
-          "id": "m023-e002-p03-c0161",
+          "id": "m023-e002-p03-c0162",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
           "text": "Em ổn. Trước khi chiếc\nkhiên chống đỡ mà em tạo\nhết tác dụng, chị mau",
@@ -15161,38 +15245,38 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 0,
           "background": 0,
           "position": 2,
-          "source": "Map023 / Event 2 NPC-SHOP-OWNER ANCHOR [E002] / Trang 3 / Lệnh 161"
+          "source": "Map023 / Event 2 NPC-SHOP-OWNER ANCHOR [E002] / Trang 3 / Lệnh 162"
         },
         {
-          "id": "m023-e002-p03-c0165",
+          "id": "m023-e002-p03-c0166",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
           "text": "tìm hầm trú ẩn. NHANH!",
-          "face": "HaiQuy_Thuongphuc_Emote.png",
-          "faceName": "HaiQuy_Thuongphuc_Emote",
+          "face": "",
+          "faceName": "",
           "faceIndex": 0,
           "pop": true,
           "popTarget": 0,
           "background": 0,
           "position": 2,
-          "source": "Map023 / Event 2 NPC-SHOP-OWNER ANCHOR [E002] / Trang 3 / Lệnh 165"
+          "source": "Map023 / Event 2 NPC-SHOP-OWNER ANCHOR [E002] / Trang 3 / Lệnh 166"
         },
         {
-          "id": "m023-e002-p03-c0167",
+          "id": "m023-e002-p03-c0168",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
+          "speaker": "",
           "text": "Chị ấy gật đầu, mau chóng chạy\nđi.",
-          "face": "HaiQuy_Thuongphuc_Emote.png",
-          "faceName": "HaiQuy_Thuongphuc_Emote",
-          "faceIndex": 1,
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map023 / Event 2 NPC-SHOP-OWNER ANCHOR [E002] / Trang 3 / Lệnh 167"
+          "source": "Map023 / Event 2 NPC-SHOP-OWNER ANCHOR [E002] / Trang 3 / Lệnh 168"
         },
         {
-          "id": "m023-e002-p03-c0170",
+          "id": "m023-e002-p03-c0171",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
           "text": "Cuốn sách bay lên ngang tầm\nmắt tôi, mở tung và xé toạc\ntừng trang, bao quanh lấy tôi",
@@ -15203,10 +15287,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map023 / Event 2 NPC-SHOP-OWNER ANCHOR [E002] / Trang 3 / Lệnh 170"
+          "source": "Map023 / Event 2 NPC-SHOP-OWNER ANCHOR [E002] / Trang 3 / Lệnh 171"
         },
         {
-          "id": "m023-e002-p03-c0174",
+          "id": "m023-e002-p03-c0175",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
           "text": "như một cơn lốc xoáy. Tôi chạm\nnhẹ vào chiếc mỏ neo trong\ntúi, triệu hồi đôi găng tay",
@@ -15217,10 +15301,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map023 / Event 2 NPC-SHOP-OWNER ANCHOR [E002] / Trang 3 / Lệnh 174"
+          "source": "Map023 / Event 2 NPC-SHOP-OWNER ANCHOR [E002] / Trang 3 / Lệnh 175"
         },
         {
-          "id": "m023-e002-p03-c0178",
+          "id": "m023-e002-p03-c0179",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
           "text": "của tôi để chuẩn bị nghênh\nchiến với nó.",
@@ -15231,10 +15315,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map023 / Event 2 NPC-SHOP-OWNER ANCHOR [E002] / Trang 3 / Lệnh 178"
+          "source": "Map023 / Event 2 NPC-SHOP-OWNER ANCHOR [E002] / Trang 3 / Lệnh 179"
         },
         {
-          "id": "m023-e002-p03-c0189",
+          "id": "m023-e002-p03-c0190",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
           "text": "Nào, tới giờ tính sổ tội\nlỗi của ngươi rồi!",
@@ -15245,7 +15329,7 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 0,
           "background": 0,
           "position": 2,
-          "source": "Map023 / Event 2 NPC-SHOP-OWNER ANCHOR [E002] / Trang 3 / Lệnh 189"
+          "source": "Map023 / Event 2 NPC-SHOP-OWNER ANCHOR [E002] / Trang 3 / Lệnh 190"
         }
       ],
       "mapId": 23,
@@ -15264,7 +15348,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m023-e002-p05-c0001",
           "kind": "dialogue",
           "speaker": "",
-          "text": "\\cbm Tôi mang cuốn sách ra quầy cho\nchủ tiệm gói lại cẩn thận. Chị\nấy còn tặng kèm một thẻ đánh",
+          "text": "\\cbm Tôi mang cuốn sách ra quầy cho\nchủ tiệm gói lại cẩn thận.",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -15275,10 +15359,10 @@ window.WCF_DIALOGUE_DATA = {
           "source": "Map023 / Event 2 NPC-SHOP-OWNER ANCHOR [E002] / Trang 5 / Lệnh 1"
         },
         {
-          "id": "m023-e002-p05-c0005",
+          "id": "m023-e002-p05-c0004",
           "kind": "dialogue",
           "speaker": "",
-          "text": "\\cbm dấu trang giấy có in hình hoa\noải hương trên đấy.",
+          "text": "\\cbm Chị ấy còn tặng kèm một thẻ\nđánh dấu trang giấy có in hình hoa\noải hương trên đấy.",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -15286,7 +15370,7 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map023 / Event 2 NPC-SHOP-OWNER ANCHOR [E002] / Trang 5 / Lệnh 5"
+          "source": "Map023 / Event 2 NPC-SHOP-OWNER ANCHOR [E002] / Trang 5 / Lệnh 4"
         },
         {
           "id": "m023-e002-p05-c0008",
@@ -15320,7 +15404,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m023-e002-p05-c0013",
           "kind": "dialogue",
           "speaker": "BullyQuy",
-          "text": "\\cbm Chưa bao giờ ta thấy ngươi đưa\nra lựa chọn đúng đắn như thế\nnày. Ngoan quá!",
+          "text": "\\cbm Chưa bao giờ ta thấy ngươi\nđưa ra lựa chọn đúng đắn như thế\nnày. Ngoan quá!",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 0,
@@ -15403,7 +15487,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m023-e002-p06-c0009",
           "kind": "dialogue",
           "speaker": "",
-          "text": "\\cbm Tôi mang cuốn sách ra quầy cho\nchủ tiệm gói lại cẩn thận. Chị\nấy còn tặng kèm một thẻ đánh",
+          "text": "\\cbm Tôi mang cuốn sách ra quầy cho\nchủ tiệm gói lại cẩn thận.",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -15414,10 +15498,10 @@ window.WCF_DIALOGUE_DATA = {
           "source": "Map023 / Event 2 NPC-SHOP-OWNER ANCHOR [E002] / Trang 6 / Lệnh 9"
         },
         {
-          "id": "m023-e002-p06-c0013",
+          "id": "m023-e002-p06-c0012",
           "kind": "dialogue",
           "speaker": "",
-          "text": "\\cbm dấu trang giấy có in hình hoa\ncẩm chướng màu hồng.",
+          "text": "\\cbm Chị ấy còn tặng kèm một thẻ đánh\ndấu trang giấy có in hình hoa\ncẩm chướng màu hồng.",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -15425,7 +15509,7 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map023 / Event 2 NPC-SHOP-OWNER ANCHOR [E002] / Trang 6 / Lệnh 13"
+          "source": "Map023 / Event 2 NPC-SHOP-OWNER ANCHOR [E002] / Trang 6 / Lệnh 12"
         }
       ],
       "mapId": 23,
@@ -18967,7 +19051,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m023-e037-p01-c0014",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "Có người thì bị hiện tượng “\nlại tổ “.",
+          "text": "Có người thì bị hiện tượng\n“ lại tổ “.",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
           "faceIndex": 1,
@@ -19232,7 +19316,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Ôi, chưa kịp đọc!! Mấy con\nnhện biển chết tiệt!!",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
-          "faceIndex": 0,
+          "faceIndex": 4,
           "pop": false,
           "popTarget": null,
           "background": 0,
@@ -19392,7 +19476,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m023-e046-p01-c0009",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "Dahria hay mượn sách cổ tích\nvà truyện tranh về các phù\nthủy. Hay lén lút mang sách",
+          "text": "Dahria hay mượn sách cổ tích\nvà truyện tranh về các phù\nthủy. Hay lén lút mang sách về.",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
           "faceIndex": 1,
@@ -19406,7 +19490,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m023-e046-p01-c0013",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "về.",
+          "text": "Aira hay mượn sách về phép\nthuật. Con bé rất chăm chỉ\nluyện tập.",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
           "faceIndex": 1,
@@ -19417,10 +19501,10 @@ window.WCF_DIALOGUE_DATA = {
           "source": "Map023 / Event 46 LORE-SHOP-GUEST-NOTES [E046] / Trang 1 / Lệnh 13"
         },
         {
-          "id": "m023-e046-p01-c0015",
+          "id": "m023-e046-p01-c0017",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "Aira hay mượn sách về phép\nthuật. Con bé rất chăm chỉ\nluyện tập.",
+          "text": "“ Paupipo “ hay mượn sách về\nvăn hóa Atlantis. Thằng bé\nnghiêm túc hơn anh chị em mình",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
           "faceIndex": 1,
@@ -19428,38 +19512,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map023 / Event 46 LORE-SHOP-GUEST-NOTES [E046] / Trang 1 / Lệnh 15"
+          "source": "Map023 / Event 46 LORE-SHOP-GUEST-NOTES [E046] / Trang 1 / Lệnh 17"
         },
         {
-          "id": "m023-e046-p01-c0019",
-          "kind": "dialogue",
-          "speaker": "Hải Quỳ",
-          "text": "“ Paupipo “ hay mượn sách về\nvăn hóa Atlantis. Thằng bé\nnghiêm túc hơn anh chị em",
-          "face": "HaiQuy_Thuongphuc_Emote.png",
-          "faceName": "HaiQuy_Thuongphuc_Emote",
-          "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
-          "background": 0,
-          "position": 2,
-          "source": "Map023 / Event 46 LORE-SHOP-GUEST-NOTES [E046] / Trang 1 / Lệnh 19"
-        },
-        {
-          "id": "m023-e046-p01-c0023",
-          "kind": "dialogue",
-          "speaker": "Hải Quỳ",
-          "text": "mình.",
-          "face": "HaiQuy_Thuongphuc_Emote.png",
-          "faceName": "HaiQuy_Thuongphuc_Emote",
-          "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
-          "background": 0,
-          "position": 2,
-          "source": "Map023 / Event 46 LORE-SHOP-GUEST-NOTES [E046] / Trang 1 / Lệnh 23"
-        },
-        {
-          "id": "m023-e046-p01-c0025",
+          "id": "m023-e046-p01-c0021",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
           "text": "“ Nhện biển xanh “ hay mượn\nsách phép thuật. Cũng là đứa\ntrẻ hay gặm sách lúc ngủ.",
@@ -19470,7 +19526,7 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map023 / Event 46 LORE-SHOP-GUEST-NOTES [E046] / Trang 1 / Lệnh 25"
+          "source": "Map023 / Event 46 LORE-SHOP-GUEST-NOTES [E046] / Trang 1 / Lệnh 21"
         }
       ],
       "mapId": 23,
@@ -20430,7 +20486,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m026-e010-p02-c0001",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "Tủ quần áo cũ. Bên trong có\ntreo bộ đầm xòe nhiều lớp màu\nđỏ của trẻ em. Chiếc đầm không",
+          "text": "Tủ quần áo cũ. Bên trong có\ntreo bộ đầm xòe nhiều lớp màu\nđỏ của trẻ em.",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
           "faceIndex": 1,
@@ -20444,7 +20500,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m026-e010-p02-c0005",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "bị dính chút bụi nào.",
+          "text": "Chiếc đầm không bị\ndính chút bụi nào.",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
           "faceIndex": 1,
@@ -20606,7 +20662,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m026-e012-p03-c0004",
           "kind": "dialogue",
           "speaker": "",
-          "text": "“ Anh trai anh trai! Nhìn nè,\nem trai biết đi rồi! “",
+          "text": "“ Anh trai anh trai!\nNhìn nè, em trai biết đi rồi! “",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -21031,7 +21087,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m026-e017-p02-c0005",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "Tự dưng mình lại nhớ câu\nchuyện “ kinh dị “ mà hồi bé\nMomo kể cho mình nghe",
+          "text": "Tự dưng mình lại nhớ câu\nchuyện “ kinh dị “ mà hồi bé\nMomo kể cho mình nghe\ntrước khi ngủ.",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
           "faceIndex": 1,
@@ -21042,7 +21098,7 @@ window.WCF_DIALOGUE_DATA = {
           "source": "Map026 / Event 17 PROP-STORAGE-FAIRYTALES [E017] / Trang 2 / Lệnh 5"
         },
         {
-          "id": "m026-e017-p02-c0009",
+          "id": "m026-e017-p02-c0010",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
           "text": "trước khi mình đi ngủ…",
@@ -21053,7 +21109,7 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map026 / Event 17 PROP-STORAGE-FAIRYTALES [E017] / Trang 2 / Lệnh 9"
+          "source": "Map026 / Event 17 PROP-STORAGE-FAIRYTALES [E017] / Trang 2 / Lệnh 10"
         }
       ],
       "mapId": 26,
@@ -21261,7 +21317,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m026-e020-p04-c0001",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "Dưới đáy thùng thứ ba có một\nlá thư bị vò nhăn nhúm. Chữ\nviết nhìn có vẻ vội vã. Đọc lá",
+          "text": "Dưới đáy thùng thứ ba có một\nlá thư bị vò nhăn nhúm.",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
           "faceIndex": 3,
@@ -21272,10 +21328,10 @@ window.WCF_DIALOGUE_DATA = {
           "source": "Map026 / Event 20 SCN-STORAGE-LETTER-BOXES [E020] / Trang 4 / Lệnh 1"
         },
         {
-          "id": "m026-e020-p04-c0005",
+          "id": "m026-e020-p04-c0004",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "thư?",
+          "text": "Chữ viết nhìn có vẻ vội vã.\nĐọc lá thư?",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
           "faceIndex": 3,
@@ -21283,7 +21339,7 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map026 / Event 20 SCN-STORAGE-LETTER-BOXES [E020] / Trang 4 / Lệnh 5"
+          "source": "Map026 / Event 20 SCN-STORAGE-LETTER-BOXES [E020] / Trang 4 / Lệnh 4"
         }
       ],
       "mapId": 26,
@@ -21299,91 +21355,91 @@ window.WCF_DIALOGUE_DATA = {
       "end": "Hết nội dung của event/page này",
       "frames": [
         {
-          "id": "m034-e001-p01-c0036",
+          "id": "m034-e001-p01-c0035",
           "kind": "dialogue",
-          "speaker": "BullyQuy",
+          "speaker": "ATL CLONE VOICE",
           "text": "Nghĩa vụ của ngươi…",
-          "face": "BullyQuy_Thuongphuc_Emote.png",
-          "faceName": "BullyQuy_Thuongphuc_Emote",
-          "faceIndex": 3,
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": true,
           "popTarget": 3,
           "background": 0,
           "position": 2,
-          "source": "Map034 / Event 1 SCN-ATL-CLONE-ENCIRCLEMENT [E001] / Trang 1 / Lệnh 36"
+          "source": "Map034 / Event 1 SCN-ATL-CLONE-ENCIRCLEMENT [E001] / Trang 1 / Lệnh 35"
         },
         {
-          "id": "m034-e001-p01-c0041",
+          "id": "m034-e001-p01-c0040",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
           "text": "Im đi! Im đi! Im đi!",
-          "face": "HaiQuy_Thuongphuc_Emote.png",
-          "faceName": "HaiQuy_Thuongphuc_Emote",
-          "faceIndex": 1,
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": true,
           "popTarget": 0,
           "background": 0,
           "position": 2,
-          "source": "Map034 / Event 1 SCN-ATL-CLONE-ENCIRCLEMENT [E001] / Trang 1 / Lệnh 41"
+          "source": "Map034 / Event 1 SCN-ATL-CLONE-ENCIRCLEMENT [E001] / Trang 1 / Lệnh 40"
         },
         {
-          "id": "m034-e001-p01-c0043",
+          "id": "m034-e001-p01-c0042",
           "kind": "dialogue",
-          "speaker": "BullyQuy",
+          "speaker": "ATL CLONE VOICE",
           "text": "Nghĩa vụ của chúng ta…",
-          "face": "BullyQuy_Thuongphuc_Emote.png",
-          "faceName": "BullyQuy_Thuongphuc_Emote",
-          "faceIndex": 3,
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": true,
           "popTarget": 4,
           "background": 0,
           "position": 2,
-          "source": "Map034 / Event 1 SCN-ATL-CLONE-ENCIRCLEMENT [E001] / Trang 1 / Lệnh 43"
+          "source": "Map034 / Event 1 SCN-ATL-CLONE-ENCIRCLEMENT [E001] / Trang 1 / Lệnh 42"
         },
         {
-          "id": "m034-e001-p01-c0047",
+          "id": "m034-e001-p01-c0046",
           "kind": "dialogue",
-          "speaker": "BullyQuy",
+          "speaker": "ATL CLONE VOICE",
           "text": "Tại sao chỉ có ngươi là\ncòn sống?",
-          "face": "BullyQuy_Thuongphuc_Emote.png",
-          "faceName": "BullyQuy_Thuongphuc_Emote",
-          "faceIndex": 1,
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": true,
           "popTarget": 5,
           "background": 0,
           "position": 2,
-          "source": "Map034 / Event 1 SCN-ATL-CLONE-ENCIRCLEMENT [E001] / Trang 1 / Lệnh 47"
+          "source": "Map034 / Event 1 SCN-ATL-CLONE-ENCIRCLEMENT [E001] / Trang 1 / Lệnh 46"
         },
         {
-          "id": "m034-e001-p01-c0052",
+          "id": "m034-e001-p01-c0051",
           "kind": "dialogue",
-          "speaker": "BullyQuy",
+          "speaker": "ATL CLONE VOICE",
           "text": "Còn sống nhưng thất bại…",
-          "face": "BullyQuy_Thuongphuc_Emote.png",
-          "faceName": "BullyQuy_Thuongphuc_Emote",
-          "faceIndex": 3,
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": true,
           "popTarget": 6,
           "background": 0,
           "position": 2,
-          "source": "Map034 / Event 1 SCN-ATL-CLONE-ENCIRCLEMENT [E001] / Trang 1 / Lệnh 52"
+          "source": "Map034 / Event 1 SCN-ATL-CLONE-ENCIRCLEMENT [E001] / Trang 1 / Lệnh 51"
         },
         {
-          "id": "m034-e001-p01-c0056",
+          "id": "m034-e001-p01-c0055",
           "kind": "dialogue",
-          "speaker": "BullyQuy",
+          "speaker": "ATL CLONE VOICE",
           "text": "Tại sao không chết đi?",
-          "face": "BullyQuy_Thuongphuc_Emote.png",
-          "faceName": "BullyQuy_Thuongphuc_Emote",
-          "faceIndex": 3,
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": true,
           "popTarget": 7,
           "background": 0,
           "position": 2,
-          "source": "Map034 / Event 1 SCN-ATL-CLONE-ENCIRCLEMENT [E001] / Trang 1 / Lệnh 56"
+          "source": "Map034 / Event 1 SCN-ATL-CLONE-ENCIRCLEMENT [E001] / Trang 1 / Lệnh 55"
         },
         {
-          "id": "m034-e001-p01-c0060",
+          "id": "m034-e001-p01-c0059",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Mì…thịt…kho…",
@@ -21394,91 +21450,91 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 8,
           "background": 0,
           "position": 2,
-          "source": "Map034 / Event 1 SCN-ATL-CLONE-ENCIRCLEMENT [E001] / Trang 1 / Lệnh 60"
+          "source": "Map034 / Event 1 SCN-ATL-CLONE-ENCIRCLEMENT [E001] / Trang 1 / Lệnh 59"
         },
         {
-          "id": "m034-e001-p01-c0064",
+          "id": "m034-e001-p01-c0063",
           "kind": "dialogue",
-          "speaker": "BullyQuy",
+          "speaker": "ATL CLONE VOICE",
           "text": "Không thể chết.",
-          "face": "BullyQuy_Thuongphuc_Emote.png",
-          "faceName": "BullyQuy_Thuongphuc_Emote",
-          "faceIndex": 1,
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": true,
           "popTarget": 9,
           "background": 0,
           "position": 2,
-          "source": "Map034 / Event 1 SCN-ATL-CLONE-ENCIRCLEMENT [E001] / Trang 1 / Lệnh 64"
+          "source": "Map034 / Event 1 SCN-ATL-CLONE-ENCIRCLEMENT [E001] / Trang 1 / Lệnh 63"
         },
         {
-          "id": "m034-e001-p01-c0068",
+          "id": "m034-e001-p01-c0067",
           "kind": "dialogue",
-          "speaker": "BullyQuy",
+          "speaker": "ATL CLONE VOICE",
           "text": "Thà chết còn hơn.",
-          "face": "BullyQuy_Thuongphuc_Emote.png",
-          "faceName": "BullyQuy_Thuongphuc_Emote",
-          "faceIndex": 1,
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": true,
           "popTarget": 10,
           "background": 0,
           "position": 2,
-          "source": "Map034 / Event 1 SCN-ATL-CLONE-ENCIRCLEMENT [E001] / Trang 1 / Lệnh 68"
+          "source": "Map034 / Event 1 SCN-ATL-CLONE-ENCIRCLEMENT [E001] / Trang 1 / Lệnh 67"
         },
         {
-          "id": "m034-e001-p01-c0072",
+          "id": "m034-e001-p01-c0071",
           "kind": "dialogue",
-          "speaker": "BullyQuy",
+          "speaker": "ATL CLONE VOICE",
           "text": "Thất bại.",
-          "face": "BullyQuy_Thuongphuc_Emote.png",
-          "faceName": "BullyQuy_Thuongphuc_Emote",
-          "faceIndex": 1,
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": true,
           "popTarget": 11,
           "background": 0,
           "position": 2,
-          "source": "Map034 / Event 1 SCN-ATL-CLONE-ENCIRCLEMENT [E001] / Trang 1 / Lệnh 72"
+          "source": "Map034 / Event 1 SCN-ATL-CLONE-ENCIRCLEMENT [E001] / Trang 1 / Lệnh 71"
         },
         {
-          "id": "m034-e001-p01-c0076",
+          "id": "m034-e001-p01-c0075",
           "kind": "dialogue",
-          "speaker": "BullyQuy",
+          "speaker": "ATL CLONE VOICE",
           "text": "Thành công.",
-          "face": "BullyQuy_Thuongphuc_Emote.png",
-          "faceName": "BullyQuy_Thuongphuc_Emote",
-          "faceIndex": 1,
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": true,
           "popTarget": 12,
           "background": 0,
           "position": 2,
-          "source": "Map034 / Event 1 SCN-ATL-CLONE-ENCIRCLEMENT [E001] / Trang 1 / Lệnh 76"
+          "source": "Map034 / Event 1 SCN-ATL-CLONE-ENCIRCLEMENT [E001] / Trang 1 / Lệnh 75"
         },
         {
-          "id": "m034-e001-p01-c0080",
+          "id": "m034-e001-p01-c0079",
           "kind": "dialogue",
-          "speaker": "BullyQuy",
+          "speaker": "ATL CLONE VOICE",
           "text": "Thảm hại.",
-          "face": "BullyQuy_Thuongphuc_Emote.png",
-          "faceName": "BullyQuy_Thuongphuc_Emote",
-          "faceIndex": 1,
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": true,
           "popTarget": 13,
           "background": 0,
           "position": 2,
-          "source": "Map034 / Event 1 SCN-ATL-CLONE-ENCIRCLEMENT [E001] / Trang 1 / Lệnh 80"
+          "source": "Map034 / Event 1 SCN-ATL-CLONE-ENCIRCLEMENT [E001] / Trang 1 / Lệnh 79"
         },
         {
-          "id": "m034-e001-p01-c0085",
+          "id": "m034-e001-p01-c0084",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
           "text": "Buông tao ra!",
-          "face": "HaiQuy_Thuongphuc_Emote.png",
-          "faceName": "HaiQuy_Thuongphuc_Emote",
-          "faceIndex": 1,
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": true,
           "popTarget": 0,
           "background": 0,
           "position": 2,
-          "source": "Map034 / Event 1 SCN-ATL-CLONE-ENCIRCLEMENT [E001] / Trang 1 / Lệnh 85"
+          "source": "Map034 / Event 1 SCN-ATL-CLONE-ENCIRCLEMENT [E001] / Trang 1 / Lệnh 84"
         }
       ],
       "mapId": 34,
@@ -21512,9 +21568,9 @@ window.WCF_DIALOGUE_DATA = {
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
           "text": "Cũng đỡ đỡ…",
-          "face": "HaiQuy_Thuongphuc_Emote.png",
-          "faceName": "HaiQuy_Thuongphuc_Emote",
-          "faceIndex": 5,
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": true,
           "popTarget": 0,
           "background": 0,
@@ -21525,7 +21581,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m035-e001-p01-c0018",
           "kind": "dialogue",
           "speaker": "Paulie",
-          "text": "Ai mà ngờ được cái con\nquái vật vực sâu có khả\nnăng ngụy trang mà mọi",
+          "text": "Ai mà ngờ được cái con\nquái vật vực sâu...",
           "face": "Paulie.png",
           "faceName": "Paulie",
           "faceIndex": 1,
@@ -21536,10 +21592,10 @@ window.WCF_DIALOGUE_DATA = {
           "source": "Map035 / Event 1 SCN-ATL-CHASE-EPILOGUE [E001] / Trang 1 / Lệnh 18"
         },
         {
-          "id": "m035-e001-p01-c0022",
+          "id": "m035-e001-p01-c0021",
           "kind": "dialogue",
           "speaker": "Paulie",
-          "text": "người ráo riết truy đuổi",
+          "text": "có khả năng ngụy trang mà\nmọi người ráo riết truy đuổi...",
           "face": "Paulie.png",
           "faceName": "Paulie",
           "faceIndex": 1,
@@ -21547,7 +21603,7 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 3,
           "background": 0,
           "position": 2,
-          "source": "Map035 / Event 1 SCN-ATL-CHASE-EPILOGUE [E001] / Trang 1 / Lệnh 22"
+          "source": "Map035 / Event 1 SCN-ATL-CHASE-EPILOGUE [E001] / Trang 1 / Lệnh 21"
         },
         {
           "id": "m035-e001-p01-c0024",
@@ -21568,9 +21624,9 @@ window.WCF_DIALOGUE_DATA = {
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
           "text": "Hả…?",
-          "face": "HaiQuy_Thuongphuc_Emote.png",
-          "faceName": "HaiQuy_Thuongphuc_Emote",
-          "faceIndex": 3,
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": true,
           "popTarget": 0,
           "background": 0,
@@ -21581,7 +21637,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m035-e001-p01-c0029",
           "kind": "dialogue",
           "speaker": "Paulie",
-          "text": "Ban nãy tao nhận được\ntin báo là có một con\nquái vật vực sâu lọt vào",
+          "text": "Ban nãy tao nhận được tin báo",
           "face": "Paulie.png",
           "faceName": "Paulie",
           "faceIndex": 1,
@@ -21592,10 +21648,10 @@ window.WCF_DIALOGUE_DATA = {
           "source": "Map035 / Event 1 SCN-ATL-CHASE-EPILOGUE [E001] / Trang 1 / Lệnh 29"
         },
         {
-          "id": "m035-e001-p01-c0033",
+          "id": "m035-e001-p01-c0031",
           "kind": "dialogue",
           "speaker": "Paulie",
-          "text": "thành phố.",
+          "text": "là có một con quái vật vực sâu\nlọt vào thành phố.",
           "face": "Paulie.png",
           "faceName": "Paulie",
           "faceIndex": 1,
@@ -21603,13 +21659,13 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 3,
           "background": 0,
           "position": 2,
-          "source": "Map035 / Event 1 SCN-ATL-CHASE-EPILOGUE [E001] / Trang 1 / Lệnh 33"
+          "source": "Map035 / Event 1 SCN-ATL-CHASE-EPILOGUE [E001] / Trang 1 / Lệnh 31"
         },
         {
-          "id": "m035-e001-p01-c0035",
+          "id": "m035-e001-p01-c0034",
           "kind": "dialogue",
           "speaker": "Paulie",
-          "text": "Cấp trên điều động tao\nđi tìm nó nên tao tính\nxuống ăn mì cho lại sức",
+          "text": "Cấp trên điều động tao đi tìm nó",
           "face": "Paulie.png",
           "faceName": "Paulie",
           "faceIndex": 1,
@@ -21617,24 +21673,24 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 3,
           "background": 0,
           "position": 2,
-          "source": "Map035 / Event 1 SCN-ATL-CHASE-EPILOGUE [E001] / Trang 1 / Lệnh 35"
+          "source": "Map035 / Event 1 SCN-ATL-CHASE-EPILOGUE [E001] / Trang 1 / Lệnh 34"
+        },
+        {
+          "id": "m035-e001-p01-c0036",
+          "kind": "dialogue",
+          "speaker": "Paulie",
+          "text": "nên tao tính xuống ăn mì\ncho lại sức rồi đi.",
+          "face": "Paulie.png",
+          "faceName": "Paulie",
+          "faceIndex": 1,
+          "pop": true,
+          "popTarget": 3,
+          "background": 0,
+          "position": 2,
+          "source": "Map035 / Event 1 SCN-ATL-CHASE-EPILOGUE [E001] / Trang 1 / Lệnh 36"
         },
         {
           "id": "m035-e001-p01-c0039",
-          "kind": "dialogue",
-          "speaker": "Paulie",
-          "text": "rồi đi.",
-          "face": "Paulie.png",
-          "faceName": "Paulie",
-          "faceIndex": 1,
-          "pop": true,
-          "popTarget": 3,
-          "background": 0,
-          "position": 2,
-          "source": "Map035 / Event 1 SCN-ATL-CHASE-EPILOGUE [E001] / Trang 1 / Lệnh 39"
-        },
-        {
-          "id": "m035-e001-p01-c0041",
           "kind": "dialogue",
           "speaker": "Paulie",
           "text": "Dè đâu mì chẳng thấy mà\nlại thấy nó.",
@@ -21645,10 +21701,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 3,
           "background": 0,
           "position": 2,
-          "source": "Map035 / Event 1 SCN-ATL-CHASE-EPILOGUE [E001] / Trang 1 / Lệnh 41"
+          "source": "Map035 / Event 1 SCN-ATL-CHASE-EPILOGUE [E001] / Trang 1 / Lệnh 39"
         },
         {
-          "id": "m035-e001-p01-c0044",
+          "id": "m035-e001-p01-c0042",
           "kind": "dialogue",
           "speaker": "Paulie",
           "text": "Thế mà lại hay.",
@@ -21659,10 +21715,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 3,
           "background": 0,
           "position": 2,
-          "source": "Map035 / Event 1 SCN-ATL-CHASE-EPILOGUE [E001] / Trang 1 / Lệnh 44"
+          "source": "Map035 / Event 1 SCN-ATL-CHASE-EPILOGUE [E001] / Trang 1 / Lệnh 42"
         },
         {
-          "id": "m035-e001-p01-c0046",
+          "id": "m035-e001-p01-c0044",
           "kind": "dialogue",
           "speaker": "Paulie",
           "text": "Phen này tao có huân\nchương là cái chắc.",
@@ -21673,10 +21729,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 3,
           "background": 0,
           "position": 2,
-          "source": "Map035 / Event 1 SCN-ATL-CHASE-EPILOGUE [E001] / Trang 1 / Lệnh 46"
+          "source": "Map035 / Event 1 SCN-ATL-CHASE-EPILOGUE [E001] / Trang 1 / Lệnh 44"
         },
         {
-          "id": "m035-e001-p01-c0049",
+          "id": "m035-e001-p01-c0047",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
           "text": "Thế hai không tính khao\nem à?",
@@ -21687,10 +21743,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 0,
           "background": 0,
           "position": 2,
-          "source": "Map035 / Event 1 SCN-ATL-CHASE-EPILOGUE [E001] / Trang 1 / Lệnh 49"
+          "source": "Map035 / Event 1 SCN-ATL-CHASE-EPILOGUE [E001] / Trang 1 / Lệnh 47"
         },
         {
-          "id": "m035-e001-p01-c0052",
+          "id": "m035-e001-p01-c0050",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
           "text": "Tính ra em là đứa giúp\nhai có huy chương luôn\ná.",
@@ -21701,10 +21757,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 0,
           "background": 0,
           "position": 2,
-          "source": "Map035 / Event 1 SCN-ATL-CHASE-EPILOGUE [E001] / Trang 1 / Lệnh 52"
+          "source": "Map035 / Event 1 SCN-ATL-CHASE-EPILOGUE [E001] / Trang 1 / Lệnh 50"
         },
         {
-          "id": "m035-e001-p01-c0056",
+          "id": "m035-e001-p01-c0054",
           "kind": "dialogue",
           "speaker": "Paulie",
           "text": "Rồi rồi! Tao sẽ suy\nnghĩ.",
@@ -21715,10 +21771,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 3,
           "background": 0,
           "position": 2,
-          "source": "Map035 / Event 1 SCN-ATL-CHASE-EPILOGUE [E001] / Trang 1 / Lệnh 56"
+          "source": "Map035 / Event 1 SCN-ATL-CHASE-EPILOGUE [E001] / Trang 1 / Lệnh 54"
         },
         {
-          "id": "m035-e001-p01-c0059",
+          "id": "m035-e001-p01-c0057",
           "kind": "dialogue",
           "speaker": "Paulie",
           "text": "Giờ mày nghỉ ngơi đi,\ntao đi xuống báo cáo với\nanh em.",
@@ -21729,10 +21785,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 3,
           "background": 0,
           "position": 2,
-          "source": "Map035 / Event 1 SCN-ATL-CHASE-EPILOGUE [E001] / Trang 1 / Lệnh 59"
+          "source": "Map035 / Event 1 SCN-ATL-CHASE-EPILOGUE [E001] / Trang 1 / Lệnh 57"
         },
         {
-          "id": "m035-e001-p01-c0063",
+          "id": "m035-e001-p01-c0061",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
           "text": "Dạ…!",
@@ -21743,10 +21799,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 0,
           "background": 0,
           "position": 2,
-          "source": "Map035 / Event 1 SCN-ATL-CHASE-EPILOGUE [E001] / Trang 1 / Lệnh 63"
+          "source": "Map035 / Event 1 SCN-ATL-CHASE-EPILOGUE [E001] / Trang 1 / Lệnh 61"
         },
         {
-          "id": "m035-e001-p01-c0067",
+          "id": "m035-e001-p01-c0065",
           "kind": "dialogue",
           "speaker": "Paulie",
           "text": "Cái chiêu “ Anemone\nDiamond Shower “ gi gì\nđó của mày…",
@@ -21757,10 +21813,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 3,
           "background": 0,
           "position": 2,
-          "source": "Map035 / Event 1 SCN-ATL-CHASE-EPILOGUE [E001] / Trang 1 / Lệnh 67"
+          "source": "Map035 / Event 1 SCN-ATL-CHASE-EPILOGUE [E001] / Trang 1 / Lệnh 65"
         },
         {
-          "id": "m035-e001-p01-c0071",
+          "id": "m035-e001-p01-c0069",
           "kind": "dialogue",
           "speaker": "Paulie",
           "text": "Sao nó gần giống “ Aero\nBlast “ vậy?",
@@ -21771,10 +21827,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 3,
           "background": 0,
           "position": 2,
-          "source": "Map035 / Event 1 SCN-ATL-CHASE-EPILOGUE [E001] / Trang 1 / Lệnh 71"
+          "source": "Map035 / Event 1 SCN-ATL-CHASE-EPILOGUE [E001] / Trang 1 / Lệnh 69"
         },
         {
-          "id": "m035-e001-p01-c0074",
+          "id": "m035-e001-p01-c0072",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
           "text": "Thì em nâng cấp từ chiêu\nđó mà…!",
@@ -21785,10 +21841,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 0,
           "background": 0,
           "position": 2,
-          "source": "Map035 / Event 1 SCN-ATL-CHASE-EPILOGUE [E001] / Trang 1 / Lệnh 74"
+          "source": "Map035 / Event 1 SCN-ATL-CHASE-EPILOGUE [E001] / Trang 1 / Lệnh 72"
         },
         {
-          "id": "m035-e001-p01-c0077",
+          "id": "m035-e001-p01-c0075",
           "kind": "dialogue",
           "speaker": "Paulie",
           "text": "Ồ, vậy hả?",
@@ -21799,10 +21855,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 3,
           "background": 0,
           "position": 2,
-          "source": "Map035 / Event 1 SCN-ATL-CHASE-EPILOGUE [E001] / Trang 1 / Lệnh 77"
+          "source": "Map035 / Event 1 SCN-ATL-CHASE-EPILOGUE [E001] / Trang 1 / Lệnh 75"
         },
         {
-          "id": "m035-e001-p01-c0079",
+          "id": "m035-e001-p01-c0077",
           "kind": "dialogue",
           "speaker": "Paulie",
           "text": "Sao không đặt là “ Aero\nTwinkle Blast “?",
@@ -21813,10 +21869,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 3,
           "background": 0,
           "position": 2,
-          "source": "Map035 / Event 1 SCN-ATL-CHASE-EPILOGUE [E001] / Trang 1 / Lệnh 79"
+          "source": "Map035 / Event 1 SCN-ATL-CHASE-EPILOGUE [E001] / Trang 1 / Lệnh 77"
         },
         {
-          "id": "m035-e001-p01-c0082",
+          "id": "m035-e001-p01-c0080",
           "kind": "dialogue",
           "speaker": "Paulie",
           "text": "Tên mày đặt nghe thối\ntai quá.",
@@ -21827,10 +21883,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 3,
           "background": 0,
           "position": 2,
-          "source": "Map035 / Event 1 SCN-ATL-CHASE-EPILOGUE [E001] / Trang 1 / Lệnh 82"
+          "source": "Map035 / Event 1 SCN-ATL-CHASE-EPILOGUE [E001] / Trang 1 / Lệnh 80"
         },
         {
-          "id": "m035-e001-p01-c0087",
+          "id": "m035-e001-p01-c0085",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
           "text": "ÔNG ANH HAI ĐÁNG\nGHÉT!!!!!",
@@ -21841,24 +21897,24 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 0,
           "background": 0,
           "position": 2,
-          "source": "Map035 / Event 1 SCN-ATL-CHASE-EPILOGUE [E001] / Trang 1 / Lệnh 87"
+          "source": "Map035 / Event 1 SCN-ATL-CHASE-EPILOGUE [E001] / Trang 1 / Lệnh 85"
         },
         {
-          "id": "m035-e001-p01-c0091",
+          "id": "m035-e001-p01-c0089",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
           "text": "Cơ mà…người ngợm thế này\nchắc không tham gia tiệc\ngiáng sinh được rồi…",
-          "face": "HaiQuy_Thuongphuc_Emote.png",
-          "faceName": "HaiQuy_Thuongphuc_Emote",
-          "faceIndex": 5,
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": true,
           "popTarget": 0,
           "background": 0,
           "position": 2,
-          "source": "Map035 / Event 1 SCN-ATL-CHASE-EPILOGUE [E001] / Trang 1 / Lệnh 91"
+          "source": "Map035 / Event 1 SCN-ATL-CHASE-EPILOGUE [E001] / Trang 1 / Lệnh 89"
         },
         {
-          "id": "m035-e001-p01-c0095",
+          "id": "m035-e001-p01-c0093",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
           "text": "Phải nhắn cho mọi người\nbiết…",
@@ -21869,7 +21925,7 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 0,
           "background": 0,
           "position": 2,
-          "source": "Map035 / Event 1 SCN-ATL-CHASE-EPILOGUE [E001] / Trang 1 / Lệnh 95"
+          "source": "Map035 / Event 1 SCN-ATL-CHASE-EPILOGUE [E001] / Trang 1 / Lệnh 93"
         }
       ],
       "mapId": 35,
@@ -21885,7 +21941,7 @@ window.WCF_DIALOGUE_DATA = {
       "end": "Hết nội dung của event/page này",
       "frames": [
         {
-          "id": "m036-e001-p01-c0005",
+          "id": "m036-e001-p01-c0006",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Ôi, chán thế?",
@@ -21896,10 +21952,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 1 / Lệnh 5"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 1 / Lệnh 6"
         },
         {
-          "id": "m036-e001-p01-c0007",
+          "id": "m036-e001-p01-c0008",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Ngươi cũng thấy buồn mà\nđúng không?",
@@ -21910,10 +21966,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 1 / Lệnh 7"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 1 / Lệnh 8"
         },
         {
-          "id": "m036-e001-p01-c0010",
+          "id": "m036-e001-p01-c0011",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Không sao!",
@@ -21924,10 +21980,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 1 / Lệnh 10"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 1 / Lệnh 11"
         },
         {
-          "id": "m036-e001-p01-c0013",
+          "id": "m036-e001-p01-c0014",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Ta có thể giúp ngươi đó!",
@@ -21938,10 +21994,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 1 / Lệnh 13"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 1 / Lệnh 14"
         },
         {
-          "id": "m036-e001-p01-c0015",
+          "id": "m036-e001-p01-c0016",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Với “ Wonder Chrismast\nFiesta “ này",
@@ -21952,13 +22008,13 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 1 / Lệnh 15"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 1 / Lệnh 16"
         },
         {
-          "id": "m036-e001-p01-c0018",
+          "id": "m036-e001-p01-c0019",
           "kind": "dialogue",
           "speaker": "BullyQuy",
-          "text": "Ta sẽ giúp ngươi tận\nhưởng kỳ nghỉ đáng mơ\nước nhất mà ngươi có thể",
+          "text": "Ta sẽ giúp ngươi tận\nhưởng kỳ nghỉ đáng mơ\nước nhất",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
@@ -21966,13 +22022,13 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 1 / Lệnh 18"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 1 / Lệnh 19"
         },
         {
-          "id": "m036-e001-p01-c0022",
+          "id": "m036-e001-p01-c0023",
           "kind": "dialogue",
           "speaker": "BullyQuy",
-          "text": "mơ.",
+          "text": "mà ngươi có thể mơ.",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
@@ -21980,10 +22036,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 1 / Lệnh 22"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 1 / Lệnh 23"
         },
         {
-          "id": "m036-e001-p01-c0025",
+          "id": "m036-e001-p01-c0026",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Hmmm?",
@@ -21994,10 +22050,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 1 / Lệnh 25"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 1 / Lệnh 26"
         },
         {
-          "id": "m036-e001-p01-c0027",
+          "id": "m036-e001-p01-c0028",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Chuyện của Hải Quỳ á?",
@@ -22008,10 +22064,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 1 / Lệnh 27"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 1 / Lệnh 28"
         },
         {
-          "id": "m036-e001-p01-c0029",
+          "id": "m036-e001-p01-c0030",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Ồ, tự thân ngươi hiểu đi\nchứ.",
@@ -22022,10 +22078,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 1 / Lệnh 29"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 1 / Lệnh 30"
         },
         {
-          "id": "m036-e001-p01-c0032",
+          "id": "m036-e001-p01-c0033",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Ta lười giải thích quá.",
@@ -22036,10 +22092,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 1 / Lệnh 32"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 1 / Lệnh 33"
         },
         {
-          "id": "m036-e001-p01-c0034",
+          "id": "m036-e001-p01-c0035",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Lỡ bung bét hết rồi.",
@@ -22050,10 +22106,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 1 / Lệnh 34"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 1 / Lệnh 35"
         },
         {
-          "id": "m036-e001-p01-c0036",
+          "id": "m036-e001-p01-c0037",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Giờ ta chỉ muốn tận\nhưởng giáng sinh thôi.",
@@ -22064,10 +22120,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 1 / Lệnh 36"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 1 / Lệnh 37"
         },
         {
-          "id": "m036-e001-p01-c0039",
+          "id": "m036-e001-p01-c0040",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Nên là…!",
@@ -22078,10 +22134,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 1 / Lệnh 39"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 1 / Lệnh 40"
         },
         {
-          "id": "m036-e001-p01-c0042",
+          "id": "m036-e001-p01-c0043",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "WONDER CHRISMAST\nFIESTA!!",
@@ -22092,7 +22148,7 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 1 / Lệnh 42"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 1 / Lệnh 43"
         }
       ],
       "mapId": 36,
@@ -22108,88 +22164,88 @@ window.WCF_DIALOGUE_DATA = {
       "end": "Hết nội dung của event/page này",
       "frames": [
         {
-          "id": "m036-e001-p02-c0004",
+          "id": "m036-e001-p02-c0006",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Ê.",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 2 / Lệnh 4"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 2 / Lệnh 6"
         },
         {
-          "id": "m036-e001-p02-c0006",
+          "id": "m036-e001-p02-c0008",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Cà phê Atlantis cũng ngon đấy,\nnhưng ta vẫn thích cà phê\nLuminous ở quê nhà Leo hơn.",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 2 / Lệnh 6"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 2 / Lệnh 8"
         },
         {
-          "id": "m036-e001-p02-c0010",
+          "id": "m036-e001-p02-c0012",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Chỉ cần đổ vào một chút nước\nnóng, khuấy đều lên.",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 2 / Lệnh 10"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 2 / Lệnh 12"
         },
         {
-          "id": "m036-e001-p02-c0013",
+          "id": "m036-e001-p02-c0015",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Cà phê Luminous đậm đà, sánh\nkẹo, thơm lừng.",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 2 / Lệnh 13"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 2 / Lệnh 15"
         },
         {
-          "id": "m036-e001-p02-c0016",
+          "id": "m036-e001-p02-c0018",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Hậu vị không có bị chua.",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 2 / Lệnh 16"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 2 / Lệnh 18"
         },
         {
-          "id": "m036-e001-p02-c0018",
+          "id": "m036-e001-p02-c0020",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Ngươi mau đi nói chuyện với\nLeo để hỏi chỗ mua cà phê\nLuminous đi!",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 2 / Lệnh 18"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 2 / Lệnh 20"
         }
       ],
       "mapId": 36,
@@ -22205,60 +22261,60 @@ window.WCF_DIALOGUE_DATA = {
       "end": "Hết nội dung của event/page này",
       "frames": [
         {
-          "id": "m036-e001-p03-c0004",
+          "id": "m036-e001-p03-c0006",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Ta thấy hơi chán",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 3 / Lệnh 4"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 3 / Lệnh 6"
         },
         {
-          "id": "m036-e001-p03-c0006",
+          "id": "m036-e001-p03-c0008",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Ngươi tặng cho Kohi món quà\ntuyệt vời nhất. Best Ending\nluôn rồi còn gì?",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 3 / Lệnh 6"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 3 / Lệnh 8"
         },
         {
-          "id": "m036-e001-p03-c0010",
+          "id": "m036-e001-p03-c0012",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Ngươi chưa từng nghĩ đến việc\ntặng cho cô ấy một món quà độc\nlạ hả?",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 3 / Lệnh 10"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 3 / Lệnh 12"
         },
         {
-          "id": "m036-e001-p03-c0014",
+          "id": "m036-e001-p03-c0016",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Tặng cái gì khác ngoài cà phê\nđi!!",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 3 / Lệnh 14"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 3 / Lệnh 16"
         }
       ],
       "mapId": 36,
@@ -22274,29 +22330,15 @@ window.WCF_DIALOGUE_DATA = {
       "end": "Hết nội dung của event/page này",
       "frames": [
         {
-          "id": "m036-e001-p04-c0004",
+          "id": "m036-e001-p04-c0006",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Ê.",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
-          "background": 0,
-          "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 4 / Lệnh 4"
-        },
-        {
-          "id": "m036-e001-p04-c0006",
-          "kind": "dialogue",
-          "speaker": "BullyQuy",
-          "text": "Nghe ta nói này.",
-          "face": "BullyQuy_Thuongphuc_Emote.png",
-          "faceName": "BullyQuy_Thuongphuc_Emote",
-          "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
           "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 4 / Lệnh 6"
@@ -22305,12 +22347,12 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m036-e001-p04-c0008",
           "kind": "dialogue",
           "speaker": "BullyQuy",
-          "text": "Tuyệt đối.",
+          "text": "Nghe ta nói này.",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
           "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 4 / Lệnh 8"
@@ -22319,12 +22361,12 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m036-e001-p04-c0010",
           "kind": "dialogue",
           "speaker": "BullyQuy",
-          "text": "Đừng tặng món này.",
+          "text": "Tuyệt đối.",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
           "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 4 / Lệnh 10"
@@ -22333,12 +22375,12 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m036-e001-p04-c0012",
           "kind": "dialogue",
           "speaker": "BullyQuy",
-          "text": "Cho Hakase.",
+          "text": "Đừng tặng món này.",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
           "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 4 / Lệnh 12"
@@ -22347,12 +22389,12 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m036-e001-p04-c0014",
           "kind": "dialogue",
           "speaker": "BullyQuy",
-          "text": "Ngươi mà tặng hắn món này.",
+          "text": "Cho Hakase.",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
           "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 4 / Lệnh 14"
@@ -22361,12 +22403,12 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m036-e001-p04-c0016",
           "kind": "dialogue",
           "speaker": "BullyQuy",
-          "text": "“ Ngu tuyệt đối “",
+          "text": "Ngươi mà tặng hắn món này.",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
           "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 4 / Lệnh 16"
@@ -22375,15 +22417,29 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m036-e001-p04-c0018",
           "kind": "dialogue",
           "speaker": "BullyQuy",
+          "text": "“ Ngu tuyệt đối “",
+          "face": "BullyQuy_Thuongphuc_Emote.png",
+          "faceName": "BullyQuy_Thuongphuc_Emote",
+          "faceIndex": 1,
+          "pop": true,
+          "popTarget": 2,
+          "background": 0,
+          "position": 2,
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 4 / Lệnh 18"
+        },
+        {
+          "id": "m036-e001-p04-c0020",
+          "kind": "dialogue",
+          "speaker": "BullyQuy",
           "text": "Sẽ là tên cún cơm mà ta sẽ gọi\nngươi đấy.",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 4 / Lệnh 18"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 4 / Lệnh 20"
         }
       ],
       "mapId": 36,
@@ -22399,116 +22455,116 @@ window.WCF_DIALOGUE_DATA = {
       "end": "Hết nội dung của event/page này",
       "frames": [
         {
-          "id": "m036-e001-p05-c0004",
+          "id": "m036-e001-p05-c0006",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Ê!",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 5 / Lệnh 4"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 5 / Lệnh 6"
         },
         {
-          "id": "m036-e001-p05-c0006",
+          "id": "m036-e001-p05-c0008",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "NGƯƠI NGHĨ GÌ MÀ TẶNG HAKASE\nMÓN NÀY VẬY HẢ?",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 5 / Lệnh 6"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 5 / Lệnh 8"
         },
         {
-          "id": "m036-e001-p05-c0009",
+          "id": "m036-e001-p05-c0011",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "NGU TUYỆT ĐỐI!!",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 5 / Lệnh 9"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 5 / Lệnh 11"
         },
         {
-          "id": "m036-e001-p05-c0011",
+          "id": "m036-e001-p05-c0013",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "DA CHÚNG TA RÁM LẠI RỒI ĐÂY\nNÀY!!",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 5 / Lệnh 11"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 5 / Lệnh 13"
         },
         {
-          "id": "m036-e001-p05-c0014",
+          "id": "m036-e001-p05-c0016",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "RÁM HƠN MÀU BÁNH CAM NỮA!!!",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 5 / Lệnh 14"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 5 / Lệnh 16"
         },
         {
-          "id": "m036-e001-p05-c0016",
+          "id": "m036-e001-p05-c0018",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "NGU, NGƯỜI GÌ ĐÂU MÀ NGU THẾ\nKHÔNG BIẾT!!",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 5 / Lệnh 16"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 5 / Lệnh 18"
         },
         {
-          "id": "m036-e001-p05-c0019",
+          "id": "m036-e001-p05-c0021",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Mau quay lại mà tặng hắn món\nkhác đi!!",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 5 / Lệnh 19"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 5 / Lệnh 21"
         },
         {
-          "id": "m036-e001-p05-c0022",
+          "id": "m036-e001-p05-c0024",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "TẶNG MÓN GÌ CŨNG ĐƯỢC!!",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 5 / Lệnh 22"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 5 / Lệnh 24"
         }
       ],
       "mapId": 36,
@@ -22524,88 +22580,88 @@ window.WCF_DIALOGUE_DATA = {
       "end": "Hết nội dung của event/page này",
       "frames": [
         {
-          "id": "m036-e001-p06-c0004",
+          "id": "m036-e001-p06-c0006",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Ta không ngờ rằng Leo biết nấu\nmì cay đấy.",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 6 / Lệnh 4"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 6 / Lệnh 6"
         },
         {
-          "id": "m036-e001-p06-c0007",
+          "id": "m036-e001-p06-c0009",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Lại còn ngon nữa là đằng khác.",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 6 / Lệnh 7"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 6 / Lệnh 9"
         },
         {
-          "id": "m036-e001-p06-c0009",
+          "id": "m036-e001-p06-c0011",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Mì cay hắn nấu làm ta có chút\ncảm hứng.",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 6 / Lệnh 9"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 6 / Lệnh 11"
         },
         {
-          "id": "m036-e001-p06-c0012",
+          "id": "m036-e001-p06-c0014",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Sẽ ra sao nếu ta hoặc ngươi\nnấu mì cay tặng hắn vào giáng\nsinh nhỉ?",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 6 / Lệnh 12"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 6 / Lệnh 14"
         },
         {
-          "id": "m036-e001-p06-c0016",
+          "id": "m036-e001-p06-c0018",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Siêu thị này không có mấy món\nđể ta nấu mì cay",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 6 / Lệnh 16"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 6 / Lệnh 18"
         },
         {
-          "id": "m036-e001-p06-c0019",
+          "id": "m036-e001-p06-c0021",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Nên lần sau đừng có đến đây\nnữa, đi đường khác đi!",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 6 / Lệnh 19"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 6 / Lệnh 21"
         }
       ],
       "mapId": 36,
@@ -22621,60 +22677,60 @@ window.WCF_DIALOGUE_DATA = {
       "end": "Hết nội dung của event/page này",
       "frames": [
         {
-          "id": "m036-e001-p07-c0004",
+          "id": "m036-e001-p07-c0006",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Ồ, ngươi đang tò mò vị phở mà\nKohi nấu à?",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 7 / Lệnh 4"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 7 / Lệnh 6"
         },
         {
-          "id": "m036-e001-p07-c0007",
+          "id": "m036-e001-p07-c0009",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Đáng tiếc cho ngươi.",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 7 / Lệnh 7"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 7 / Lệnh 9"
         },
         {
-          "id": "m036-e001-p07-c0009",
+          "id": "m036-e001-p07-c0011",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Ngươi ngất ngay đúng khoảnh\nkhắc Kohi làm gãy thớt rồi.",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 7 / Lệnh 9"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 7 / Lệnh 11"
         },
         {
-          "id": "m036-e001-p07-c0012",
+          "id": "m036-e001-p07-c0014",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Người gì đâu mà yếu nhớt.",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 7 / Lệnh 12"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 7 / Lệnh 14"
         }
       ],
       "mapId": 36,
@@ -22690,43 +22746,29 @@ window.WCF_DIALOGUE_DATA = {
       "end": "Hết nội dung của event/page này",
       "frames": [
         {
-          "id": "m036-e001-p08-c0004",
+          "id": "m036-e001-p08-c0006",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Ngươi rốt cuộc đói đến mức nào\nvậy hả?",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 8 / Lệnh 4"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 8 / Lệnh 6"
         },
         {
-          "id": "m036-e001-p08-c0007",
+          "id": "m036-e001-p08-c0009",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Cứ như thể ngươi đang ở….",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
-          "background": 0,
-          "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 8 / Lệnh 7"
-        },
-        {
-          "id": "m036-e001-p08-c0009",
-          "kind": "dialogue",
-          "speaker": "BullyQuy",
-          "text": "….",
-          "face": "BullyQuy_Thuongphuc_Emote.png",
-          "faceName": "BullyQuy_Thuongphuc_Emote",
-          "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
           "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 8 / Lệnh 9"
@@ -22735,29 +22777,43 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m036-e001-p08-c0011",
           "kind": "dialogue",
           "speaker": "BullyQuy",
-          "text": "Chỉ khi nào ở nhà ngươi mới\nđược làm vậy thôi.",
+          "text": "….",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
           "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 8 / Lệnh 11"
         },
         {
-          "id": "m036-e001-p08-c0014",
+          "id": "m036-e001-p08-c0013",
+          "kind": "dialogue",
+          "speaker": "BullyQuy",
+          "text": "Chỉ khi nào ở nhà ngươi mới\nđược làm vậy thôi.",
+          "face": "BullyQuy_Thuongphuc_Emote.png",
+          "faceName": "BullyQuy_Thuongphuc_Emote",
+          "faceIndex": 1,
+          "pop": true,
+          "popTarget": 2,
+          "background": 0,
+          "position": 2,
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 8 / Lệnh 13"
+        },
+        {
+          "id": "m036-e001-p08-c0016",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Nghe chưa?",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 8 / Lệnh 14"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 8 / Lệnh 16"
         }
       ],
       "mapId": 36,
@@ -22773,74 +22829,74 @@ window.WCF_DIALOGUE_DATA = {
       "end": "Hết nội dung của event/page này",
       "frames": [
         {
-          "id": "m036-e001-p09-c0004",
+          "id": "m036-e001-p09-c0006",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Omurice trứng hắc ám ăn kèm\nvới thịt Leviathan chiên xù!!",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 9 / Lệnh 4"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 9 / Lệnh 6"
         },
         {
-          "id": "m036-e001-p09-c0007",
+          "id": "m036-e001-p09-c0009",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Món ưa thích của ta!",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 9 / Lệnh 7"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 9 / Lệnh 9"
         },
         {
-          "id": "m036-e001-p09-c0009",
+          "id": "m036-e001-p09-c0011",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Ta không ngờ ta chỉ nấu cho\nhắn ăn món này một lần",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 9 / Lệnh 9"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 9 / Lệnh 11"
         },
         {
-          "id": "m036-e001-p09-c0012",
+          "id": "m036-e001-p09-c0014",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Mà hắn đã nấu được gần như\nchính xác công thức của ta.",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 9 / Lệnh 12"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 9 / Lệnh 14"
         },
         {
-          "id": "m036-e001-p09-c0015",
+          "id": "m036-e001-p09-c0017",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Đỉnh của chóp!",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 9 / Lệnh 15"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 9 / Lệnh 17"
         }
       ],
       "mapId": 36,
@@ -22856,74 +22912,74 @@ window.WCF_DIALOGUE_DATA = {
       "end": "Hết nội dung của event/page này",
       "frames": [
         {
-          "id": "m036-e001-p10-c0004",
+          "id": "m036-e001-p10-c0006",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Leo dễ tính thế nhỉ?",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 10 / Lệnh 4"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 10 / Lệnh 6"
         },
         {
-          "id": "m036-e001-p10-c0006",
+          "id": "m036-e001-p10-c0008",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Chiếc khăn len ngươi may trông\nxấu òm mà vẫn khen lấy khen\nđể.",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 10 / Lệnh 6"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 10 / Lệnh 8"
         },
         {
-          "id": "m036-e001-p10-c0010",
+          "id": "m036-e001-p10-c0012",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Điều đó làm ta tự hỏi rằng…",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 10 / Lệnh 10"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 10 / Lệnh 12"
         },
         {
-          "id": "m036-e001-p10-c0012",
+          "id": "m036-e001-p10-c0014",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Nếu các thành viên còn lại\ncũng nhận chiếc khăn len xấu\nxí này",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 10 / Lệnh 12"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 10 / Lệnh 14"
         },
         {
-          "id": "m036-e001-p10-c0016",
+          "id": "m036-e001-p10-c0018",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Họ sẽ nói gì nhỉ?",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 10 / Lệnh 16"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 10 / Lệnh 18"
         }
       ],
       "mapId": 36,
@@ -22939,88 +22995,88 @@ window.WCF_DIALOGUE_DATA = {
       "end": "Hết nội dung của event/page này",
       "frames": [
         {
-          "id": "m036-e001-p11-c0004",
+          "id": "m036-e001-p11-c0006",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Kohi đáng mến thật đấy.",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 11 / Lệnh 4"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 11 / Lệnh 6"
         },
         {
-          "id": "m036-e001-p11-c0006",
+          "id": "m036-e001-p11-c0008",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Cô ấy đón nhận chiếc khăn xấu\nxí của ngươi một cách vui vẻ.",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 11 / Lệnh 6"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 11 / Lệnh 8"
         },
         {
-          "id": "m036-e001-p11-c0009",
+          "id": "m036-e001-p11-c0011",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Điều đó làm ta tự hỏi rằng...",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 11 / Lệnh 9"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 11 / Lệnh 11"
         },
         {
-          "id": "m036-e001-p11-c0011",
+          "id": "m036-e001-p11-c0013",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Nếu các thành viên còn lại\ncũng nhận chiếc khăn len xấu\nxí này",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 11 / Lệnh 11"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 11 / Lệnh 13"
         },
         {
-          "id": "m036-e001-p11-c0015",
+          "id": "m036-e001-p11-c0017",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Họ sẽ nói gì nhỉ?",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 11 / Lệnh 15"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 11 / Lệnh 17"
         },
         {
-          "id": "m036-e001-p11-c0017",
+          "id": "m036-e001-p11-c0019",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Chưa gì ta thấy có người chê\nngươi rồi đó.",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 11 / Lệnh 17"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 11 / Lệnh 19"
         }
       ],
       "mapId": 36,
@@ -23036,29 +23092,15 @@ window.WCF_DIALOGUE_DATA = {
       "end": "Hết nội dung của event/page này",
       "frames": [
         {
-          "id": "m036-e001-p12-c0004",
+          "id": "m036-e001-p12-c0006",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "HAHAAHAHAHAHAHA.",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
-          "background": 0,
-          "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 12 / Lệnh 4"
-        },
-        {
-          "id": "m036-e001-p12-c0006",
-          "kind": "dialogue",
-          "speaker": "BullyQuy",
-          "text": "Shylvie đáng ghét thật ha.",
-          "face": "BullyQuy_Thuongphuc_Emote.png",
-          "faceName": "BullyQuy_Thuongphuc_Emote",
-          "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
           "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 12 / Lệnh 6"
@@ -23067,12 +23109,12 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m036-e001-p12-c0008",
           "kind": "dialogue",
           "speaker": "BullyQuy",
-          "text": "Nhưng sự thật mất lòng mà!",
+          "text": "Shylvie đáng ghét thật ha.",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
           "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 12 / Lệnh 8"
@@ -23081,57 +23123,71 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m036-e001-p12-c0010",
           "kind": "dialogue",
           "speaker": "BullyQuy",
-          "text": "Thôi thì chiếc khăn xấu xí của\nngươi ít ra vẫn được dùng.",
+          "text": "Nhưng sự thật mất lòng mà!",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
           "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 12 / Lệnh 10"
         },
         {
-          "id": "m036-e001-p12-c0013",
+          "id": "m036-e001-p12-c0012",
+          "kind": "dialogue",
+          "speaker": "BullyQuy",
+          "text": "Thôi thì chiếc khăn xấu xí của\nngươi ít ra vẫn được dùng.",
+          "face": "BullyQuy_Thuongphuc_Emote.png",
+          "faceName": "BullyQuy_Thuongphuc_Emote",
+          "faceIndex": 1,
+          "pop": true,
+          "popTarget": 2,
+          "background": 0,
+          "position": 2,
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 12 / Lệnh 12"
+        },
+        {
+          "id": "m036-e001-p12-c0015",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Cơ mà ta đang tự hỏi rằng…",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 12 / Lệnh 13"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 12 / Lệnh 15"
         },
         {
-          "id": "m036-e001-p12-c0015",
+          "id": "m036-e001-p12-c0017",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Nếu mà Shylvie dám chê ngươi\nthì các thành viên còn lại…",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 12 / Lệnh 15"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 12 / Lệnh 17"
         },
         {
-          "id": "m036-e001-p12-c0018",
+          "id": "m036-e001-p12-c0020",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Sẽ nói gì ta?",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 12 / Lệnh 18"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 12 / Lệnh 20"
         }
       ],
       "mapId": 36,
@@ -23147,60 +23203,60 @@ window.WCF_DIALOGUE_DATA = {
       "end": "Hết nội dung của event/page này",
       "frames": [
         {
-          "id": "m036-e001-p13-c0004",
+          "id": "m036-e001-p13-c0006",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Ôi, ta đã nói với ngươi rằng\nnên mua cho hắn một quyển sách\nphép rồi mà.",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 13 / Lệnh 4"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 13 / Lệnh 6"
         },
         {
-          "id": "m036-e001-p13-c0008",
+          "id": "m036-e001-p13-c0010",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Cái đồ ngốc này!",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 13 / Lệnh 8"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 13 / Lệnh 10"
         },
         {
-          "id": "m036-e001-p13-c0010",
+          "id": "m036-e001-p13-c0012",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Sách phép không có ở siêu thị\nđâu!",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 13 / Lệnh 10"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 13 / Lệnh 12"
         },
         {
-          "id": "m036-e001-p13-c0013",
+          "id": "m036-e001-p13-c0015",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Quay lại và mua cho hắn một\nquyển đi!",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 13 / Lệnh 13"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 13 / Lệnh 15"
         }
       ],
       "mapId": 36,
@@ -23216,74 +23272,74 @@ window.WCF_DIALOGUE_DATA = {
       "end": "Hết nội dung của event/page này",
       "frames": [
         {
-          "id": "m036-e001-p14-c0004",
+          "id": "m036-e001-p14-c0006",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "May mà ngươi tặng món quà kỳ\nlạ này cho Leo đấy!",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 14 / Lệnh 4"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 14 / Lệnh 6"
         },
         {
-          "id": "m036-e001-p14-c0007",
+          "id": "m036-e001-p14-c0009",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Chứ không thì ta sẽ chui vô\nmáy giặt mà tự giận cho ngươi\ncoi!",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 14 / Lệnh 7"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 14 / Lệnh 9"
         },
         {
-          "id": "m036-e001-p14-c0011",
+          "id": "m036-e001-p14-c0013",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Ta ghét bị nhốt trong phòng vệ\nsinh lắm.",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 14 / Lệnh 11"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 14 / Lệnh 13"
         },
         {
-          "id": "m036-e001-p14-c0014",
+          "id": "m036-e001-p14-c0016",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Cơ mà ta thấy ngươi nên tặng\nmón nào đó đàng hoàng tử tế\nhơn.",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 14 / Lệnh 14"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 14 / Lệnh 16"
         },
         {
-          "id": "m036-e001-p14-c0018",
+          "id": "m036-e001-p14-c0020",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Chứ cái này…không được gọi là\nquà đâu.",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 14 / Lệnh 18"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 14 / Lệnh 20"
         }
       ],
       "mapId": 36,
@@ -23299,29 +23355,15 @@ window.WCF_DIALOGUE_DATA = {
       "end": "Hết nội dung của event/page này",
       "frames": [
         {
-          "id": "m036-e001-p15-c0004",
+          "id": "m036-e001-p15-c0006",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "NGƯƠI ĐẤY!",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
-          "background": 0,
-          "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 15 / Lệnh 4"
-        },
-        {
-          "id": "m036-e001-p15-c0006",
-          "kind": "dialogue",
-          "speaker": "BullyQuy",
-          "text": "NGU SI ĐẦN ĐỘN HẾT SỨC!",
-          "face": "BullyQuy_Thuongphuc_Emote.png",
-          "faceName": "BullyQuy_Thuongphuc_Emote",
-          "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
           "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 15 / Lệnh 6"
@@ -23330,85 +23372,99 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m036-e001-p15-c0008",
           "kind": "dialogue",
           "speaker": "BullyQuy",
-          "text": "Tặng cái gì không tặng, lại\ntặng cái thứ của nợ này!",
+          "text": "NGU SI ĐẦN ĐỘN HẾT SỨC!",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
           "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 15 / Lệnh 8"
         },
         {
-          "id": "m036-e001-p15-c0011",
+          "id": "m036-e001-p15-c0010",
+          "kind": "dialogue",
+          "speaker": "BullyQuy",
+          "text": "Tặng cái gì không tặng, lại\ntặng cái thứ của nợ này!",
+          "face": "BullyQuy_Thuongphuc_Emote.png",
+          "faceName": "BullyQuy_Thuongphuc_Emote",
+          "faceIndex": 1,
+          "pop": true,
+          "popTarget": 2,
+          "background": 0,
+          "position": 2,
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 15 / Lệnh 10"
+        },
+        {
+          "id": "m036-e001-p15-c0013",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Tệ! Quá tệ!",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 15 / Lệnh 11"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 15 / Lệnh 13"
         },
         {
-          "id": "m036-e001-p15-c0013",
+          "id": "m036-e001-p15-c0015",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "May cho ngươi là ta đã thủ sẵn\nmột máy pha cà phê mới toanh ở\nnhà!",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 15 / Lệnh 13"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 15 / Lệnh 15"
         },
         {
-          "id": "m036-e001-p15-c0017",
+          "id": "m036-e001-p15-c0019",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Cứu ngươi một bàn thua trông\nthấy rồi đấy nhé!",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 15 / Lệnh 17"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 15 / Lệnh 19"
         },
         {
-          "id": "m036-e001-p15-c0020",
+          "id": "m036-e001-p15-c0022",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Nhớ mà đãi ta một bữa..",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 15 / Lệnh 20"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 15 / Lệnh 22"
         },
         {
-          "id": "m036-e001-p15-c0022",
+          "id": "m036-e001-p15-c0024",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Omurice trứng hắc ám ăn kèm\nvới thịt Leviathan chiên xù!!",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 15 / Lệnh 22"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 15 / Lệnh 24"
         }
       ],
       "mapId": 36,
@@ -23424,74 +23480,74 @@ window.WCF_DIALOGUE_DATA = {
       "end": "Hết nội dung của event/page này",
       "frames": [
         {
-          "id": "m036-e001-p16-c0004",
+          "id": "m036-e001-p16-c0006",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Ê, ta có ý này.",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 16 / Lệnh 4"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 16 / Lệnh 6"
         },
         {
-          "id": "m036-e001-p16-c0006",
+          "id": "m036-e001-p16-c0008",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Ta thấy mấy món quà ở chỗ này\ntầm thường quá.",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 16 / Lệnh 6"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 16 / Lệnh 8"
         },
         {
-          "id": "m036-e001-p16-c0009",
+          "id": "m036-e001-p16-c0011",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Hay là ngươi qua dị giới mua\nquà đi.",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 16 / Lệnh 9"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 16 / Lệnh 11"
         },
         {
-          "id": "m036-e001-p16-c0012",
+          "id": "m036-e001-p16-c0014",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Ta nhớ Văn Phòng còn một thiết\nbị du hành gì gì đó chưa bị\nhỏng.",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 16 / Lệnh 12"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 16 / Lệnh 14"
         },
         {
-          "id": "m036-e001-p16-c0016",
+          "id": "m036-e001-p16-c0018",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Cứ hỏi Leo hoặc Shylvie cho\nchắc.",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 16 / Lệnh 16"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 16 / Lệnh 18"
         }
       ],
       "mapId": 36,
@@ -23507,158 +23563,158 @@ window.WCF_DIALOGUE_DATA = {
       "end": "Hết nội dung của event/page này",
       "frames": [
         {
-          "id": "m036-e001-p17-c0004",
+          "id": "m036-e001-p17-c0006",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "HAHAHAHA!",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 17 / Lệnh 4"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 17 / Lệnh 6"
         },
         {
-          "id": "m036-e001-p17-c0006",
+          "id": "m036-e001-p17-c0008",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "AI MÀ NGỜ ĐƯỢC MA VƯƠNG LẠI\nPHẢI E DÈ CẢNH SÁT!!",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 17 / Lệnh 6"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 17 / Lệnh 8"
         },
         {
-          "id": "m036-e001-p17-c0009",
+          "id": "m036-e001-p17-c0011",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Ồ, ta mới để ý là Shylvie khá\nthích mấy dụng cụ làm bếp.",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 17 / Lệnh 9"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 17 / Lệnh 11"
         },
         {
-          "id": "m036-e001-p17-c0012",
+          "id": "m036-e001-p17-c0014",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Hay là ngươi sắm cho nó một bộ\nđi?",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 17 / Lệnh 12"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 17 / Lệnh 14"
         },
         {
-          "id": "m036-e001-p17-c0015",
+          "id": "m036-e001-p17-c0017",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Ừ, ta biết là ta ghét nó quá\ntrời quá đất.",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 17 / Lệnh 15"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 17 / Lệnh 17"
         },
         {
-          "id": "m036-e001-p17-c0018",
+          "id": "m036-e001-p17-c0020",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Nhưng mà giáng sinh mà.",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 17 / Lệnh 18"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 17 / Lệnh 20"
         },
         {
-          "id": "m036-e001-p17-c0020",
+          "id": "m036-e001-p17-c0022",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Ta đang tò mò câu chuyện sẽ rẽ\nhướng thế nào…",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 17 / Lệnh 20"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 17 / Lệnh 22"
         },
         {
-          "id": "m036-e001-p17-c0023",
+          "id": "m036-e001-p17-c0025",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Nếu người tặng chúng cho nó là\nngươi?",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 17 / Lệnh 23"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 17 / Lệnh 25"
         },
         {
-          "id": "m036-e001-p17-c0026",
+          "id": "m036-e001-p17-c0028",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Ờ mà nếu ngươi biết kết cục\nrồi thì khỏi tặng cũng được.",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 17 / Lệnh 26"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 17 / Lệnh 28"
         },
         {
-          "id": "m036-e001-p17-c0029",
+          "id": "m036-e001-p17-c0031",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Dù sao cũng là Wonder\nChrismast Fiesta mà",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 17 / Lệnh 29"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 17 / Lệnh 31"
         },
         {
-          "id": "m036-e001-p17-c0032",
+          "id": "m036-e001-p17-c0034",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Ngươi quay lại thời điểm nào\nmà chẳng được!",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 17 / Lệnh 32"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 17 / Lệnh 34"
         }
       ],
       "mapId": 36,
@@ -23674,60 +23730,60 @@ window.WCF_DIALOGUE_DATA = {
       "end": "Hết nội dung của event/page này",
       "frames": [
         {
-          "id": "m036-e001-p18-c0004",
+          "id": "m036-e001-p18-c0005",
           "kind": "dialogue",
           "speaker": "BullyQuy",
-          "text": "\\cbm ROUTE MUA MÌ CAY CHO LEO —\nBEST ENDING CỦA LEO!!",
+          "text": "ROUTE MUA MÌ CAY CHO LEO —\nBEST ENDING CỦA LEO!!",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 0,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 18 / Lệnh 4"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 18 / Lệnh 5"
         },
         {
-          "id": "m036-e001-p18-c0007",
+          "id": "m036-e001-p18-c0008",
           "kind": "dialogue",
           "speaker": "BullyQuy",
-          "text": "\\cbm Xin chúc mừng!! Trong các kết\nquả mà ta nhìn thấy, chỉ có\ncái này mới là Best Ending cho",
+          "text": "Xin chúc mừng!! Trong các kết\nquả mà ta nhìn thấy, chỉ có\ncái này mới là Best Ending cho",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 18 / Lệnh 7"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 18 / Lệnh 8"
         },
         {
-          "id": "m036-e001-p18-c0011",
+          "id": "m036-e001-p18-c0012",
           "kind": "dialogue",
           "speaker": "BullyQuy",
-          "text": "\\cbm Leo thôi!",
+          "text": "Leo thôi!",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 18 / Lệnh 11"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 18 / Lệnh 12"
         },
         {
-          "id": "m036-e001-p18-c0013",
+          "id": "m036-e001-p18-c0014",
           "kind": "dialogue",
           "speaker": "BullyQuy",
-          "text": "\\cbm Gì? Ngươi muốn biết các Best\nEnding còn lại á? Còn lâu!",
+          "text": "Gì? Ngươi muốn biết các Best\nEnding còn lại á? Còn lâu!",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 3,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 18 / Lệnh 13"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 18 / Lệnh 14"
         }
       ],
       "mapId": 36,
@@ -23743,7 +23799,7 @@ window.WCF_DIALOGUE_DATA = {
       "end": "Hết nội dung của event/page này",
       "frames": [
         {
-          "id": "m036-e001-p19-c0007",
+          "id": "m036-e001-p19-c0005",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "ROUTE XUỐNG ATLANTIS MUA SÁCH",
@@ -23754,10 +23810,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 19 / Lệnh 7"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 19 / Lệnh 5"
         },
         {
-          "id": "m036-e001-p19-c0009",
+          "id": "m036-e001-p19-c0007",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Ending này cũng đẹp đấy.",
@@ -23768,10 +23824,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 19 / Lệnh 9"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 19 / Lệnh 7"
         },
         {
-          "id": "m036-e001-p19-c0011",
+          "id": "m036-e001-p19-c0009",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Thật yên bình và hoài niệm làm\nsao.",
@@ -23782,10 +23838,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 19 / Lệnh 11"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 19 / Lệnh 9"
         },
         {
-          "id": "m036-e001-p19-c0014",
+          "id": "m036-e001-p19-c0012",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Làm ta nhớ về thời kỳ văn\nphòng Wanderer chỉ có ba mống.",
@@ -23796,10 +23852,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 19 / Lệnh 14"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 19 / Lệnh 12"
         },
         {
-          "id": "m036-e001-p19-c0017",
+          "id": "m036-e001-p19-c0015",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Cả đám cũng rủ nhau đi ăn với\nđi phá phách như thế này.",
@@ -23810,10 +23866,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 19 / Lệnh 17"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 19 / Lệnh 15"
         },
         {
-          "id": "m036-e001-p19-c0020",
+          "id": "m036-e001-p19-c0018",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Cơ mà yên bình như này chán\nlắm, kiếm ending khác đi!",
@@ -23824,7 +23880,7 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 19 / Lệnh 20"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 19 / Lệnh 18"
         }
       ],
       "mapId": 36,
@@ -23840,7 +23896,7 @@ window.WCF_DIALOGUE_DATA = {
       "end": "Hết nội dung của event/page này",
       "frames": [
         {
-          "id": "m036-e001-p20-c0007",
+          "id": "m036-e001-p20-c0005",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "…..",
@@ -23851,10 +23907,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 20 / Lệnh 7"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 20 / Lệnh 5"
         },
         {
-          "id": "m036-e001-p20-c0009",
+          "id": "m036-e001-p20-c0007",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Sao, ngươi không hiểu chuyện\ngì vừa xảy ra à?",
@@ -23865,10 +23921,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 20 / Lệnh 9"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 20 / Lệnh 7"
         },
         {
-          "id": "m036-e001-p20-c0012",
+          "id": "m036-e001-p20-c0010",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Ngươi, à không.",
@@ -23879,10 +23935,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 20 / Lệnh 12"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 20 / Lệnh 10"
         },
         {
-          "id": "m036-e001-p20-c0014",
+          "id": "m036-e001-p20-c0012",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Hải Quỳ, không phải là người\nAtlantis.",
@@ -23893,10 +23949,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 20 / Lệnh 14"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 20 / Lệnh 12"
         },
         {
-          "id": "m036-e001-p20-c0017",
+          "id": "m036-e001-p20-c0015",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Chính xác hơn, Hải Quỳ không\nphải người Atlantis thuần\nchủng.",
@@ -23907,10 +23963,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 20 / Lệnh 17"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 20 / Lệnh 15"
         },
         {
-          "id": "m036-e001-p20-c0021",
+          "id": "m036-e001-p20-c0019",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Nên là nhỏ mới không bị ràng\nbuộc bởi lời sai khiến từ ma\nvương.",
@@ -23921,10 +23977,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 20 / Lệnh 21"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 20 / Lệnh 19"
         },
         {
-          "id": "m036-e001-p20-c0025",
+          "id": "m036-e001-p20-c0023",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Và hoàn toàn miễn nhiễm với\nsức mạnh thao túng từ các quái\nvật vực sâu cấp cao.",
@@ -23935,10 +23991,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 20 / Lệnh 25"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 20 / Lệnh 23"
         },
         {
-          "id": "m036-e001-p20-c0029",
+          "id": "m036-e001-p20-c0027",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Vì thế Poseidon mới trọng dụng\ncon nhỏ ăn hại này đó.",
@@ -23949,10 +24005,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 20 / Lệnh 29"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 20 / Lệnh 27"
         },
         {
-          "id": "m036-e001-p20-c0032",
+          "id": "m036-e001-p20-c0030",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Ồ, ngươi bắt đầu ngờ ngợ ra\nrồi phải không?",
@@ -23963,10 +24019,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 20 / Lệnh 32"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 20 / Lệnh 30"
         },
         {
-          "id": "m036-e001-p20-c0035",
+          "id": "m036-e001-p20-c0033",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Nhỏ này chưa bao giờ đề cập\nđến vụ này hả?",
@@ -23977,10 +24033,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 20 / Lệnh 35"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 20 / Lệnh 33"
         },
         {
-          "id": "m036-e001-p20-c0038",
+          "id": "m036-e001-p20-c0036",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Ừ, nhỏ này có nhớ gì đâu mà đề\ncập. Giờ ngươi có hỏi nó nó\ncũng đơ mặt nó ra.",
@@ -23991,10 +24047,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 20 / Lệnh 38"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 20 / Lệnh 36"
         },
         {
-          "id": "m036-e001-p20-c0042",
+          "id": "m036-e001-p20-c0040",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Đúng rồi, người duy nhất biết\nrõ chân tướng của Hải Quỳ.",
@@ -24005,10 +24061,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 20 / Lệnh 42"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 20 / Lệnh 40"
         },
         {
-          "id": "m036-e001-p20-c0045",
+          "id": "m036-e001-p20-c0043",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Chỉ có ta mà thôi.",
@@ -24019,10 +24075,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 20 / Lệnh 45"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 20 / Lệnh 43"
         },
         {
-          "id": "m036-e001-p20-c0047",
+          "id": "m036-e001-p20-c0045",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Nhưng ta sẽ không “sì poi”\nđâu.",
@@ -24033,10 +24089,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 20 / Lệnh 47"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 20 / Lệnh 45"
         },
         {
-          "id": "m036-e001-p20-c0050",
+          "id": "m036-e001-p20-c0048",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "Paii paii~",
@@ -24047,7 +24103,7 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 20 / Lệnh 50"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 20 / Lệnh 48"
         }
       ],
       "mapId": 36,
@@ -24063,309 +24119,323 @@ window.WCF_DIALOGUE_DATA = {
       "end": "Hết nội dung của event/page này",
       "frames": [
         {
-          "id": "m036-e001-p21-c0007",
+          "id": "m036-e001-p21-c0005",
           "kind": "dialogue",
-          "speaker": "",
-          "text": "\\cbm Drosalya: Ôi cháu gái yêu đã\nnhận được món quà của ta chưa?",
+          "speaker": "Hải Quỳ",
+          "text": "Ôi cháu gái yêu đã\nnhận được món quà của ta chưa?",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 0,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 21 / Lệnh 7"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 21 / Lệnh 5"
         },
         {
-          "id": "m036-e001-p21-c0010",
+          "id": "m036-e001-p21-c0008",
           "kind": "dialogue",
           "speaker": "BullyQuy",
-          "text": "\\cbm Món quà tuyệt vời quá ha, “mụ\ngià”.",
+          "text": "Món quà tuyệt vời quá ha, “mụ\ngià”.",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 3,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 21 / Lệnh 10"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 21 / Lệnh 8"
         },
         {
-          "id": "m036-e001-p21-c0013",
+          "id": "m036-e001-p21-c0011",
           "kind": "dialogue",
-          "speaker": "",
-          "text": "\\cbm Drosalya: Kìa, lâu rồi mới gặp\nmà cháu nỡ nào gọi ta là “mụ\ngià”? Ôi, đau lòng quá đi…!",
+          "speaker": "Hải Quỳ",
+          "text": "Kìa, lâu rồi mới gặp\nmà cháu nỡ nào gọi ta là “mụ\ngià”? Ôi, đau lòng quá đi…!",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 0,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 21 / Lệnh 13"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 21 / Lệnh 11"
         },
         {
-          "id": "m036-e001-p21-c0017",
+          "id": "m036-e001-p21-c0015",
           "kind": "dialogue",
           "speaker": "BullyQuy",
-          "text": "\\cbm Hừ. Quà chẳng tuyệt vời tí nào\ncả.",
+          "text": "Hừ. Quà chẳng tuyệt vời\ntí nào cả.",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 21 / Lệnh 17"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 21 / Lệnh 15"
         },
         {
-          "id": "m036-e001-p21-c0020",
+          "id": "m036-e001-p21-c0018",
           "kind": "dialogue",
-          "speaker": "",
-          "text": "\\cbm Drosalya: Ôi, biết bao nhiêu\nkẻ thèm khát mà chẳng có được.\nCháu thì được trao tận một nửa",
+          "speaker": "Hải Quỳ",
+          "text": "Drosalya: Ôi, biết bao nhiêu\nkẻ thèm khát mà chẳng có được.\nCháu thì được trao tận một nửa",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 0,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 21 / Lệnh 20"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 21 / Lệnh 18"
         },
         {
-          "id": "m036-e001-p21-c0024",
+          "id": "m036-e001-p21-c0022",
           "kind": "dialogue",
-          "speaker": "",
-          "text": "\\cbm sức mạnh mà còn chê ỏng chê\neo.",
+          "speaker": "Hải Quỳ",
+          "text": "sức mạnh mà còn chê ỏng chê\neo.",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 0,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 21 / Lệnh 24"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 21 / Lệnh 22"
         },
         {
-          "id": "m036-e001-p21-c0027",
+          "id": "m036-e001-p21-c0025",
           "kind": "dialogue",
           "speaker": "BullyQuy",
-          "text": "\\cbm Ta không cần thứ sức mạnh này.",
+          "text": "Ta không cần thứ\nsức mạnh này.",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 21 / Lệnh 27"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 21 / Lệnh 25"
         },
         {
-          "id": "m036-e001-p21-c0029",
+          "id": "m036-e001-p21-c0028",
           "kind": "dialogue",
-          "speaker": "",
-          "text": "\\cbm Drosalya: Cháu nỡ nào hắt hủi\nta vậy?",
+          "speaker": "Hải Quỳ",
+          "text": "Cháu nỡ nào hắt hủi\nta vậy?",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 0,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 21 / Lệnh 29"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 21 / Lệnh 28"
         },
         {
-          "id": "m036-e001-p21-c0032",
+          "id": "m036-e001-p21-c0031",
           "kind": "dialogue",
           "speaker": "BullyQuy",
-          "text": "\\cbm Ta không có hắt hủi bà. Món\nquà của bà tuyệt vời thật đấy.\nNhưng nó sẽ khiến cho việc tận",
+          "text": "Ta không có hắt hủi bà. Món\nquà của bà tuyệt vời thật đấy.",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 21 / Lệnh 32"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 21 / Lệnh 31"
         },
         {
-          "id": "m036-e001-p21-c0036",
+          "id": "m036-e001-p21-c0034",
           "kind": "dialogue",
           "speaker": "BullyQuy",
-          "text": "\\cbm hưởng niềm vui giết chóc của\nta trở nên nhàm chán.",
+          "text": "Nhưng nó sẽ khiến cho việc\ntận hưởng niềm vui giết chóc của\nta trở nên nhàm chán.",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 21 / Lệnh 36"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 21 / Lệnh 34"
         },
         {
-          "id": "m036-e001-p21-c0039",
+          "id": "m036-e001-p21-c0038",
           "kind": "dialogue",
-          "speaker": "",
-          "text": "\\cbm Drosalya: Ôi cháu yêu ngốc\nnày. Cháu chẳng hiểu gì cả.\nĐứng từ trên nhìn xuống dưới",
+          "speaker": "Hải Quỳ",
+          "text": "Ôi cháu yêu ngốc\nnày. Cháu chẳng hiểu gì cả.",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 0,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 21 / Lệnh 39"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 21 / Lệnh 38"
         },
         {
-          "id": "m036-e001-p21-c0043",
+          "id": "m036-e001-p21-c0041",
           "kind": "dialogue",
-          "speaker": "",
-          "text": "\\cbm những kẻ đang cố leo lên bằng\nvị trí của cháu… Mới thú vị\nchứ?",
+          "speaker": "Hải Quỳ",
+          "text": "Đứng từ trên nhìn xuống dưới\nnhững kẻ đang cố leo lên\nvị trí của cháu…\nMới thú vị chứ?",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 0,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 21 / Lệnh 43"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 21 / Lệnh 41"
         },
         {
-          "id": "m036-e001-p21-c0047",
+          "id": "m036-e001-p21-c0046",
           "kind": "dialogue",
           "speaker": "BullyQuy",
-          "text": "\\cbm Ta có tự cao nhưng không tự\ncao đến vậy. Chẳng vui gì cả.",
+          "text": "Ta có tự cao nhưng không tự\ncao đến vậy. Chẳng vui gì cả.",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 21 / Lệnh 47"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 21 / Lệnh 46"
         },
         {
-          "id": "m036-e001-p21-c0050",
+          "id": "m036-e001-p21-c0049",
           "kind": "dialogue",
-          "speaker": "",
-          "text": "\\cbm Drosalya: Vậy thì ta lấy lại\nnhé?",
+          "speaker": "Hải Quỳ",
+          "text": "Vậy thì ta lấy lại nhé?",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 0,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 21 / Lệnh 50"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 21 / Lệnh 49"
         },
         {
-          "id": "m036-e001-p21-c0053",
+          "id": "m036-e001-p21-c0051",
           "kind": "dialogue",
           "speaker": "BullyQuy",
-          "text": "\\cbm Quà đã tặng rồi mà còn đòi lại\nlà sao? “Mụ già” tồi quá vậy?",
+          "text": "Quà đã tặng rồi mà còn đòi lại\nlà sao? “Mụ già” tồi quá vậy?",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 3,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 21 / Lệnh 53"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 21 / Lệnh 51"
         },
         {
-          "id": "m036-e001-p21-c0056",
+          "id": "m036-e001-p21-c0054",
           "kind": "dialogue",
-          "speaker": "",
-          "text": "\\cbm Drosalya: Ồ, vậy là cháu chấp\nnhận sức mạnh này sao! Vui\nquá!",
+          "speaker": "Hải Quỳ",
+          "text": "Ồ, vậy là cháu chấp\nnhận sức mạnh này sao! Vui quá!",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 0,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 21 / Lệnh 56"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 21 / Lệnh 54"
+        },
+        {
+          "id": "m036-e001-p21-c0057",
+          "kind": "dialogue",
+          "speaker": "BullyQuy",
+          "text": "Quà được nhét tận tay chả lẽ\nkhông nhận?",
+          "face": "BullyQuy_Thuongphuc_Emote.png",
+          "faceName": "BullyQuy_Thuongphuc_Emote",
+          "faceIndex": 1,
+          "pop": true,
+          "popTarget": 2,
+          "background": 0,
+          "position": 2,
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 21 / Lệnh 57"
         },
         {
           "id": "m036-e001-p21-c0060",
           "kind": "dialogue",
-          "speaker": "BullyQuy",
-          "text": "\\cbm Quà được nhét tận tay chả lẽ\nkhông nhận?",
-          "face": "BullyQuy_Thuongphuc_Emote.png",
-          "faceName": "BullyQuy_Thuongphuc_Emote",
-          "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "speaker": "Hải Quỳ",
+          "text": "Phải ép buộc thì\ncháu mới nhận.\nTa rõ cháu ta quá mà.",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
+          "pop": true,
+          "popTarget": 0,
           "background": 0,
           "position": 2,
           "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 21 / Lệnh 60"
         },
         {
-          "id": "m036-e001-p21-c0063",
-          "kind": "dialogue",
-          "speaker": "",
-          "text": "\\cbm Drosalya: Phải ép buộc thì\ncháu mới nhận. Ta rõ cháu ta\nquá mà.",
-          "face": "",
-          "faceName": "",
-          "faceIndex": 0,
-          "pop": false,
-          "popTarget": null,
-          "background": 0,
-          "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 21 / Lệnh 63"
-        },
-        {
-          "id": "m036-e001-p21-c0067",
+          "id": "m036-e001-p21-c0064",
           "kind": "dialogue",
           "speaker": "BullyQuy",
-          "text": "\\cbm Hừ…",
+          "text": "Hừ…",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 21 / Lệnh 67"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 21 / Lệnh 64"
         },
         {
-          "id": "m036-e001-p21-c0069",
+          "id": "m036-e001-p21-c0066",
           "kind": "dialogue",
-          "speaker": "",
-          "text": "\\cbm Drosalya: Dahria hay là Aira,\nđều là cháu ta hết. Đều là\n“tạo vật đáng yêu” của ta.",
+          "speaker": "Hải Quỳ",
+          "text": "Dahria hay là Aira,\nđều là cháu ta hết.\nĐều là “tạo vật đáng yêu” của ta.",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 0,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 21 / Lệnh 69"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 21 / Lệnh 66"
         },
         {
-          "id": "m036-e001-p21-c0073",
+          "id": "m036-e001-p21-c0070",
           "kind": "dialogue",
           "speaker": "BullyQuy",
-          "text": "\\cbm ………..",
+          "text": "………..",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 5,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 21 / Lệnh 73"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 21 / Lệnh 70"
+        },
+        {
+          "id": "m036-e001-p21-c0072",
+          "kind": "dialogue",
+          "speaker": "Hải Quỳ",
+          "text": "Thứ thuốc mà Dahria\nhay sử dụng…",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
+          "pop": true,
+          "popTarget": 0,
+          "background": 0,
+          "position": 2,
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 21 / Lệnh 72"
         },
         {
           "id": "m036-e001-p21-c0075",
           "kind": "dialogue",
-          "speaker": "",
-          "text": "\\cbm Drosalya: Thứ thuốc mà Dahria\nhay sử dụng… Không chỉ ức chế\nký ức của kẻ bị tước đoạt danh",
+          "speaker": "Hải Quỳ",
+          "text": "Không chỉ ức chế ký ức của kẻ\nbị tước đoạt danh phận…\nMà còn ức chế cả “bản ngã” của cháu.",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 0,
           "background": 0,
           "position": 2,
           "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 21 / Lệnh 75"
@@ -24373,55 +24443,55 @@ window.WCF_DIALOGUE_DATA = {
         {
           "id": "m036-e001-p21-c0079",
           "kind": "dialogue",
-          "speaker": "",
-          "text": "\\cbm phận… Mà còn ức chế cả “bản\nngã” của cháu.",
+          "speaker": "Hải Quỳ",
+          "text": "Drosalya: Ôi, nhìn thứ sức\nmạnh quý báu của ta bị mai một\ndần làm ta buồn lắm.",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 0,
           "background": 0,
           "position": 2,
           "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 21 / Lệnh 79"
         },
         {
-          "id": "m036-e001-p21-c0082",
+          "id": "m036-e001-p21-c0083",
           "kind": "dialogue",
-          "speaker": "",
-          "text": "\\cbm Drosalya: Ôi, nhìn thứ sức\nmạnh quý báu của ta bị mai một\ndần làm ta buồn lắm. Nên đành",
+          "speaker": "Hải Quỳ",
+          "text": "Nên đành phải dùng cách này thôi.",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 0,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 21 / Lệnh 82"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 21 / Lệnh 83"
         },
         {
-          "id": "m036-e001-p21-c0086",
+          "id": "m036-e001-p21-c0085",
           "kind": "dialogue",
-          "speaker": "",
-          "text": "\\cbm phải dùng cách này thôi.",
-          "face": "",
-          "faceName": "",
-          "faceIndex": 0,
-          "pop": false,
-          "popTarget": null,
+          "speaker": "BullyQuy",
+          "text": "Bà đã…\ncan thiệp vào ký ức bọn ta?",
+          "face": "BullyQuy_Thuongphuc_Emote.png",
+          "faceName": "BullyQuy_Thuongphuc_Emote",
+          "faceIndex": 3,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 21 / Lệnh 86"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 21 / Lệnh 85"
         },
         {
           "id": "m036-e001-p21-c0088",
           "kind": "dialogue",
-          "speaker": "BullyQuy",
-          "text": "\\cbm Bà đã… can thiệp vào ký ức bọn\nta?",
-          "face": "BullyQuy_Thuongphuc_Emote.png",
-          "faceName": "BullyQuy_Thuongphuc_Emote",
-          "faceIndex": 3,
-          "pop": false,
-          "popTarget": null,
+          "speaker": "Hải Quỳ",
+          "text": "Chính xác. Mà thôi,\nta chỉ nói tới đây thôi.",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
+          "pop": true,
+          "popTarget": 0,
           "background": 0,
           "position": 2,
           "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 21 / Lệnh 88"
@@ -24429,86 +24499,72 @@ window.WCF_DIALOGUE_DATA = {
         {
           "id": "m036-e001-p21-c0091",
           "kind": "dialogue",
-          "speaker": "",
-          "text": "\\cbm Drosalya: Chính xác. Mà thôi,\nta chỉ nói tới đây thôi. Sử\ndụng sức mạnh như thế nào, là",
+          "speaker": "Hải Quỳ",
+          "text": "Sử dụng sức mạnh như\nthế nào, là tùy cháu.",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 0,
           "background": 0,
           "position": 2,
           "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 21 / Lệnh 91"
         },
         {
-          "id": "m036-e001-p21-c0095",
+          "id": "m036-e001-p21-c0094",
           "kind": "dialogue",
-          "speaker": "",
-          "text": "\\cbm tùy cháu.",
+          "speaker": "Hải Quỳ",
+          "text": "Trở thành kẻ hủy diệt.\nHoặc đấng cứu thế.\nLà ở cháu thôi, Aira.",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 0,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 21 / Lệnh 95"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 21 / Lệnh 94"
         },
         {
-          "id": "m036-e001-p21-c0097",
+          "id": "m036-e001-p21-c0098",
           "kind": "dialogue",
-          "speaker": "",
-          "text": "\\cbm Drosalya: Trở thành kẻ hủy\ndiệt. Hoặc đấng cứu thế. Là ở\ncháu thôi, Aira.",
+          "speaker": "Hải Quỳ",
+          "text": "À, suýt nữa quên mất\nkẻ đang ngồi xem bà cháu mình\ntrò chuyện.",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 0,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 21 / Lệnh 97"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 21 / Lệnh 98"
         },
         {
-          "id": "m036-e001-p21-c0101",
+          "id": "m036-e001-p21-c0102",
           "kind": "dialogue",
-          "speaker": "",
-          "text": "\\cbm Drosalya: À, suýt nữa quên mất\nkẻ đang ngồi xem bà cháu mình\ntrò chuyện. Hãy thương yêu",
+          "speaker": "Hải Quỳ",
+          "text": "Hãy thương yêu Dahria với Aira\nnhiều hơn nhé.",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 0,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 21 / Lệnh 101"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 21 / Lệnh 102"
         },
         {
           "id": "m036-e001-p21-c0105",
           "kind": "dialogue",
-          "speaker": "",
-          "text": "\\cbm Dahria với Aira nhiều hơn nhé.",
-          "face": "",
-          "faceName": "",
-          "faceIndex": 0,
-          "pop": false,
-          "popTarget": null,
-          "background": 0,
-          "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 21 / Lệnh 105"
-        },
-        {
-          "id": "m036-e001-p21-c0107",
-          "kind": "dialogue",
           "speaker": "BullyQuy",
-          "text": "\\cbm Ê-",
+          "text": "Ê-",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 3,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 21 / Lệnh 107"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 21 / Lệnh 105"
         }
       ],
       "mapId": 36,
@@ -24524,46 +24580,46 @@ window.WCF_DIALOGUE_DATA = {
       "end": "Hết nội dung của event/page này",
       "frames": [
         {
-          "id": "m036-e001-p22-c0007",
+          "id": "m036-e001-p22-c0005",
           "kind": "dialogue",
           "speaker": "BullyQuy",
-          "text": "\\cbm Ái chà chà, cà phê Luminous\nsao!!",
+          "text": "Ái chà chà, cà phê Luminous\nsao!!",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 22 / Lệnh 7"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 22 / Lệnh 5"
         },
         {
-          "id": "m036-e001-p22-c0010",
+          "id": "m036-e001-p22-c0008",
           "kind": "dialogue",
           "speaker": "BullyQuy",
-          "text": "\\cbm Cà phê Luminous thì ngon không\nbàn cãi!",
+          "text": "Cà phê Luminous\nthì ngon không bàn cãi!",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 22 / Lệnh 10"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 22 / Lệnh 8"
         },
         {
-          "id": "m036-e001-p22-c0013",
+          "id": "m036-e001-p22-c0011",
           "kind": "dialogue",
           "speaker": "BullyQuy",
-          "text": "\\cbm Cũng coi như là Best Ending\nrồi ha!",
+          "text": "Cũng coi như là Best Ending\nrồi ha!",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 22 / Lệnh 13"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 22 / Lệnh 11"
         }
       ],
       "mapId": 36,
@@ -24579,60 +24635,60 @@ window.WCF_DIALOGUE_DATA = {
       "end": "Hết nội dung của event/page này",
       "frames": [
         {
-          "id": "m036-e001-p23-c0007",
+          "id": "m036-e001-p23-c0005",
           "kind": "dialogue",
           "speaker": "BullyQuy",
-          "text": "\\cbm Một cục đá chùi đít ngẫu nhiên\nnào đó cũng có thể biến thành\nkhiên…",
+          "text": "Một cục đá chùi đít\nngẫu nhiên nào đó cũng\ncó thể biến thành khiên…",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 23 / Lệnh 7"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 23 / Lệnh 5"
+        },
+        {
+          "id": "m036-e001-p23-c0009",
+          "kind": "dialogue",
+          "speaker": "BullyQuy",
+          "text": "GÌ KỲ VẬY TRỜI?",
+          "face": "BullyQuy_Thuongphuc_Emote.png",
+          "faceName": "BullyQuy_Thuongphuc_Emote",
+          "faceIndex": 1,
+          "pop": true,
+          "popTarget": 2,
+          "background": 0,
+          "position": 2,
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 23 / Lệnh 9"
         },
         {
           "id": "m036-e001-p23-c0011",
           "kind": "dialogue",
           "speaker": "BullyQuy",
-          "text": "\\cbm GÌ KỲ VẬY TRỜI?",
+          "text": "Ta không chấp nhận\nđây là Best Ending!!",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
-          "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "faceIndex": 3,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
           "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 23 / Lệnh 11"
         },
         {
-          "id": "m036-e001-p23-c0013",
+          "id": "m036-e001-p23-c0014",
           "kind": "dialogue",
           "speaker": "BullyQuy",
-          "text": "\\cbm Ta không chấp nhận đây là Best\nEnding!!",
+          "text": "Đi tìm Ending khác mau!!",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 3,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 23 / Lệnh 13"
-        },
-        {
-          "id": "m036-e001-p23-c0016",
-          "kind": "dialogue",
-          "speaker": "BullyQuy",
-          "text": "\\cbm Đi tìm Ending khác mau!!",
-          "face": "BullyQuy_Thuongphuc_Emote.png",
-          "faceName": "BullyQuy_Thuongphuc_Emote",
-          "faceIndex": 3,
-          "pop": false,
-          "popTarget": null,
-          "background": 0,
-          "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 23 / Lệnh 16"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 23 / Lệnh 14"
         }
       ],
       "mapId": 36,
@@ -24648,29 +24704,43 @@ window.WCF_DIALOGUE_DATA = {
       "end": "Hết nội dung của event/page này",
       "frames": [
         {
-          "id": "m036-e001-p24-c0007",
+          "id": "m036-e001-p24-c0005",
           "kind": "dialogue",
-          "speaker": "",
-          "text": "\\cbm [PLACEHOLDER SPRITE/FACE:\nDROSALYA]",
+          "speaker": "Hải Quỳ",
+          "text": "[PLACEHOLDER SPRITE/FACE:\nDROSALYA]",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 0,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 24 / Lệnh 7"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 24 / Lệnh 5"
+        },
+        {
+          "id": "m036-e001-p24-c0008",
+          "kind": "dialogue",
+          "speaker": "Hải Quỳ",
+          "text": "Ôi, cháu gái yêu quý của ta!",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
+          "pop": true,
+          "popTarget": 0,
+          "background": 0,
+          "position": 2,
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 24 / Lệnh 8"
         },
         {
           "id": "m036-e001-p24-c0010",
           "kind": "dialogue",
-          "speaker": "",
-          "text": "\\cbm Ôi, cháu gái yêu quý của ta!",
+          "speaker": "Hải Quỳ",
+          "text": "…",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 0,
           "background": 0,
           "position": 2,
           "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 24 / Lệnh 10"
@@ -24678,13 +24748,13 @@ window.WCF_DIALOGUE_DATA = {
         {
           "id": "m036-e001-p24-c0012",
           "kind": "dialogue",
-          "speaker": "",
-          "text": "\\cbm …",
+          "speaker": "Hải Quỳ",
+          "text": "Gương mặt đó là sao thế?",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 0,
           "background": 0,
           "position": 2,
           "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 24 / Lệnh 12"
@@ -24692,13 +24762,13 @@ window.WCF_DIALOGUE_DATA = {
         {
           "id": "m036-e001-p24-c0014",
           "kind": "dialogue",
-          "speaker": "",
-          "text": "\\cbm Gương mặt đó là sao thế?",
+          "speaker": "Hải Quỳ",
+          "text": "Cháu quên ta rồi sao?",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 0,
           "background": 0,
           "position": 2,
           "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 24 / Lệnh 14"
@@ -24706,142 +24776,128 @@ window.WCF_DIALOGUE_DATA = {
         {
           "id": "m036-e001-p24-c0016",
           "kind": "dialogue",
-          "speaker": "",
-          "text": "\\cbm Cháu quên ta rồi sao?",
+          "speaker": "Hải Quỳ",
+          "text": "Là bà ngoại yêu dấu, Drosalya\ncủa cháu đây!",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 0,
           "background": 0,
           "position": 2,
           "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 24 / Lệnh 16"
         },
         {
-          "id": "m036-e001-p24-c0018",
+          "id": "m036-e001-p24-c0019",
           "kind": "dialogue",
-          "speaker": "",
-          "text": "\\cbm Là bà ngoại yêu dấu, Drosalya\ncủa cháu đây!",
+          "speaker": "Hải Quỳ",
+          "text": "Cháu quên cũng phải thôi",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 0,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 24 / Lệnh 18"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 24 / Lệnh 19"
         },
         {
           "id": "m036-e001-p24-c0021",
           "kind": "dialogue",
-          "speaker": "",
-          "text": "\\cbm Cháu quên cũng phải thôi",
+          "speaker": "Hải Quỳ",
+          "text": "Ta đã lặn mất tăm mà không nói\nlời nào mà.",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 0,
           "background": 0,
           "position": 2,
           "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 24 / Lệnh 21"
         },
         {
-          "id": "m036-e001-p24-c0023",
+          "id": "m036-e001-p24-c0024",
           "kind": "dialogue",
-          "speaker": "",
-          "text": "\\cbm Ta đã lặn mất tăm mà không nói\nlời nào mà.",
+          "speaker": "Hải Quỳ",
+          "text": "Chưa kể là cháu vẫn đang sử\ndụng thứ “thuốc” ấy.",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 0,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 24 / Lệnh 23"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 24 / Lệnh 24"
         },
         {
-          "id": "m036-e001-p24-c0026",
+          "id": "m036-e001-p24-c0027",
           "kind": "dialogue",
-          "speaker": "",
-          "text": "\\cbm Chưa kể là cháu vẫn đang sử\ndụng thứ “thuốc” ấy.",
+          "speaker": "Hải Quỳ",
+          "text": "Ta ghét thứ “thuốc” đó thế\nkhông biết!",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 0,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 24 / Lệnh 26"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 24 / Lệnh 27"
         },
         {
-          "id": "m036-e001-p24-c0029",
+          "id": "m036-e001-p24-c0030",
           "kind": "dialogue",
-          "speaker": "",
-          "text": "\\cbm Ta ghét thứ “thuốc” đó thế\nkhông biết!",
+          "speaker": "Hải Quỳ",
+          "text": "Làm cháu quên cả gốc gác của\nmình!",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 0,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 24 / Lệnh 29"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 24 / Lệnh 30"
         },
         {
-          "id": "m036-e001-p24-c0032",
+          "id": "m036-e001-p24-c0033",
           "kind": "dialogue",
-          "speaker": "",
-          "text": "\\cbm Làm cháu quên cả gốc gác của\nmình!",
+          "speaker": "Hải Quỳ",
+          "text": "Nên là để ta “hint” nhẹ cho\ncháu gái yêu quý nè!",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 0,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 24 / Lệnh 32"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 24 / Lệnh 33"
         },
         {
-          "id": "m036-e001-p24-c0035",
+          "id": "m036-e001-p24-c0036",
           "kind": "dialogue",
-          "speaker": "",
-          "text": "\\cbm Nên là để ta “hint” nhẹ cho\ncháu gái yêu quý nè!",
+          "speaker": "Hải Quỳ",
+          "text": "Ta có để lại một món quà cho\ncháu ở tiệm sách cũ đó!",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 0,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 24 / Lệnh 35"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 24 / Lệnh 36"
         },
         {
-          "id": "m036-e001-p24-c0038",
+          "id": "m036-e001-p24-c0039",
           "kind": "dialogue",
-          "speaker": "",
-          "text": "\\cbm Ta có để lại một món quà cho\ncháu ở tiệm sách cũ đó!",
+          "speaker": "Hải Quỳ",
+          "text": "Đến đó mà nhận lấy món quà đặc\nbiệt của ta đi!!",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 0,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 24 / Lệnh 38"
-        },
-        {
-          "id": "m036-e001-p24-c0041",
-          "kind": "dialogue",
-          "speaker": "",
-          "text": "\\cbm Đến đó mà nhận lấy món quà đặc\nbiệt của ta đi!!",
-          "face": "",
-          "faceName": "",
-          "faceIndex": 0,
-          "pop": false,
-          "popTarget": null,
-          "background": 0,
-          "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 24 / Lệnh 41"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 24 / Lệnh 39"
         }
       ],
       "mapId": 36,
@@ -24857,46 +24913,46 @@ window.WCF_DIALOGUE_DATA = {
       "end": "Hết nội dung của event/page này",
       "frames": [
         {
-          "id": "m036-e001-p25-c0006",
+          "id": "m036-e001-p25-c0005",
           "kind": "dialogue",
           "speaker": "BullyQuy",
-          "text": "\\cbm May cho ngươi nhé.",
+          "text": "May cho ngươi nhé.",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 25 / Lệnh 6"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 25 / Lệnh 5"
         },
         {
-          "id": "m036-e001-p25-c0008",
+          "id": "m036-e001-p25-c0007",
           "kind": "dialogue",
           "speaker": "BullyQuy",
-          "text": "\\cbm Leo dù là ma cà rồng nhưng\nđang tại chức Vệ Thần Không\nGian.",
+          "text": "Leo dù là ma cà rồng nhưng\nđang tại chức Vệ Thần Không\nGian.",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 25 / Lệnh 8"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 25 / Lệnh 7"
         },
         {
-          "id": "m036-e001-p25-c0012",
+          "id": "m036-e001-p25-c0011",
           "kind": "dialogue",
           "speaker": "BullyQuy",
-          "text": "\\cbm Nên viên đá phong thủy không\nthể thanh trừng hắn, thậm chí\ncòn bị Leo hút ngược sức mạnh.",
+          "text": "Nên viên đá phong thủy không\nthể thanh trừng hắn, thậm chí\ncòn bị Leo hút ngược sức mạnh.",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 25 / Lệnh 12"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 25 / Lệnh 11"
         }
       ],
       "mapId": 36,
@@ -24912,60 +24968,60 @@ window.WCF_DIALOGUE_DATA = {
       "end": "Hết nội dung của event/page này",
       "frames": [
         {
-          "id": "m036-e001-p26-c0006",
+          "id": "m036-e001-p26-c0005",
           "kind": "dialogue",
           "speaker": "BullyQuy",
-          "text": "\\cbm Ngươi đầu óc đơn giản thật đó.",
+          "text": "Ngươi đầu óc đơn giản thật đó.",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 26 / Lệnh 6"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 26 / Lệnh 5"
         },
         {
-          "id": "m036-e001-p26-c0008",
+          "id": "m036-e001-p26-c0007",
           "kind": "dialogue",
           "speaker": "BullyQuy",
-          "text": "\\cbm Vì nó có hình hạt cà phê mà\nngươi ngay lập tức mua, không\nmảy may nghĩ về công dụng của",
+          "text": "Vì nó có hình hạt cà phê mà\nngươi ngay lập tức mua",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 26 / Lệnh 8"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 26 / Lệnh 7"
         },
         {
-          "id": "m036-e001-p26-c0012",
+          "id": "m036-e001-p26-c0010",
           "kind": "dialogue",
           "speaker": "BullyQuy",
-          "text": "\\cbm đá phong thủy.",
+          "text": "không mảy may nghĩ về\ncông dụng của đá phong thủy.",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 26 / Lệnh 12"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 26 / Lệnh 10"
         },
         {
-          "id": "m036-e001-p26-c0014",
+          "id": "m036-e001-p26-c0013",
           "kind": "dialogue",
           "speaker": "BullyQuy",
-          "text": "\\cbm Thà rằng ngươi tặng cà phê hay\nmáy pha cà phê đi.",
+          "text": "Thà rằng ngươi tặng cà phê\nhay máy pha cà phê đi.",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 26 / Lệnh 14"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 26 / Lệnh 13"
         }
       ],
       "mapId": 36,
@@ -24981,46 +25037,46 @@ window.WCF_DIALOGUE_DATA = {
       "end": "Hết nội dung của event/page này",
       "frames": [
         {
-          "id": "m036-e001-p27-c0006",
+          "id": "m036-e001-p27-c0005",
           "kind": "dialogue",
           "speaker": "BullyQuy",
-          "text": "\\cbm Đến cả một viên ngọc cũng có\nthể biến thành một chiếc\nkhiên…",
+          "text": "Đến cả một viên ngọc cũng có\nthể biến thành một chiếc\nkhiên…",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 27 / Lệnh 6"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 27 / Lệnh 5"
         },
         {
-          "id": "m036-e001-p27-c0010",
+          "id": "m036-e001-p27-c0009",
           "kind": "dialogue",
           "speaker": "BullyQuy",
-          "text": "\\cbm Đừng nói đến cả một cục đá ven\nđường cũng thế nhé?",
+          "text": "Đừng nói đến cả một cục đá\nven đường cũng thế nhé?",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 27 / Lệnh 10"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 27 / Lệnh 9"
         },
         {
-          "id": "m036-e001-p27-c0013",
+          "id": "m036-e001-p27-c0012",
           "kind": "dialogue",
           "speaker": "BullyQuy",
-          "text": "\\cbm Èo, chán quá, tặng cho nó món\nkhác đi.",
+          "text": "Èo, chán quá, tặng cho nó món\nkhác đi.",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 27 / Lệnh 13"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 27 / Lệnh 12"
         }
       ],
       "mapId": 36,
@@ -25036,60 +25092,60 @@ window.WCF_DIALOGUE_DATA = {
       "end": "Hết nội dung của event/page này",
       "frames": [
         {
-          "id": "m036-e001-p28-c0006",
+          "id": "m036-e001-p28-c0005",
           "kind": "dialogue",
           "speaker": "BullyQuy",
-          "text": "\\cbm Ai mà ngờ một viên đá phong\nthủy lại có thể lưu trữ phép\nthuật.",
+          "text": "Ai mà ngờ một viên đá phong\nthủy lại có thể lưu trữ phép\nthuật.",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 28 / Lệnh 6"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 28 / Lệnh 5"
         },
         {
-          "id": "m036-e001-p28-c0010",
+          "id": "m036-e001-p28-c0009",
           "kind": "dialogue",
           "speaker": "BullyQuy",
-          "text": "\\cbm Giống cuốn sách phép ghê ha!",
+          "text": "Giống cuốn sách phép ghê ha!",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 3,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 28 / Lệnh 10"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 28 / Lệnh 9"
         },
         {
-          "id": "m036-e001-p28-c0012",
+          "id": "m036-e001-p28-c0011",
           "kind": "dialogue",
           "speaker": "BullyQuy",
-          "text": "\\cbm Nhưng nghe ta nói này: Ma\nvương phải có áo choàng!",
+          "text": "Nhưng nghe ta nói này: Ma\nvương phải có áo choàng!",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 3,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 28 / Lệnh 12"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 28 / Lệnh 11"
         },
         {
-          "id": "m036-e001-p28-c0015",
+          "id": "m036-e001-p28-c0014",
           "kind": "dialogue",
           "speaker": "BullyQuy",
-          "text": "\\cbm Ta nhớ Leo biết chỗ bán áo\nchoàng hay lắm. Đi hỏi hắn thử\nxem.",
+          "text": "Ta nhớ Leo biết chỗ bán áo\nchoàng hay lắm. Đi hỏi hắn thử\nxem.",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 2,
           "background": 0,
           "position": 2,
-          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 28 / Lệnh 15"
+          "source": "Map036 / Event 1 SYS-AFTER-ENDING-HINT-ROUTER [E001] / Trang 28 / Lệnh 14"
         }
       ],
       "mapId": 36,
@@ -29698,11 +29754,11 @@ window.WCF_DIALOGUE_DATA = {
         {
           "id": "m037-e001-p02-c0029",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
+          "speaker": "",
           "text": "\\cbm Lưng tôi dán chặt lên giường,\nkhông nhúc nhích nổi. Aira có\nchắc là bả nấu được không vậy?",
-          "face": "HaiQuy_Thuongphuc_Emote.png",
-          "faceName": "HaiQuy_Thuongphuc_Emote",
-          "faceIndex": 3,
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
@@ -29755,7 +29811,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m037-e001-p02-c0042",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "\\cbm Có chắc là Aira không trêu Leo\nkhông đấy?",
+          "text": "\\cbm Có chắc là Aira không\ntrêu Leo không đấy?",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
           "faceIndex": 5,
@@ -29794,7 +29850,7 @@ window.WCF_DIALOGUE_DATA = {
           "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 2 / Lệnh 48"
         },
         {
-          "id": "m037-e001-p02-c0052",
+          "id": "m037-e001-p02-c0053",
           "kind": "dialogue",
           "speaker": "",
           "text": "\\cbm Bên cạnh tôi là ba chiếc mâm\nxếp chồng, mỗi mâm năm tô mì cay.",
@@ -29805,10 +29861,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 2 / Lệnh 52"
+          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 2 / Lệnh 53"
         },
         {
-          "id": "m037-e001-p02-c0055",
+          "id": "m037-e001-p02-c0056",
           "kind": "dialogue",
           "speaker": "",
           "text": "\\cbm Tôi vừa xem anime vừa ăn\nvà dùng ma thuật phân tích\ntừng công thức.",
@@ -29819,13 +29875,13 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 2 / Lệnh 55"
+          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 2 / Lệnh 56"
         },
         {
-          "id": "m037-e001-p02-c0059",
+          "id": "m037-e001-p02-c0062",
           "kind": "dialogue",
           "speaker": "",
-          "text": "\\cbm Tô thứ chín… rồi tô thứ mười.\nMắt tôi díp lại. Aira ơi, có\ngì gọi tớ dậy nhé… tớ chợp mắt",
+          "text": "\\cbm Oáp… sao buồn ngủ thế nhỉ?",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -29833,13 +29889,13 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 2 / Lệnh 59"
+          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 2 / Lệnh 62"
         },
         {
-          "id": "m037-e001-p02-c0063",
+          "id": "m037-e001-p02-c0066",
           "kind": "dialogue",
           "speaker": "",
-          "text": "\\cbm một lát.",
+          "text": "\\cbm Xong tô mì thứ chín rồi…\nHải sản ngon ghê…",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -29847,10 +29903,38 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 2 / Lệnh 63"
+          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 2 / Lệnh 66"
         },
         {
-          "id": "m037-e001-p02-c0077",
+          "id": "m037-e001-p02-c0070",
+          "kind": "dialogue",
+          "speaker": "",
+          "text": "\\cbm Tô mì thứ mười…\nBò Wagyu hả…",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
+          "pop": false,
+          "popTarget": null,
+          "background": 0,
+          "position": 2,
+          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 2 / Lệnh 70"
+        },
+        {
+          "id": "m037-e001-p02-c0074",
+          "kind": "dialogue",
+          "speaker": "",
+          "text": "\\cbm Mắt tôi díp lại. Aira ơi,\ncó gì gọi tớ dậy nhé…\ntớ chợp mắt một lát.",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
+          "pop": false,
+          "popTarget": null,
+          "background": 0,
+          "position": 2,
+          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 2 / Lệnh 74"
+        },
+        {
+          "id": "m037-e001-p02-c0091",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "\\cbm Dậy coi con âm binh!!",
@@ -29861,10 +29945,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 2 / Lệnh 77"
+          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 2 / Lệnh 91"
         },
         {
-          "id": "m037-e001-p02-c0079",
+          "id": "m037-e001-p02-c0093",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
           "text": "\\cbm Ưm… cho nướng thêm năm phút\nnữa…",
@@ -29875,10 +29959,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 2 / Lệnh 79"
+          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 2 / Lệnh 93"
         },
         {
-          "id": "m037-e001-p02-c0082",
+          "id": "m037-e001-p02-c0096",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "\\cbm Không có năm phút gì hết! Dậy\ncoi!!",
@@ -29889,10 +29973,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 2 / Lệnh 82"
+          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 2 / Lệnh 96"
         },
         {
-          "id": "m037-e001-p02-c0085",
+          "id": "m037-e001-p02-c0099",
           "kind": "dialogue",
           "speaker": "",
           "text": "\\cbm Chiếc miệng sau đầu dùng hết\nlực hất tung tôi khỏi giường.",
@@ -29903,10 +29987,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 2 / Lệnh 85"
+          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 2 / Lệnh 99"
         },
         {
-          "id": "m037-e001-p02-c0088",
+          "id": "m037-e001-p02-c0102",
           "kind": "dialogue",
           "speaker": "",
           "text": "\\cbm Tôi lảo đảo bước vào nhà vệ sinh.",
@@ -29917,10 +30001,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 2 / Lệnh 88"
+          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 2 / Lệnh 102"
         },
         {
-          "id": "m037-e001-p02-c0091",
+          "id": "m037-e001-p02-c0105",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
           "text": "\\cbm Ồ, nay là Giáng sinh rồi à…\nTôi đã ngủ một mạch đến…\nGIÁNG SINH?!",
@@ -29931,10 +30015,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 2 / Lệnh 91"
+          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 2 / Lệnh 105"
         },
         {
-          "id": "m037-e001-p02-c0095",
+          "id": "m037-e001-p02-c0109",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
           "text": "\\cbm Chết rồi!! Còn vài tiếng nữa\nlà đến tiệc! Chìa khóa dịch\nchuyển đâu rồi?!",
@@ -29945,10 +30029,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 2 / Lệnh 95"
+          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 2 / Lệnh 109"
         },
         {
-          "id": "m037-e001-p02-c0099",
+          "id": "m037-e001-p02-c0113",
           "kind": "dialogue",
           "speaker": "",
           "text": "\\cbm Bên giường là chai Sting 20\nlít, túi đi chợ, trang phục,\nchìa khóa dịch chuyển và tờ công thức.",
@@ -29959,10 +30043,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 2 / Lệnh 99"
+          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 2 / Lệnh 113"
         },
         {
-          "id": "m037-e001-p02-c0103",
+          "id": "m037-e001-p02-c0117",
           "kind": "dialogue",
           "speaker": "",
           "text": "\\cbm Tôi túm lấy mọi\nthứ.",
@@ -29973,10 +30057,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 2 / Lệnh 103"
+          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 2 / Lệnh 117"
         },
         {
-          "id": "m037-e001-p02-c0107",
+          "id": "m037-e001-p02-c0121",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
           "text": "\\cbm Không phải bộ này…",
@@ -29987,10 +30071,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 2 / Lệnh 107"
+          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 2 / Lệnh 121"
         },
         {
-          "id": "m037-e001-p02-c0110",
+          "id": "m037-e001-p02-c0124",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "\\cbm Bộ này xấu quá.",
@@ -30001,10 +30085,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 2 / Lệnh 110"
+          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 2 / Lệnh 124"
         },
         {
-          "id": "m037-e001-p02-c0113",
+          "id": "m037-e001-p02-c0127",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
           "text": "\\cbm Đồng ý.",
@@ -30015,10 +30099,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 2 / Lệnh 113"
+          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 2 / Lệnh 127"
         },
         {
-          "id": "m037-e001-p02-c0116",
+          "id": "m037-e001-p02-c0130",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
           "text": "\\cbm Bộ này ổn này!!",
@@ -30029,10 +30113,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 2 / Lệnh 116"
+          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 2 / Lệnh 130"
         },
         {
-          "id": "m037-e001-p02-c0118",
+          "id": "m037-e001-p02-c0132",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
           "text": "\\cbm Ủa mà nguyên liệu đâu?",
@@ -30043,10 +30127,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 2 / Lệnh 118"
+          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 2 / Lệnh 132"
         },
         {
-          "id": "m037-e001-p02-c0120",
+          "id": "m037-e001-p02-c0134",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "\\cbm Ta đã chuẩn bị hết rồi. Cả\nchai Sting 20 lít nữa.",
@@ -30057,7 +30141,7 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 2 / Lệnh 120"
+          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 2 / Lệnh 134"
         }
       ],
       "mapId": 37,
@@ -30090,7 +30174,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m037-e001-p03-c0023",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "\\cbm Chết rồi!! Vỡ kế hoạch rồi!!\nNửa bên kia của tôi ơi!! SAO\nKHÔNG GỌI TÔI DẬY?! Còn vài",
+          "text": "\\cbm Chết rồi!! Vỡ kế hoạch rồi!!\nNửa bên kia của tôi ơi!! SAO\nKHÔNG GỌI TÔI DẬY?!",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
           "faceIndex": 3,
@@ -30104,7 +30188,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m037-e001-p03-c0027",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "\\cbm tiếng nữa là đến tiệc Giáng\nsinh trong văn phòng rồi!!",
+          "text": "\\cbm Còn vài tiếng nữa là\nđến tiệc Giáng sinh trong\nvăn phòng rồi!!",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
           "faceIndex": 3,
@@ -30115,10 +30199,10 @@ window.WCF_DIALOGUE_DATA = {
           "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 3 / Lệnh 27"
         },
         {
-          "id": "m037-e001-p03-c0030",
+          "id": "m037-e001-p03-c0031",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "\\cbm Giờ này thì làm sao mà kịp bắt\nxe đến văn phòng được?! Chìa\nkhóa dịch chuyển đâu rồi…!! Nó",
+          "text": "\\cbm Giờ này thì làm sao mà\nkịp bắt xe đến văn phòng được?!\nChìa khóa dịch chuyển đâu rồi…!!",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
           "faceIndex": 3,
@@ -30126,13 +30210,13 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 3 / Lệnh 30"
+          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 3 / Lệnh 31"
         },
         {
-          "id": "m037-e001-p03-c0034",
+          "id": "m037-e001-p03-c0035",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "\\cbm nằm ở đâu vậy?!",
+          "text": "\\cbm Nó nằm ở đâu vậy?!",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
           "faceIndex": 3,
@@ -30140,10 +30224,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 3 / Lệnh 34"
+          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 3 / Lệnh 35"
         },
         {
-          "id": "m037-e001-p03-c0037",
+          "id": "m037-e001-p03-c0038",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
           "text": "\\cbm Mình còn chưa chuẩn bị trang\nphục nữa!! Nên mặc bộ nào\nđây!!",
@@ -30154,10 +30238,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 3 / Lệnh 37"
+          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 3 / Lệnh 38"
         },
         {
-          "id": "m037-e001-p03-c0042",
+          "id": "m037-e001-p03-c0043",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
           "text": "\\cbm Cũng không phải bộ này nốt!!",
@@ -30168,10 +30252,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 3 / Lệnh 42"
+          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 3 / Lệnh 43"
         },
         {
-          "id": "m037-e001-p03-c0045",
+          "id": "m037-e001-p03-c0046",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
           "text": "\\cbm Bộ này ổn này!!",
@@ -30182,10 +30266,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 3 / Lệnh 45"
+          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 3 / Lệnh 46"
         },
         {
-          "id": "m037-e001-p03-c0047",
+          "id": "m037-e001-p03-c0048",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
           "text": "\\cbm Ý chết! Suýt nữa là quên hộp\nquà!",
@@ -30196,7 +30280,7 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 3 / Lệnh 47"
+          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 3 / Lệnh 48"
         }
       ],
       "mapId": 37,
@@ -30229,7 +30313,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m037-e001-p04-c0023",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "\\cbm Chết rồi!! Vỡ kế hoạch rồi!!\nNửa bên kia của tôi ơi!! SAO\nKHÔNG GỌI TÔI DẬY?! Còn vài",
+          "text": "\\cbm Chết rồi!! Vỡ kế hoạch rồi!!\nNửa bên kia của tôi ơi!! SAO\nKHÔNG GỌI TÔI DẬY?!",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
           "faceIndex": 3,
@@ -30243,7 +30327,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m037-e001-p04-c0027",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "\\cbm tiếng nữa là đến tiệc Giáng\nsinh trong văn phòng rồi!!",
+          "text": "\\cbm Còn vài tiếng nữa là\nđến tiệc Giáng sinh trong\nvăn phòng rồi!!",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
           "faceIndex": 3,
@@ -30254,10 +30338,10 @@ window.WCF_DIALOGUE_DATA = {
           "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 4 / Lệnh 27"
         },
         {
-          "id": "m037-e001-p04-c0030",
+          "id": "m037-e001-p04-c0031",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "\\cbm Giờ này thì làm sao mà kịp bắt\nxe đến văn phòng được?! Chìa\nkhóa dịch chuyển đâu rồi…!! Nó",
+          "text": "\\cbm Giờ này thì làm sao mà\nkịp bắt xe đến văn phòng được?!",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
           "faceIndex": 3,
@@ -30265,13 +30349,13 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 4 / Lệnh 30"
+          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 4 / Lệnh 31"
         },
         {
           "id": "m037-e001-p04-c0034",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "\\cbm nằm ở đâu vậy?!",
+          "text": "\\cbm Chìa khóa dịch chuyển\nđâu rồi…!! Nó nằm ở đâu vậy?!",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
           "faceIndex": 3,
@@ -30282,10 +30366,10 @@ window.WCF_DIALOGUE_DATA = {
           "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 4 / Lệnh 34"
         },
         {
-          "id": "m037-e001-p04-c0037",
+          "id": "m037-e001-p04-c0038",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "\\cbm Mình còn chưa chuẩn bị trang\nphục nữa!! Nên mặc bộ nào\nđây!!",
+          "text": "\\cbm Mình còn chưa chuẩn bị trang\nphục nữa!!",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
           "faceIndex": 3,
@@ -30293,13 +30377,13 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 4 / Lệnh 37"
+          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 4 / Lệnh 38"
         },
         {
           "id": "m037-e001-p04-c0042",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "\\cbm Cũng không phải bộ này nốt!!",
+          "text": "\\cbm Nên mặc bộ nào\nđây!! Cũng không phải bộ này\nnốt!!",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
           "faceIndex": 5,
@@ -30310,7 +30394,7 @@ window.WCF_DIALOGUE_DATA = {
           "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 4 / Lệnh 42"
         },
         {
-          "id": "m037-e001-p04-c0045",
+          "id": "m037-e001-p04-c0047",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
           "text": "\\cbm Bộ này ổn này!!",
@@ -30321,13 +30405,13 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 4 / Lệnh 45"
+          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 4 / Lệnh 47"
         },
         {
-          "id": "m037-e001-p04-c0047",
+          "id": "m037-e001-p04-c0049",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "\\cbm Ý chết! Suýt nữa là quên hộp\nquà!",
+          "text": "\\cbm Ý chết!\nSuýt nữa là quên hộp quà!",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
           "faceIndex": 3,
@@ -30335,7 +30419,7 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 4 / Lệnh 47"
+          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 4 / Lệnh 49"
         }
       ],
       "mapId": 37,
@@ -30424,7 +30508,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m037-e001-p05-c0028",
           "kind": "dialogue",
           "speaker": "",
-          "text": "\\cbm với áo choàng tàng hình. Càng\ntưởng tượng, tâm trí tôi càng\nđược xoa dịu, cảm thấy đỡ căng",
+          "text": "\\cbm với áo choàng tàng hình. Càng\ntưởng tượng, tâm trí tôi càng\nđược xoa dịu",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -30438,7 +30522,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m037-e001-p05-c0032",
           "kind": "dialogue",
           "speaker": "",
-          "text": "\\cbm thẳng hơn đôi chút.",
+          "text": "\\cbm cảm thấy đỡ căng thẳng\nhơn đôi chút.",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -30449,7 +30533,7 @@ window.WCF_DIALOGUE_DATA = {
           "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 5 / Lệnh 32"
         },
         {
-          "id": "m037-e001-p05-c0034",
+          "id": "m037-e001-p05-c0035",
           "kind": "dialogue",
           "speaker": "",
           "text": "\\cbm Oáp….Sao buồn ngủ thế nhỉ.",
@@ -30460,13 +30544,13 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 5 / Lệnh 34"
+          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 5 / Lệnh 35"
         },
         {
-          "id": "m037-e001-p05-c0036",
+          "id": "m037-e001-p05-c0037",
           "kind": "dialogue",
           "speaker": "",
-          "text": "\\cbm Tôi dự tính là sẽ đi tuần tra\nrồi chợt nhớ ra là mình đang\nđược nghỉ phép. Thế là tôi",
+          "text": "\\cbm Tôi dự tính là sẽ đi tuần tra\nrồi chợt nhớ ra là mình đang\nđược nghỉ phép.",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -30474,13 +30558,13 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 5 / Lệnh 36"
+          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 5 / Lệnh 37"
         },
         {
-          "id": "m037-e001-p05-c0040",
+          "id": "m037-e001-p05-c0041",
           "kind": "dialogue",
           "speaker": "",
-          "text": "\\cbm không do dự mà nhảy tọt lên\ngiường và đắp chăn đi ngủ.",
+          "text": "\\cbm Thế là tôi không do dự\nmà nhảy tọt lên giường\nvà đắp chăn đi ngủ.",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -30488,10 +30572,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 5 / Lệnh 40"
+          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 5 / Lệnh 41"
         },
         {
-          "id": "m037-e001-p05-c0043",
+          "id": "m037-e001-p05-c0045",
           "kind": "dialogue",
           "speaker": "",
           "text": "\\cbm Ba ngày vừa rồi quả là mệt mỏi\nmà…Kỳ nghỉ phép\nnày….thật…xứng….đáng……",
@@ -30502,10 +30586,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 5 / Lệnh 43"
+          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 5 / Lệnh 45"
         },
         {
-          "id": "m037-e001-p05-c0047",
+          "id": "m037-e001-p05-c0049",
           "kind": "dialogue",
           "speaker": "",
           "text": "\\cbm Nhớ…đánh thức…bọn mình\ndậy…trước giáng sinh nha…nửa\nbên kia…",
@@ -30516,13 +30600,13 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 5 / Lệnh 47"
+          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 5 / Lệnh 49"
         },
         {
-          "id": "m037-e001-p05-c0053",
+          "id": "m037-e001-p05-c0055",
           "kind": "dialogue",
           "speaker": "",
-          "text": "\\cbm Tôi chỉnh lại nơ trên chiếc\ntúi giấy đựng cà phê. Mặc dù\ncòn vài ngày nữa mới tới buổi",
+          "text": "\\cbm Tôi chỉnh lại nơ trên chiếc\ntúi giấy đựng cà phê.",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -30530,13 +30614,13 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 5 / Lệnh 53"
+          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 5 / Lệnh 55"
         },
         {
-          "id": "m037-e001-p05-c0057",
+          "id": "m037-e001-p05-c0058",
           "kind": "dialogue",
           "speaker": "",
-          "text": "\\cbm tiệc giáng sinh nhưng không\nbiết vì sao mà tôi cứ có cảm\ngiác là bữa tiệc sẽ diễn ra",
+          "text": "\\cbm Mặc dù còn vài ngày nữa\nmới tới buổi tiệc giáng sinh\nnhưng không biết vì sao mà\ntôi cứ có cảm giác",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -30544,13 +30628,13 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 5 / Lệnh 57"
+          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 5 / Lệnh 58"
         },
         {
-          "id": "m037-e001-p05-c0061",
+          "id": "m037-e001-p05-c0063",
           "kind": "dialogue",
           "speaker": "",
-          "text": "\\cbm vào ngày mai. Và điều đó khiến\ntim tôi đập thình thịch, tạo\ncảm giác lo lắng tột độ.",
+          "text": "\\cbm là bữa tiệc sẽ diễn ra vào\nngày mai. Và điều đó khiến\ntim tôi đập thình thịch, tạo\ncảm giác lo lắng tột độ.",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -30558,13 +30642,13 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 5 / Lệnh 61"
+          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 5 / Lệnh 63"
         },
         {
-          "id": "m037-e001-p05-c0065",
+          "id": "m037-e001-p05-c0068",
           "kind": "dialogue",
           "speaker": "",
-          "text": "\\cbm Nhưng khi nghĩ đến việc Kohi\nsẽ thích thú với túi cà phê,\ncảm giác lo lắng trong tôi tan",
+          "text": "\\cbm Nhưng khi nghĩ đến việc Kohi\nsẽ thích thú với túi cà phê",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -30572,27 +30656,13 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 5 / Lệnh 65"
-        },
-        {
-          "id": "m037-e001-p05-c0069",
-          "kind": "dialogue",
-          "speaker": "",
-          "text": "\\cbm biến đi một chút.",
-          "face": "",
-          "faceName": "",
-          "faceIndex": 0,
-          "pop": false,
-          "popTarget": null,
-          "background": 0,
-          "position": 2,
-          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 5 / Lệnh 69"
+          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 5 / Lệnh 68"
         },
         {
           "id": "m037-e001-p05-c0071",
           "kind": "dialogue",
           "speaker": "",
-          "text": "\\cbm Oáp….Sao buồn ngủ thế nhỉ.",
+          "text": "\\cbm cảm giác lo lắng trong\ntôi tan biến đi một chút.",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -30603,10 +30673,10 @@ window.WCF_DIALOGUE_DATA = {
           "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 5 / Lệnh 71"
         },
         {
-          "id": "m037-e001-p05-c0073",
+          "id": "m037-e001-p05-c0074",
           "kind": "dialogue",
           "speaker": "",
-          "text": "\\cbm Tôi dự tính là sẽ đi tuần tra\nrồi chợt nhớ ra là mình đang\nđược nghỉ phép. Thế là tôi",
+          "text": "\\cbm Oáp….Sao buồn ngủ thế nhỉ.",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -30614,13 +30684,13 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 5 / Lệnh 73"
+          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 5 / Lệnh 74"
         },
         {
-          "id": "m037-e001-p05-c0077",
+          "id": "m037-e001-p05-c0076",
           "kind": "dialogue",
           "speaker": "",
-          "text": "\\cbm không do dự mà nhảy tọt lên\ngiường và đắp chăn đi ngủ.",
+          "text": "\\cbm Tôi dự tính là sẽ đi tuần tra\nrồi chợt nhớ ra là mình đang\nđược nghỉ phép.",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -30628,13 +30698,13 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 5 / Lệnh 77"
+          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 5 / Lệnh 76"
         },
         {
           "id": "m037-e001-p05-c0080",
           "kind": "dialogue",
           "speaker": "",
-          "text": "\\cbm Ba ngày vừa rồi quả là mệt mỏi\nmà…Kỳ nghỉ phép\nnày….thật…xứng….đáng……",
+          "text": "\\cbm Thế là tôi không do dự\nmà nhảy tọt lên giường\nvà đắp chăn đi ngủ.",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -30648,7 +30718,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m037-e001-p05-c0084",
           "kind": "dialogue",
           "speaker": "",
-          "text": "\\cbm Nhớ…đánh thức…bọn mình\ndậy…trước giáng sinh nha…nửa\nbên kia…",
+          "text": "\\cbm Ba ngày vừa rồi quả là mệt mỏi\nmà…Kỳ nghỉ phép\nnày….thật…xứng….đáng……",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -30659,10 +30729,10 @@ window.WCF_DIALOGUE_DATA = {
           "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 5 / Lệnh 84"
         },
         {
-          "id": "m037-e001-p05-c0090",
+          "id": "m037-e001-p05-c0088",
           "kind": "dialogue",
           "speaker": "",
-          "text": "\\cbm Vài ngày nữa là tới buổi tiệc\ngiáng sinh mà tôi vẫn chưa đẽo\nđược cục đá chùi đít này. Đá",
+          "text": "\\cbm Nhớ…đánh thức…bọn mình\ndậy…trước giáng sinh nha…nửa\nbên kia…",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -30670,13 +30740,13 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 5 / Lệnh 90"
+          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 5 / Lệnh 88"
         },
         {
           "id": "m037-e001-p05-c0094",
           "kind": "dialogue",
           "speaker": "",
-          "text": "\\cbm gì đâu mà cứng chết đi được!\nKể cả tôi dùng máy đẽo đá đa\nchiều không gian mà tôi thó",
+          "text": "\\cbm Vài ngày nữa là tới buổi tiệc\ngiáng sinh mà tôi vẫn chưa đẽo\nđược cục đá chùi đít này.",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -30690,7 +30760,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m037-e001-p05-c0098",
           "kind": "dialogue",
           "speaker": "",
-          "text": "\\cbm được từ Hakase, vẫn không tài\nnào đẽo được. Càng nghĩ tới\nviệc không đẽo được cục đá,",
+          "text": "\\cbm Đá gì đâu mà cứng chết đi được!\nKể cả tôi dùng máy đẽo đá đa\nchiều không gian mà tôi thó",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -30704,7 +30774,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m037-e001-p05-c0102",
           "kind": "dialogue",
           "speaker": "",
-          "text": "\\cbm tim tôi càng đập thình thịch,\ntạo cảm giác lo lắng tột độ.",
+          "text": "\\cbm được từ Hakase, vẫn không tài\nnào đẽo được.",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -30718,7 +30788,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m037-e001-p05-c0105",
           "kind": "dialogue",
           "speaker": "",
-          "text": "\\cbm Chả lẽ tặng nguyên cục đá này\ncho Shylvie hả ta?",
+          "text": "\\cbm Càng nghĩ tới việc không đẽo\nđược cục đá, tim tôi càng đập\nthình thịch, tạo cảm giác\nlo lắng tột độ.",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -30729,7 +30799,21 @@ window.WCF_DIALOGUE_DATA = {
           "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 5 / Lệnh 105"
         },
         {
-          "id": "m037-e001-p05-c0108",
+          "id": "m037-e001-p05-c0110",
+          "kind": "dialogue",
+          "speaker": "",
+          "text": "\\cbm Chả lẽ tặng nguyên cục đá này\ncho Shylvie hả ta?",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
+          "pop": false,
+          "popTarget": null,
+          "background": 0,
+          "position": 2,
+          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 5 / Lệnh 110"
+        },
+        {
+          "id": "m037-e001-p05-c0113",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
           "text": "\\cbm Nửa bên kia của tôi ơi, còn\nthức không!",
@@ -30740,10 +30824,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 5 / Lệnh 108"
+          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 5 / Lệnh 113"
         },
         {
-          "id": "m037-e001-p05-c0111",
+          "id": "m037-e001-p05-c0116",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "\\cbm Gì vậy trời? Nửa đêm nửa hôm\nđánh thức người ta dậy làm gì?",
@@ -30754,10 +30838,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 5 / Lệnh 111"
+          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 5 / Lệnh 116"
         },
         {
-          "id": "m037-e001-p05-c0114",
+          "id": "m037-e001-p05-c0119",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
           "text": "\\cbm Tui cảm thấy hơi bất an một\nchút…Liệu có nên tặng nguyên\ncục đá này cho Shylvie không?",
@@ -30768,27 +30852,13 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 5 / Lệnh 114"
+          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 5 / Lệnh 119"
         },
         {
-          "id": "m037-e001-p05-c0118",
-          "kind": "dialogue",
-          "speaker": "Hải Quỳ",
-          "text": "\\cbm [ Q1 ]",
-          "face": "HaiQuy_Thuongphuc_Emote.png",
-          "faceName": "HaiQuy_Thuongphuc_Emote",
-          "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
-          "background": 0,
-          "position": 2,
-          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 5 / Lệnh 118"
-        },
-        {
-          "id": "m037-e001-p05-c0120",
+          "id": "m037-e001-p05-c0123",
           "kind": "dialogue",
           "speaker": "BullyQuy",
-          "text": "\\cbm Shylvie sẽ thích thôi, lo lắng\nchi vậy trời. Giờ thì ngủ dùm\ncái đi!",
+          "text": "\\cbm Shylvie sẽ thích thôi!\nLo lắng chi vậy trời.\nGiờ thì ngủ dùm cái đi!",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
@@ -30796,10 +30866,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 5 / Lệnh 120"
+          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 5 / Lệnh 123"
         },
         {
-          "id": "m037-e001-p05-c0124",
+          "id": "m037-e001-p05-c0127",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
           "text": "\\cbm Thiệt không?!",
@@ -30810,10 +30880,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 5 / Lệnh 124"
+          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 5 / Lệnh 127"
         },
         {
-          "id": "m037-e001-p05-c0126",
+          "id": "m037-e001-p05-c0129",
           "kind": "dialogue",
           "speaker": "BullyQuy",
           "text": "\\cbm Phiền quá đừng hỏi nữa!",
@@ -30824,10 +30894,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 5 / Lệnh 126"
+          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 5 / Lệnh 129"
         },
         {
-          "id": "m037-e001-p05-c0128",
+          "id": "m037-e001-p05-c0131",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
           "text": "\\cbm Aira không thân thiện tí nào\nhết!",
@@ -30838,27 +30908,13 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 5 / Lệnh 128"
-        },
-        {
-          "id": "m037-e001-p05-c0131",
-          "kind": "dialogue",
-          "speaker": "BullyQuy",
-          "text": "\\cbm Thân thiện gì với cái đứa\nnhiều chuyện như ngươi. Ngươi\ncứ lo lắng dư thừa, Shylvie",
-          "face": "BullyQuy_Thuongphuc_Emote.png",
-          "faceName": "BullyQuy_Thuongphuc_Emote",
-          "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
-          "background": 0,
-          "position": 2,
           "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 5 / Lệnh 131"
         },
         {
-          "id": "m037-e001-p05-c0135",
+          "id": "m037-e001-p05-c0134",
           "kind": "dialogue",
           "speaker": "BullyQuy",
-          "text": "\\cbm vốn là một đứa thích đá mà,\nnhiễu sự ghê.",
+          "text": "\\cbm Thân thiện gì với cái đứa\nnhiều chuyện như ngươi.",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
@@ -30866,10 +30922,24 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 5 / Lệnh 135"
+          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 5 / Lệnh 134"
         },
         {
-          "id": "m037-e001-p05-c0138",
+          "id": "m037-e001-p05-c0137",
+          "kind": "dialogue",
+          "speaker": "BullyQuy",
+          "text": "\\cbm Ngươi cứ lo lắng\ndư thừa, Shylvie vốn là một\nđứa thích đá mà, nhiễu sự ghê.",
+          "face": "BullyQuy_Thuongphuc_Emote.png",
+          "faceName": "BullyQuy_Thuongphuc_Emote",
+          "faceIndex": 1,
+          "pop": false,
+          "popTarget": null,
+          "background": 0,
+          "position": 2,
+          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 5 / Lệnh 137"
+        },
+        {
+          "id": "m037-e001-p05-c0141",
           "kind": "dialogue",
           "speaker": "",
           "text": "\\cbm Nhưng…",
@@ -30880,13 +30950,13 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 5 / Lệnh 138"
+          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 5 / Lệnh 141"
         },
         {
-          "id": "m037-e001-p05-c0140",
+          "id": "m037-e001-p05-c0143",
           "kind": "dialogue",
           "speaker": "BullyQuy",
-          "text": "\\cbm Không nhưng nhị gì hết! Đi\nngủ!",
+          "text": "\\cbm Không nhưng nhị gì hết!\nĐi ngủ!",
           "face": "BullyQuy_Thuongphuc_Emote.png",
           "faceName": "BullyQuy_Thuongphuc_Emote",
           "faceIndex": 1,
@@ -30894,10 +30964,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 5 / Lệnh 140"
+          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 5 / Lệnh 143"
         },
         {
-          "id": "m037-e001-p05-c0143",
+          "id": "m037-e001-p05-c0146",
           "kind": "dialogue",
           "speaker": "",
           "text": "\\cbm Aira lấy xúc tu bịt mắt và\nmiệng của tôi lại, cố ép tôi\nđi ngủ bằng vũ lực.",
@@ -30908,10 +30978,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 5 / Lệnh 143"
+          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 5 / Lệnh 146"
         },
         {
-          "id": "m037-e001-p05-c0147",
+          "id": "m037-e001-p05-c0150",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
           "text": "\\cbm Nhớ…buộc nơ…vô cục đá\nnha…Aira…",
@@ -30922,10 +30992,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 5 / Lệnh 147"
+          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 5 / Lệnh 150"
         },
         {
-          "id": "m037-e001-p05-c0162",
+          "id": "m037-e001-p05-c0165",
           "kind": "dialogue",
           "speaker": "",
           "text": "\\cbm Tôi mở mắt dậy và quay sang\nnhìn chiếc đồng hồ điện tử\ntreo trên tường.",
@@ -30936,10 +31006,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 5 / Lệnh 162"
+          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 5 / Lệnh 165"
         },
         {
-          "id": "m037-e001-p05-c0166",
+          "id": "m037-e001-p05-c0169",
           "kind": "dialogue",
           "speaker": "",
           "text": "\\cbm Ồ, nay là giáng sinh rồi à…",
@@ -30950,27 +31020,13 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 5 / Lệnh 166"
-        },
-        {
-          "id": "m037-e001-p05-c0168",
-          "kind": "dialogue",
-          "speaker": "",
-          "text": "\\cbm Tôi đã ngủ một mạch đến ngày\ngiáng sinh….Ngon thật đấy….",
-          "face": "",
-          "faceName": "",
-          "faceIndex": 0,
-          "pop": false,
-          "popTarget": null,
-          "background": 0,
-          "position": 2,
-          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 5 / Lệnh 168"
+          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 5 / Lệnh 169"
         },
         {
           "id": "m037-e001-p05-c0171",
           "kind": "dialogue",
           "speaker": "",
-          "text": "\\cbm Tôi…ngủ một mạch….đến…GIÁNG\nSINH?!",
+          "text": "\\cbm Tôi đã ngủ một mạch đến ngày\ngiáng sinh….Ngon thật đấy….",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -30984,7 +31040,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m037-e001-p05-c0174",
           "kind": "dialogue",
           "speaker": "",
-          "text": "\\cbm Chết rồi!! Vỡ kế hoạch rồi!!\nNửa bên kia của tôi ơi!! SAO\nKHÔNG GỌI TÔI DẬY?! Còn vài",
+          "text": "\\cbm Tôi…ngủ một mạch….đến…GIÁNG\nSINH?!",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -30995,10 +31051,10 @@ window.WCF_DIALOGUE_DATA = {
           "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 5 / Lệnh 174"
         },
         {
-          "id": "m037-e001-p05-c0178",
+          "id": "m037-e001-p05-c0177",
           "kind": "dialogue",
           "speaker": "",
-          "text": "\\cbm tiếng nữa là đến tiệc giáng\nsinh trong văn phòng rồi!!",
+          "text": "\\cbm Chết rồi!! Vỡ kế hoạch rồi!!\nNửa bên kia của tôi ơi!! SAO\nKHÔNG GỌI TÔI DẬY?!",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -31006,13 +31062,13 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 5 / Lệnh 178"
+          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 5 / Lệnh 177"
         },
         {
           "id": "m037-e001-p05-c0181",
           "kind": "dialogue",
           "speaker": "",
-          "text": "\\cbm Giờ này thì làm sao mà kịp bắt\nxe đến văn phòng được?! Chìa\nkhóa dịch chuyển đâu rồi…!! Nó",
+          "text": "\\cbm Còn vài tiếng nữa là\nđến tiệc giáng sinh trong\nvăn phòng rồi!!",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -31026,7 +31082,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m037-e001-p05-c0185",
           "kind": "dialogue",
           "speaker": "",
-          "text": "\\cbm nằm ở đâu vậy?!",
+          "text": "\\cbm Giờ này thì làm sao mà kịp bắt\nxe đến văn phòng được?!",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -31040,7 +31096,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m037-e001-p05-c0188",
           "kind": "dialogue",
           "speaker": "",
-          "text": "\\cbm Mình còn chưa chuẩn bị trang\nphục nữa!! Nên mặc bộ nào\nđây!!",
+          "text": "\\cbm Chìa khóa dịch chuyển đâu rồi…!!\nNó nằm ở đâu vậy?!",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -31054,7 +31110,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m037-e001-p05-c0192",
           "kind": "dialogue",
           "speaker": "",
-          "text": "\\cbm Không phải bộ này….",
+          "text": "\\cbm Mình còn chưa chuẩn bị trang\nphục nữa!! Nên mặc bộ nào\nđây!!",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -31065,7 +31121,21 @@ window.WCF_DIALOGUE_DATA = {
           "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 5 / Lệnh 192"
         },
         {
-          "id": "m037-e001-p05-c0195",
+          "id": "m037-e001-p05-c0196",
+          "kind": "dialogue",
+          "speaker": "",
+          "text": "\\cbm Không phải bộ này….",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
+          "pop": false,
+          "popTarget": null,
+          "background": 0,
+          "position": 2,
+          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 5 / Lệnh 196"
+        },
+        {
+          "id": "m037-e001-p05-c0199",
           "kind": "dialogue",
           "speaker": "",
           "text": "\\cbm Cũng không phải bộ này nốt!!",
@@ -31076,10 +31146,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 5 / Lệnh 195"
+          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 5 / Lệnh 199"
         },
         {
-          "id": "m037-e001-p05-c0198",
+          "id": "m037-e001-p05-c0202",
           "kind": "dialogue",
           "speaker": "",
           "text": "\\cbm Bộ này ổn này!!",
@@ -31090,13 +31160,13 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 5 / Lệnh 198"
+          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 5 / Lệnh 202"
         },
         {
-          "id": "m037-e001-p05-c0200",
+          "id": "m037-e001-p05-c0204",
           "kind": "dialogue",
           "speaker": "",
-          "text": "\\cbm Ý chết! Suýt nữa là quên hộp\nquà!",
+          "text": "\\cbm Ý chết!\nSuýt nữa là quên hộp quà!",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -31104,7 +31174,7 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 5 / Lệnh 200"
+          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 5 / Lệnh 204"
         }
       ],
       "mapId": 37,
@@ -31123,7 +31193,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m037-e001-p06-c0011",
           "kind": "dialogue",
           "speaker": "",
-          "text": "\\cbm Tôi đặt gói quà của Leo lên\nbàn, lấy đồng hồ báo thức đè\nlên nó. Mặc dù còn vài ngày",
+          "text": "\\cbm Tôi đặt gói quà của Leo lên\nbàn, lấy đồng hồ báo thức đè\nlên nó.",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -31137,7 +31207,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m037-e001-p06-c0015",
           "kind": "dialogue",
           "speaker": "",
-          "text": "\\cbm nữa mới tới tiệc Giáng sinh,\ntôi cứ có cảm giác bữa tiệc sẽ\ndiễn ra vào ngày mai.",
+          "text": "\\cbm Mặc dù còn vài ngày nữa\nmới tới tiệc Giáng sinh, tôi cứ có\ncảm giác bữa tiệc sẽ diễn ra\nvào ngày mai.",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -31148,10 +31218,10 @@ window.WCF_DIALOGUE_DATA = {
           "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 6 / Lệnh 15"
         },
         {
-          "id": "m037-e001-p06-c0023",
+          "id": "m037-e001-p06-c0024",
           "kind": "dialogue",
           "speaker": "",
-          "text": "\\cbm Tôi đặt gói quà của Kohi lên\nbàn, lấy đồng hồ báo thức đè\nlên nó. Mặc dù còn vài ngày",
+          "text": "\\cbm Tôi đặt gói quà của Kohi lên\nbàn, lấy đồng hồ báo thức đè\nlên nó.",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -31159,13 +31229,13 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 6 / Lệnh 23"
+          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 6 / Lệnh 24"
         },
         {
-          "id": "m037-e001-p06-c0027",
+          "id": "m037-e001-p06-c0028",
           "kind": "dialogue",
           "speaker": "",
-          "text": "\\cbm nữa mới tới tiệc Giáng sinh,\ntôi cứ có cảm giác bữa tiệc sẽ\ndiễn ra vào ngày mai.",
+          "text": "\\cbm Mặc dù còn vài ngày nữa mới\ntới tiệc Giáng sinh, tôi cứ có\ncảm giác bữa tiệc sẽ diễn ra\nvào ngày mai.",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -31173,13 +31243,13 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 6 / Lệnh 27"
+          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 6 / Lệnh 28"
         },
         {
-          "id": "m037-e001-p06-c0035",
+          "id": "m037-e001-p06-c0037",
           "kind": "dialogue",
           "speaker": "",
-          "text": "\\cbm Tôi đặt gói quà của Shylvie\nlên bàn, lấy đồng hồ báo thức\nđè lên nó. Mặc dù còn vài ngày",
+          "text": "\\cbm Tôi đặt gói quà của Shylvie\nlên bàn, lấy đồng hồ báo thức\nđè lên nó.",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -31187,13 +31257,13 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 6 / Lệnh 35"
+          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 6 / Lệnh 37"
         },
         {
-          "id": "m037-e001-p06-c0039",
+          "id": "m037-e001-p06-c0041",
           "kind": "dialogue",
           "speaker": "",
-          "text": "\\cbm nữa mới tới tiệc Giáng sinh,\ntôi cứ có cảm giác bữa tiệc sẽ\ndiễn ra vào ngày mai.",
+          "text": "\\cbm Mặc dù còn vài ngày nữa mới\ntới tiệc Giáng sinh, tôi cứ có\ncảm giác bữa tiệc sẽ diễn ra\nvào ngày mai.",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -31201,13 +31271,13 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 6 / Lệnh 39"
+          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 6 / Lệnh 41"
         },
         {
-          "id": "m037-e001-p06-c0047",
+          "id": "m037-e001-p06-c0050",
           "kind": "dialogue",
           "speaker": "",
-          "text": "\\cbm Tôi đặt gói quà của Hakase lên\nbàn, lấy đồng hồ báo thức đè\nlên nó. Mặc dù còn vài ngày",
+          "text": "\\cbm Tôi đặt gói quà của Hakase lên\nbàn, lấy đồng hồ báo thức đè\nlên nó.",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -31215,13 +31285,13 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 6 / Lệnh 47"
+          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 6 / Lệnh 50"
         },
         {
-          "id": "m037-e001-p06-c0051",
+          "id": "m037-e001-p06-c0054",
           "kind": "dialogue",
           "speaker": "",
-          "text": "\\cbm nữa mới tới tiệc Giáng sinh,\ntôi cứ có cảm giác bữa tiệc sẽ\ndiễn ra vào ngày mai.",
+          "text": "\\cbm Mặc dù còn vài ngày nữa mới\ntới tiệc Giáng sinh, tôi cứ có\ncảm giác bữa tiệc sẽ diễn ra\nvào ngày mai.",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -31229,27 +31299,13 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 6 / Lệnh 51"
-        },
-        {
-          "id": "m037-e001-p06-c0057",
-          "kind": "dialogue",
-          "speaker": "",
-          "text": "\\cbm Cảm giác ấy khiến tim tôi đập\nthình thịch. Nhưng nghĩ tới\nlúc mọi người mở quà, tâm trí",
-          "face": "",
-          "faceName": "",
-          "faceIndex": 0,
-          "pop": false,
-          "popTarget": null,
-          "background": 0,
-          "position": 2,
-          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 6 / Lệnh 57"
+          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 6 / Lệnh 54"
         },
         {
           "id": "m037-e001-p06-c0061",
           "kind": "dialogue",
           "speaker": "",
-          "text": "\\cbm tôi cũng dần được xoa dịu.",
+          "text": "\\cbm Cảm giác ấy khiến tim tôi đập\nthình thịch.",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -31260,7 +31316,21 @@ window.WCF_DIALOGUE_DATA = {
           "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 6 / Lệnh 61"
         },
         {
-          "id": "m037-e001-p06-c0074",
+          "id": "m037-e001-p06-c0064",
+          "kind": "dialogue",
+          "speaker": "",
+          "text": "\\cbm Nhưng nghĩ tới lúc\nmọi người mở quà, tâm trí tôi\ncũng dần được xoa dịu.",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
+          "pop": false,
+          "popTarget": null,
+          "background": 0,
+          "position": 2,
+          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 6 / Lệnh 64"
+        },
+        {
+          "id": "m037-e001-p06-c0079",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
           "text": "\\cbm Tôi…ngủ một mạch….đến…GIÁNG\nSINH?!",
@@ -31271,13 +31341,13 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 6 / Lệnh 74"
+          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 6 / Lệnh 79"
         },
         {
-          "id": "m037-e001-p06-c0077",
+          "id": "m037-e001-p06-c0082",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "\\cbm Chết rồi!! Vỡ kế hoạch rồi!!\nNửa bên kia của tôi ơi!! SAO\nKHÔNG GỌI TÔI DẬY?! Còn vài",
+          "text": "\\cbm Chết rồi!! Vỡ kế hoạch rồi!!\nNửa bên kia của tôi ơi!! SAO\nKHÔNG GỌI TÔI DẬY?!",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
           "faceIndex": 3,
@@ -31285,10 +31355,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 6 / Lệnh 77"
+          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 6 / Lệnh 82"
         },
         {
-          "id": "m037-e001-p06-c0081",
+          "id": "m037-e001-p06-c0086",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
           "text": "\\cbm tiếng nữa là đến tiệc Giáng\nsinh trong văn phòng rồi!!",
@@ -31299,13 +31369,13 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 6 / Lệnh 81"
+          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 6 / Lệnh 86"
         },
         {
-          "id": "m037-e001-p06-c0084",
+          "id": "m037-e001-p06-c0089",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "\\cbm Giờ này thì làm sao mà kịp bắt\nxe đến văn phòng được?! Chìa\nkhóa dịch chuyển đâu rồi…!! Nó",
+          "text": "\\cbm Giờ này thì làm sao\nmà kịp bắt xe đến văn phòng\nđược?!",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
           "faceIndex": 3,
@@ -31313,13 +31383,13 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 6 / Lệnh 84"
+          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 6 / Lệnh 89"
         },
         {
-          "id": "m037-e001-p06-c0088",
+          "id": "m037-e001-p06-c0093",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "\\cbm nằm ở đâu vậy?!",
+          "text": "\\cbm Chìa khóa dịch chuyển\nđâu rồi…!! Nó nằm ở đâu vậy?!",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
           "faceIndex": 3,
@@ -31327,13 +31397,13 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 6 / Lệnh 88"
+          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 6 / Lệnh 93"
         },
         {
-          "id": "m037-e001-p06-c0091",
+          "id": "m037-e001-p06-c0097",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "\\cbm Mình còn chưa chuẩn bị trang\nphục nữa!! Nên mặc bộ nào\nđây!!",
+          "text": "\\cbm Mình còn chưa chuẩn bị trang\nphục nữa!!",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
           "faceIndex": 3,
@@ -31341,13 +31411,13 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 6 / Lệnh 91"
+          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 6 / Lệnh 97"
         },
         {
-          "id": "m037-e001-p06-c0096",
+          "id": "m037-e001-p06-c0101",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "\\cbm Cũng không phải bộ này nốt!!",
+          "text": "\\cbm Nên mặc bộ nào đây!!\nCũng không phải bộ này nốt!!",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
           "faceIndex": 5,
@@ -31355,10 +31425,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 6 / Lệnh 96"
+          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 6 / Lệnh 101"
         },
         {
-          "id": "m037-e001-p06-c0099",
+          "id": "m037-e001-p06-c0105",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
           "text": "\\cbm Bộ này ổn này!!",
@@ -31369,13 +31439,13 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 6 / Lệnh 99"
+          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 6 / Lệnh 105"
         },
         {
-          "id": "m037-e001-p06-c0101",
+          "id": "m037-e001-p06-c0107",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "\\cbm Ý chết! Suýt nữa là quên hộp\nquà!",
+          "text": "\\cbm Ý chết!\nSuýt nữa là quên hộp quà!",
           "face": "HaiQuy_Thuongphuc_Emote.png",
           "faceName": "HaiQuy_Thuongphuc_Emote",
           "faceIndex": 3,
@@ -31383,7 +31453,7 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 6 / Lệnh 101"
+          "source": "Map037 / Event 1 SCN-HQ-SHARED-GIFT-PREPARATION [E001] / Trang 6 / Lệnh 107"
         }
       ],
       "mapId": 37,
@@ -31401,11 +31471,11 @@ window.WCF_DIALOGUE_DATA = {
         {
           "id": "m038-e001-p01-c0009",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
+          "speaker": "",
           "text": "\\cbm Văn phòng hoàn toàn im ắng\nkhông một bóng người, tuyệt\nvời. Tôi thích sự yên ắng này.",
-          "face": "HaiQuy_Giangsinh_Emote.png",
-          "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 1,
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
@@ -31415,11 +31485,11 @@ window.WCF_DIALOGUE_DATA = {
         {
           "id": "m038-e001-p01-c0013",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
-          "text": "\\cbm Tôi nhướn mắt lên nhìn chiếc\nđồng hồ treo trên tường, còn\ngần nửa ngày nữa mới đến tiệc",
-          "face": "HaiQuy_Giangsinh_Emote.png",
-          "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 1,
+          "speaker": "",
+          "text": "\\cbm Tôi nhướn mắt lên nhìn chiếc\nđồng hồ treo trên tường",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
@@ -31427,27 +31497,27 @@ window.WCF_DIALOGUE_DATA = {
           "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 13"
         },
         {
-          "id": "m038-e001-p01-c0017",
+          "id": "m038-e001-p01-c0016",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
-          "text": "\\cbm giáng sinh.",
-          "face": "HaiQuy_Giangsinh_Emote.png",
-          "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 1,
+          "speaker": "",
+          "text": "\\cbm còn gần nửa ngày nữa\nmới đến tiệc giáng sinh.",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 17"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 16"
         },
         {
           "id": "m038-e001-p01-c0019",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
-          "text": "\\cbm Thế thì thừa sức! Xem bà đây\ntrình diễn tuyệt kỹ viết mã có\nmột không hai nhanh như tia",
-          "face": "HaiQuy_Giangsinh_Emote.png",
-          "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 1,
+          "speaker": "",
+          "text": "\\cbm Thế thì thừa sức! Xem bà đây\ntrình diễn tuyệt kỹ viết mã có\nmột không hai",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
@@ -31457,11 +31527,11 @@ window.WCF_DIALOGUE_DATA = {
         {
           "id": "m038-e001-p01-c0023",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
-          "text": "\\cbm chớp đây!",
-          "face": "HaiQuy_Giangsinh_Emote.png",
-          "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 1,
+          "speaker": "",
+          "text": "\\cbm nhanh như tia chớp đây!",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
@@ -31471,11 +31541,11 @@ window.WCF_DIALOGUE_DATA = {
         {
           "id": "m038-e001-p01-c0025",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
-          "text": "\\cbm Tôi đạp cửa bước vào phòng họp\nvà bấm bảng điều khiển như bấm\nphím đàn Piano. Trước đó,",
-          "face": "HaiQuy_Giangsinh_Emote.png",
-          "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 1,
+          "speaker": "",
+          "text": "\\cbm Tôi đạp cửa bước vào phòng họp\nvà bấm bảng điều khiển như bấm\nphím đàn Piano.",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
@@ -31485,11 +31555,11 @@ window.WCF_DIALOGUE_DATA = {
         {
           "id": "m038-e001-p01-c0029",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
-          "text": "\\cbm Damien, quản lý của Dahria, đã\nphụ đạo nó môn lập trình nên\nba cái mã này dễ ợt. Tôi có",
-          "face": "HaiQuy_Giangsinh_Emote.png",
-          "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 1,
+          "speaker": "",
+          "text": "\\cbm Trước đó, Damien, quản lý\ncủa Dahria, đã phụ đạo nó môn\nlập trình nên ba cái mã\nnày dễ ợt.",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
@@ -31497,10 +31567,10 @@ window.WCF_DIALOGUE_DATA = {
           "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 29"
         },
         {
-          "id": "m038-e001-p01-c0033",
+          "id": "m038-e001-p01-c0034",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "\\cbm thể nhìn lại ký ức của nó để\nhọc hỏi mà.",
+          "text": "\\cbm Tôi có thể nhìn lại\nký ức của nó để học hỏi mà.",
           "face": "HaiQuy_Giangsinh_Emote.png",
           "faceName": "HaiQuy_Giangsinh_Emote",
           "faceIndex": 1,
@@ -31508,128 +31578,114 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 33"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 34"
         },
         {
-          "id": "m038-e001-p01-c0036",
+          "id": "m038-e001-p01-c0037",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
+          "speaker": "",
           "text": "\\cbm Xem nào…Sao chép và dán…Chỉnh\nsửa lại…tạch tạch tạch…",
-          "face": "HaiQuy_Giangsinh_Emote.png",
-          "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 5,
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 36"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 37"
         },
         {
-          "id": "m038-e001-p01-c0039",
+          "id": "m038-e001-p01-c0040",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
+          "speaker": "",
           "text": "\\cbm Dahria là một con hâm gàn dở.\nBản thân chưa bao giờ học về\nlập trình mà nó dám \" mượn \"",
-          "face": "HaiQuy_Giangsinh_Emote.png",
-          "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 1,
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 39"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 40"
         },
         {
-          "id": "m038-e001-p01-c0043",
+          "id": "m038-e001-p01-c0044",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
-          "text": "\\cbm AI Sierra về, thậm chí còn cài\nđặt thành công vào văn phòng\noái ăm này. Nó cũng cố học đấy",
-          "face": "HaiQuy_Giangsinh_Emote.png",
-          "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 1,
+          "speaker": "",
+          "text": "\\cbm AI Sierra về, thậm chí\ncòn cài đặt thành công\nvào văn phòng oái ăm này.",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 43"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 44"
         },
         {
-          "id": "m038-e001-p01-c0047",
+          "id": "m038-e001-p01-c0048",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
-          "text": "\\cbm nhưng mà não nó quá nhỏ để có\nthể tiếp thu.",
-          "face": "HaiQuy_Giangsinh_Emote.png",
-          "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 1,
+          "speaker": "",
+          "text": "\\cbm Nó cũng cố học đấy\nnhưng mà não nó quá nhỏ\nđể có thể tiếp thu.",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 47"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 48"
         },
         {
-          "id": "m038-e001-p01-c0050",
+          "id": "m038-e001-p01-c0052",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
+          "speaker": "",
           "text": "\\cbm Thiệt sự chứ, nó tiếp thu ba\ncái không cần thiết thì nhanh\nlắm mà mấy cái cần thiết nó cứ",
-          "face": "HaiQuy_Giangsinh_Emote.png",
-          "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 1,
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 50"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 52"
         },
         {
-          "id": "m038-e001-p01-c0054",
+          "id": "m038-e001-p01-c0056",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
+          "speaker": "",
           "text": "\\cbm vứt bạ đi đâu ấy. Mỗi lần tôi\nmuốn học là lại phải cố nhìn\nlại mớ ký ức hỗn độn bị chèn",
-          "face": "HaiQuy_Giangsinh_Emote.png",
-          "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 1,
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 54"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 56"
         },
         {
-          "id": "m038-e001-p01-c0058",
+          "id": "m038-e001-p01-c0060",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
-          "text": "\\cbm ép bởi sự tưởng tượng mộng mơ\ncủa nó về mấy cặp đôi trong\ntruyện tranh, trò chơi điện",
-          "face": "HaiQuy_Giangsinh_Emote.png",
-          "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 1,
+          "speaker": "",
+          "text": "\\cbm ép bởi sự tưởng tượng mộng mơ\ncủa nó về mấy cặp đôi trong\ntruyện tranh",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 58"
-        },
-        {
-          "id": "m038-e001-p01-c0062",
-          "kind": "dialogue",
-          "speaker": "Hải Quỳ",
-          "text": "\\cbm tử.",
-          "face": "HaiQuy_Giangsinh_Emote.png",
-          "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
-          "background": 0,
-          "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 62"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 60"
         },
         {
           "id": "m038-e001-p01-c0064",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
-          "text": "\\cbm Axx, mệt cái đầu!",
-          "face": "HaiQuy_Giangsinh_Emote.png",
-          "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 5,
+          "speaker": "",
+          "text": "\\cbm hay trong trò chơi điện tử.",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
@@ -31640,10 +31696,10 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m038-e001-p01-c0066",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "\\cbm Ồ, không gian thực sự bị méo\nmó giống như trong sách hướng\ndẫn sử dụng Sierra này!",
+          "text": "\\cbm Axx, mệt cái đầu!",
           "face": "HaiQuy_Giangsinh_Emote.png",
           "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 1,
+          "faceIndex": 5,
           "pop": false,
           "popTarget": null,
           "background": 0,
@@ -31651,52 +31707,52 @@ window.WCF_DIALOGUE_DATA = {
           "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 66"
         },
         {
-          "id": "m038-e001-p01-c0070",
+          "id": "m038-e001-p01-c0068",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
-          "text": "\\cbm Nhìn qua camera, tôi thấy cả\nvăn phòng Wanderer đã ngập\ntrong tuyết. Cơ mà cách bày",
-          "face": "HaiQuy_Giangsinh_Emote.png",
-          "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 1,
+          "speaker": "",
+          "text": "\\cbm Ồ, không gian thực sự bị méo\nmó giống như trong sách hướng\ndẫn sử dụng Sierra này!",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 70"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 68"
         },
         {
-          "id": "m038-e001-p01-c0074",
+          "id": "m038-e001-p01-c0072",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
-          "text": "\\cbm trí này trông xấu kinh khủng\nkhiếp, long nhãn của tôi sắp\nnổ rồi. Phải chỉnh lại mới",
-          "face": "HaiQuy_Giangsinh_Emote.png",
-          "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 1,
+          "speaker": "",
+          "text": "\\cbm Nhìn qua camera, tôi thấy cả\nvăn phòng Wanderer đã ngập\ntrong tuyết.",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 74"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 72"
         },
         {
-          "id": "m038-e001-p01-c0078",
+          "id": "m038-e001-p01-c0076",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
-          "text": "\\cbm được.",
-          "face": "HaiQuy_Giangsinh_Emote.png",
-          "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 1,
+          "speaker": "",
+          "text": "\\cbm Cơ mà cách bày trí này\ntrông xấu kinh khủng khiếp,\nlong nhãn của tôi sắp nổ rồi.",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 78"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 76"
         },
         {
           "id": "m038-e001-p01-c0080",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "\\cbm Tôi bước ra ngoài kiểm tra.\nToàn bộ văn phòng bị phủ đầy\ntuyết trắng xóa.",
+          "text": "\\cbm Phải chỉnh lại mới được.",
           "face": "HaiQuy_Giangsinh_Emote.png",
           "faceName": "HaiQuy_Giangsinh_Emote",
           "faceIndex": 1,
@@ -31707,21 +31763,35 @@ window.WCF_DIALOGUE_DATA = {
           "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 80"
         },
         {
-          "id": "m038-e001-p01-c0084",
+          "id": "m038-e001-p01-c0082",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
-          "text": "\\cbm Tôi chạm thử vào tuyết dưới\nsàn. Nó là tuyết thật. Đúng là\ncông nghệ Atlantis có khác.",
-          "face": "HaiQuy_Giangsinh_Emote.png",
-          "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 1,
+          "speaker": "",
+          "text": "\\cbm Tôi bước ra ngoài kiểm tra.\nToàn bộ văn phòng bị phủ đầy\ntuyết trắng xóa.",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 84"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 82"
         },
         {
-          "id": "m038-e001-p01-c0088",
+          "id": "m038-e001-p01-c0086",
+          "kind": "dialogue",
+          "speaker": "",
+          "text": "\\cbm Tôi chạm thử vào tuyết dưới\nsàn. Nó là tuyết thật. Đúng là\ncông nghệ Atlantis có khác.",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
+          "pop": false,
+          "popTarget": null,
+          "background": 0,
+          "position": 2,
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 86"
+        },
+        {
+          "id": "m038-e001-p01-c0090",
           "kind": "dialogue",
           "speaker": "CV",
           "text": "\\cbm Ơ! Quỳ à! Bà đến sớm\nthế?",
@@ -31732,10 +31802,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 88"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 90"
         },
         {
-          "id": "m038-e001-p01-c0091",
+          "id": "m038-e001-p01-c0093",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
           "text": "\\cbm Sao, chả lẽ không được\nđến sớm à?",
@@ -31746,10 +31816,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 91"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 93"
         },
         {
-          "id": "m038-e001-p01-c0094",
+          "id": "m038-e001-p01-c0096",
           "kind": "dialogue",
           "speaker": "Kohi",
           "text": "\\cbm Ồ! Văn phòng ngập tuyết\nrồi nè!! Hay là mình\nchơi ném bóng tuyết đi!",
@@ -31760,52 +31830,52 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 94"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 96"
         },
         {
-          "id": "m038-e001-p01-c0098",
+          "id": "m038-e001-p01-c0100",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
+          "speaker": "",
           "text": "\\cbm Nói rồi Kohi nhanh nhảu cúi\nngười xuống hốt một mớ tuyết\nvào tay rồi nhào nặn nó thành",
-          "face": "HaiQuy_Giangsinh_Emote.png",
-          "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 1,
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 98"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 100"
         },
         {
-          "id": "m038-e001-p01-c0102",
+          "id": "m038-e001-p01-c0104",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
-          "text": "\\cbm một quả bóng, ném thẳng vào\nlưng của Shylvie. Shylvie\nhưởng ứng theo. Nó dậm chân",
-          "face": "HaiQuy_Giangsinh_Emote.png",
-          "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 1,
+          "speaker": "",
+          "text": "\\cbm một quả bóng, ném thẳng vào\nlưng của Shylvie. Shylvie\nhưởng ứng theo.",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 102"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 104"
         },
         {
-          "id": "m038-e001-p01-c0106",
+          "id": "m038-e001-p01-c0108",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
-          "text": "\\cbm xuống, hàng chục quả bóng\ntuyết tròn vo từ dưới sàn bay\nlên.",
-          "face": "HaiQuy_Giangsinh_Emote.png",
-          "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 1,
+          "speaker": "",
+          "text": "\\cbm Nó dậm chân xuống,\nhàng chục quả bóng tuyết\ntròn vo từ dưới sàn bay lên.",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 106"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 108"
         },
         {
-          "id": "m038-e001-p01-c0110",
+          "id": "m038-e001-p01-c0112",
           "kind": "dialogue",
           "speaker": "Kohi",
           "text": "\\cbm Chơi ném tuyết với bọn\ntôi đi Quỳ!",
@@ -31816,30 +31886,16 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 110"
-        },
-        {
-          "id": "m038-e001-p01-c0113",
-          "kind": "dialogue",
-          "speaker": "Hải Quỳ",
-          "text": "\\cbm Xin kiếu!",
-          "face": "HaiQuy_Giangsinh_Emote.png",
-          "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
-          "background": 0,
-          "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 113"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 112"
         },
         {
           "id": "m038-e001-p01-c0115",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "\\cbm Hai đứa nó cứ tí ta tí tởn ném\nnhau qua lại như vậy được một\nlúc thì có người mở cửa bước",
+          "text": "\\cbm Xin kiếu!",
           "face": "HaiQuy_Giangsinh_Emote.png",
           "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 1,
+          "faceIndex": 7,
           "pop": false,
           "popTarget": null,
           "background": 0,
@@ -31847,77 +31903,91 @@ window.WCF_DIALOGUE_DATA = {
           "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 115"
         },
         {
-          "id": "m038-e001-p01-c0119",
+          "id": "m038-e001-p01-c0117",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
-          "text": "\\cbm vào văn phòng. Đúng lúc đấy\nShylvie vừa nặn xong một quả\nbóng tuyết khổng lồ. Bị giật",
-          "face": "HaiQuy_Giangsinh_Emote.png",
-          "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 1,
+          "speaker": "",
+          "text": "\\cbm Hai đứa nó cứ tí ta tí tởn\nném nhau qua lại như vậy được\nmột lúc thì có người mở cửa bước",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 119"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 117"
         },
         {
-          "id": "m038-e001-p01-c0123",
+          "id": "m038-e001-p01-c0121",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
-          "text": "\\cbm mình, Shylvie trượt tay ném\nthẳng vào đầu tôi.",
-          "face": "HaiQuy_Giangsinh_Emote.png",
-          "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 1,
+          "speaker": "",
+          "text": "\\cbm vào văn phòng. Đúng lúc đấy\nShylvie vừa nặn xong một quả\nbóng tuyết khổng lồ.",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 123"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 121"
         },
         {
-          "id": "m038-e001-p01-c0132",
+          "id": "m038-e001-p01-c0125",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
+          "speaker": "",
+          "text": "\\cbm Bị giật mình, Shylvie trượt\ntay ném thẳng vào đầu tôi.",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
+          "pop": false,
+          "popTarget": null,
+          "background": 0,
+          "position": 2,
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 125"
+        },
+        {
+          "id": "m038-e001-p01-c0134",
+          "kind": "dialogue",
+          "speaker": "",
           "text": "\\cbm Cả cơ thể của tôi bị chôn vùi\ntrong quả bóng tuyết, cố gắng\nlắm tôi mới ngoi đầu lên được.",
-          "face": "HaiQuy_Giangsinh_Emote.png",
-          "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 1,
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 132"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 134"
         },
         {
-          "id": "m038-e001-p01-c0143",
+          "id": "m038-e001-p01-c0145",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
+          "speaker": "",
           "text": "\\cbm Vừa mở mắt ra thì tôi nhìn\nthấy gương mặt đang nhịn cười\ntừ Kohi và Shylvie.",
-          "face": "HaiQuy_Giangsinh_Emote.png",
-          "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 1,
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 143"
-        },
-        {
-          "id": "m038-e001-p01-c0147",
-          "kind": "dialogue",
-          "speaker": "Hải Quỳ",
-          "text": "\\cbm Kh—Khục….!",
-          "face": "HaiQuy_Giangsinh_Emote.png",
-          "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 5,
-          "pop": false,
-          "popTarget": null,
-          "background": 0,
-          "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 147"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 145"
         },
         {
           "id": "m038-e001-p01-c0149",
+          "kind": "dialogue",
+          "speaker": "CV",
+          "text": "\\cbm Kh—Khục….!",
+          "face": "CV_Giangsinh_Emote1.png",
+          "faceName": "CV_Giangsinh_Emote1",
+          "faceIndex": 0,
+          "pop": false,
+          "popTarget": null,
+          "background": 0,
+          "position": 2,
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 149"
+        },
+        {
+          "id": "m038-e001-p01-c0151",
           "kind": "dialogue",
           "speaker": "Kohi",
           "text": "\\cbm AHAHAHAHAHAHAHA!",
@@ -31928,80 +31998,80 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 149"
-        },
-        {
-          "id": "m038-e001-p01-c0151",
-          "kind": "dialogue",
-          "speaker": "Hải Quỳ",
-          "text": "\\cbm Shylvie không thèm giúp tôi\nthoát khỏi đống tuyết mà lại\nlấy điện thoại ra chụp liên",
-          "face": "HaiQuy_Giangsinh_Emote.png",
-          "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
-          "background": 0,
-          "position": 2,
           "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 151"
         },
         {
-          "id": "m038-e001-p01-c0155",
+          "id": "m038-e001-p01-c0153",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
-          "text": "\\cbm hồi. Sau đấy còn vui vẻ chạy\nlại đưa cho tôi xem, miệng\nkhông ngừng khen là trông tôi",
-          "face": "HaiQuy_Giangsinh_Emote.png",
-          "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 1,
+          "speaker": "",
+          "text": "\\cbm Shylvie không thèm giúp tôi\nthoát khỏi đống tuyết",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 155"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 153"
         },
         {
-          "id": "m038-e001-p01-c0159",
+          "id": "m038-e001-p01-c0156",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
-          "text": "\\cbm dễ thương lắm.",
-          "face": "HaiQuy_Giangsinh_Emote.png",
-          "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 1,
+          "speaker": "",
+          "text": "\\cbm mà lại lấy điện thoại ra\nchụp liên hồi. Sau đấy còn\nvui vẻ chạy lại đưa cho tôi xem",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 159"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 156"
         },
         {
-          "id": "m038-e001-p01-c0161",
+          "id": "m038-e001-p01-c0160",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
-          "text": "\\cbm Đó là lý do mà Shylvie có tên\ntrong danh sách đen của tôi.\nTừ hôm nay tôi sẽ nâng nó lên",
-          "face": "HaiQuy_Giangsinh_Emote.png",
-          "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 1,
+          "speaker": "",
+          "text": "\\cbm miệng không ngừng khen\nlà trông tôi dễ thương lắm.",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 161"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 160"
         },
         {
-          "id": "m038-e001-p01-c0165",
+          "id": "m038-e001-p01-c0163",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
-          "text": "\\cbm hạng nhất.",
-          "face": "HaiQuy_Giangsinh_Emote.png",
-          "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 1,
+          "speaker": "",
+          "text": "\\cbm Đó là lý do mà Shylvie có tên\ntrong danh sách đen của tôi.",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 165"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 163"
         },
         {
-          "id": "m038-e001-p01-c0167",
+          "id": "m038-e001-p01-c0166",
+          "kind": "dialogue",
+          "speaker": "",
+          "text": "\\cbm Từ hôm nay tôi sẽ\nnâng nó lên hạng nhất.",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
+          "pop": false,
+          "popTarget": null,
+          "background": 0,
+          "position": 2,
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 166"
+        },
+        {
+          "id": "m038-e001-p01-c0169",
           "kind": "dialogue",
           "speaker": "Leo",
           "text": "\\cbm Có chuyện gì vậy?",
@@ -32012,52 +32082,52 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 167"
-        },
-        {
-          "id": "m038-e001-p01-c0169",
-          "kind": "dialogue",
-          "speaker": "Hải Quỳ",
-          "text": "\\cbm Leo mở cửa bước vào, lập tức\nnhìn về phía tôi. Ngay sau\nlưng Leo là Hakase, một tên ma",
-          "face": "HaiQuy_Giangsinh_Emote.png",
-          "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
-          "background": 0,
-          "position": 2,
           "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 169"
         },
         {
-          "id": "m038-e001-p01-c0173",
+          "id": "m038-e001-p01-c0171",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
-          "text": "\\cbm vương đáng gờm vừa mới tuyển\nvào văn phòng được vài tháng,\nđang bám lên vai Leo, nhón",
-          "face": "HaiQuy_Giangsinh_Emote.png",
-          "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 1,
+          "speaker": "",
+          "text": "\\cbm Leo mở cửa bước vào, lập tức\nnhìn về phía tôi.",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 173"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 171"
         },
         {
-          "id": "m038-e001-p01-c0177",
+          "id": "m038-e001-p01-c0174",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
-          "text": "\\cbm người lên để xem chuyện gì vừa\ndiễn ra.",
-          "face": "HaiQuy_Giangsinh_Emote.png",
-          "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 1,
+          "speaker": "",
+          "text": "\\cbm Ngay sau lưng Leo\nlà Hakase, một tên ma vương\nđáng gờm vừa mới tuyển vào\nvăn phòng được vài tháng",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 177"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 174"
         },
         {
-          "id": "m038-e001-p01-c0180",
+          "id": "m038-e001-p01-c0179",
+          "kind": "dialogue",
+          "speaker": "",
+          "text": "\\cbm đang bám lên vai Leo, nhón\nngười lên để xem chuyện gì vừa\ndiễn ra.",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
+          "pop": false,
+          "popTarget": null,
+          "background": 0,
+          "position": 2,
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 179"
+        },
+        {
+          "id": "m038-e001-p01-c0183",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
           "text": "\\cbm Hakase ôm bụng cười phá lên,\ntay không ngừng chỉ vào tôi.",
@@ -32068,27 +32138,27 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 180"
-        },
-        {
-          "id": "m038-e001-p01-c0183",
-          "kind": "dialogue",
-          "speaker": "Hải Quỳ",
-          "text": "\\cbm Leo quay mặt đị cố nhịn cười\nmột lúc nhưng rồi không chịu\nđược đành cười theo Hakase.",
-          "face": "HaiQuy_Giangsinh_Emote.png",
-          "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
-          "background": 0,
-          "position": 2,
           "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 183"
         },
         {
-          "id": "m038-e001-p01-c0187",
+          "id": "m038-e001-p01-c0186",
+          "kind": "dialogue",
+          "speaker": "",
+          "text": "\\cbm Leo quay mặt đị cố nhịn cười\nmột lúc nhưng rồi không chịu\nđược đành cười theo Hakase.",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
+          "pop": false,
+          "popTarget": null,
+          "background": 0,
+          "position": 2,
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 186"
+        },
+        {
+          "id": "m038-e001-p01-c0190",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "\\cbm Cả bọn cùng hợp sức để kéo tôi\nra khỏi đống tuyết.",
+          "text": "\\cbm Cả bọn cùng hợp sức\nđể kéo tôi ra khỏi đống tuyết.",
           "face": "HaiQuy_Giangsinh_Emote.png",
           "faceName": "HaiQuy_Giangsinh_Emote",
           "faceIndex": 1,
@@ -32096,10 +32166,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 187"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 190"
         },
         {
-          "id": "m038-e001-p01-c0192",
+          "id": "m038-e001-p01-c0195",
           "kind": "dialogue",
           "speaker": "Leo",
           "text": "\\cbm Quỳ à, cảm ơn bà nha!\nTrang trí đẹp đấy!",
@@ -32110,10 +32180,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 192"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 195"
         },
         {
-          "id": "m038-e001-p01-c0195",
+          "id": "m038-e001-p01-c0198",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
           "text": "\\cbm Ờ. Không có gì đâu, nhìn\nđẹp là được rồi.",
@@ -32124,27 +32194,13 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 195"
-        },
-        {
-          "id": "m038-e001-p01-c0198",
-          "kind": "dialogue",
-          "speaker": "Leo",
-          "text": "\\cbm Đẹp chứ. Nó làm tui nhớ\nđến quê nhà. Cũng lâu\nlắm rồi tui chưa thấy",
-          "face": "Leo_Giangsinh_Emote.png",
-          "faceName": "Leo_Giangsinh_Emote",
-          "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
-          "background": 0,
-          "position": 2,
           "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 198"
         },
         {
-          "id": "m038-e001-p01-c0202",
+          "id": "m038-e001-p01-c0201",
           "kind": "dialogue",
           "speaker": "Leo",
-          "text": "\\cbm tuyết.",
+          "text": "\\cbm Đẹp chứ. Nó làm tui nhớ\nđến quê nhà.",
           "face": "Leo_Giangsinh_Emote.png",
           "faceName": "Leo_Giangsinh_Emote",
           "faceIndex": 1,
@@ -32152,15 +32208,15 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 202"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 201"
         },
         {
           "id": "m038-e001-p01-c0204",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
-          "text": "\\cbm Luminus cũng bị biến đổi\nkhí hậu hả?",
-          "face": "HaiQuy_Giangsinh_Emote.png",
-          "faceName": "HaiQuy_Giangsinh_Emote",
+          "speaker": "Leo",
+          "text": "\\cbm Cũng lâu lắm rồi tui\nchưa thấy tuyết.",
+          "face": "Leo_Giangsinh_Emote.png",
+          "faceName": "Leo_Giangsinh_Emote",
           "faceIndex": 1,
           "pop": false,
           "popTarget": null,
@@ -32171,10 +32227,10 @@ window.WCF_DIALOGUE_DATA = {
         {
           "id": "m038-e001-p01-c0207",
           "kind": "dialogue",
-          "speaker": "Leo",
-          "text": "\\cbm Đâu có. Tui cắm mặt vào\ncông việc sổ sách nhiều\nđến mức trôi qua không",
-          "face": "Leo_Giangsinh_Emote.png",
-          "faceName": "Leo_Giangsinh_Emote",
+          "speaker": "Hải Quỳ",
+          "text": "\\cbm Luminus cũng bị biến đổi\nkhí hậu hả?",
+          "face": "HaiQuy_Giangsinh_Emote.png",
+          "faceName": "HaiQuy_Giangsinh_Emote",
           "faceIndex": 1,
           "pop": false,
           "popTarget": null,
@@ -32183,10 +32239,10 @@ window.WCF_DIALOGUE_DATA = {
           "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 207"
         },
         {
-          "id": "m038-e001-p01-c0211",
+          "id": "m038-e001-p01-c0210",
           "kind": "dialogue",
           "speaker": "Leo",
-          "text": "\\cbm biết bao nhiêu mùa đông\nluôn.",
+          "text": "\\cbm Đâu có.",
           "face": "Leo_Giangsinh_Emote.png",
           "faceName": "Leo_Giangsinh_Emote",
           "faceIndex": 1,
@@ -32194,10 +32250,24 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 211"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 210"
         },
         {
-          "id": "m038-e001-p01-c0214",
+          "id": "m038-e001-p01-c0212",
+          "kind": "dialogue",
+          "speaker": "Leo",
+          "text": "\\cbm Tui cắm mặt vào\ncông việc sổ sách nhiều\nđến mức trôi qua không biết\nbao nhiêu mùa đông luôn.",
+          "face": "Leo_Giangsinh_Emote.png",
+          "faceName": "Leo_Giangsinh_Emote",
+          "faceIndex": 2,
+          "pop": false,
+          "popTarget": null,
+          "background": 0,
+          "position": 2,
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 212"
+        },
+        {
+          "id": "m038-e001-p01-c0217",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
           "text": "\\cbm Nghe khổ thân vậy? Có\ntính nghỉ việc chưa?",
@@ -32208,58 +32278,44 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 214"
-        },
-        {
-          "id": "m038-e001-p01-c0217",
-          "kind": "dialogue",
-          "speaker": "Leo",
-          "text": "\\cbm Trời, muốn nghỉ mà có\nnghỉ được đâu. Lần nào\nnghỉ là i xì đúc hôm đấy",
-          "face": "Leo_Giangsinh_Emote.png",
-          "faceName": "Leo_Giangsinh_Emote",
-          "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
-          "background": 0,
-          "position": 2,
           "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 217"
         },
         {
-          "id": "m038-e001-p01-c0221",
+          "id": "m038-e001-p01-c0220",
           "kind": "dialogue",
           "speaker": "Leo",
-          "text": "\\cbm mấy đứa đồng nghiệp sẽ\nđể lọt một sự kiện dị\nbiến chiều không gian",
+          "text": "\\cbm Trời, muốn nghỉ mà có\nnghỉ được đâu.",
           "face": "Leo_Giangsinh_Emote.png",
           "faceName": "Leo_Giangsinh_Emote",
-          "faceIndex": 1,
+          "faceIndex": 2,
           "pop": false,
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 221"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 220"
         },
         {
-          "id": "m038-e001-p01-c0225",
+          "id": "m038-e001-p01-c0223",
           "kind": "dialogue",
           "speaker": "Leo",
-          "text": "\\cbm liền…! Đi khắc phục mệt\nchết đi được.",
+          "text": "\\cbm Lần nào nghỉ là i xì đúc\nhôm đấy mấy đứa đồng nghiệp\nsẽ để lọt một sự kiện dị\nbiến chiều không gian",
           "face": "Leo_Giangsinh_Emote.png",
           "faceName": "Leo_Giangsinh_Emote",
-          "faceIndex": 7,
+          "faceIndex": 3,
           "pop": false,
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 225"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 223"
         },
         {
           "id": "m038-e001-p01-c0228",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
-          "text": "\\cbm Rồi, hiểu luôn. Haiz….",
-          "face": "HaiQuy_Giangsinh_Emote.png",
-          "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 5,
+          "speaker": "Leo",
+          "text": "\\cbm Đi khắc phục mệt\nchết đi được.",
+          "face": "Leo_Giangsinh_Emote.png",
+          "faceName": "Leo_Giangsinh_Emote",
+          "faceIndex": 2,
           "pop": false,
           "popTarget": null,
           "background": 0,
@@ -32267,74 +32323,88 @@ window.WCF_DIALOGUE_DATA = {
           "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 228"
         },
         {
-          "id": "m038-e001-p01-c0230",
+          "id": "m038-e001-p01-c0231",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "\\cbm Năm nay Kohi và Shylvie cùng\nnhau đứng bếp. Shylvie thì\nchuẩn bị một nồi bò hầm kem ăn",
-          "face": "HaiQuy_Giangsinh_Emote.png",
-          "faceName": "HaiQuy_Giangsinh_Emote",
+          "text": "\\cbm Rồi, hiểu luôn. Haiz….",
+          "face": "HaiQuy_Giangsinh_Emote1.png",
+          "faceName": "HaiQuy_Giangsinh_Emote1",
           "faceIndex": 1,
           "pop": false,
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 230"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 231"
         },
         {
           "id": "m038-e001-p01-c0234",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "\\cbm cùng bánh mì men và một nồi\nphô mai thập cẩm được đun chảy\năn cùng một số loại thực phẩm",
-          "face": "HaiQuy_Giangsinh_Emote.png",
-          "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "text": "Năm nay Kohi và Shylvie cùng\nnhau đứng bếp.",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
+          "pop": true,
+          "popTarget": 0,
           "background": 0,
           "position": 2,
           "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 234"
         },
         {
-          "id": "m038-e001-p01-c0238",
+          "id": "m038-e001-p01-c0237",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "\\cbm phù hợp. Kohi thì chuẩn bị\nbánh socola tan chảy cùng bánh\nkhúc gỗ to đùng phủ ngập kem.",
-          "face": "HaiQuy_Giangsinh_Emote.png",
-          "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "text": "Shylvie thì chuẩn bị một nồi\nbò hầm kem ăn cùng bánh mì men\nvà một nồi phô mai thập cẩm\nđược đun chảy",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
+          "pop": true,
+          "popTarget": 0,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 238"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 237"
         },
         {
           "id": "m038-e001-p01-c0242",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "\\cbm Leo và Hakase bắt đầu bày biện\nđồ ăn lên bàn.",
-          "face": "HaiQuy_Giangsinh_Emote.png",
-          "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "text": "ăn cùng một số loại\nthực phẩm phù hợp. Kohi thì\nchuẩn bị bánh socola tan chảy",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
+          "pop": true,
+          "popTarget": 0,
           "background": 0,
           "position": 2,
           "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 242"
         },
         {
-          "id": "m038-e001-p01-c0247",
+          "id": "m038-e001-p01-c0246",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "\\cbm Bàn tiệc giáng sinh đã chuẩn\nbị xong!",
-          "face": "HaiQuy_Giangsinh_Emote.png",
-          "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "text": "cùng bánh khúc gỗ to\nđùng phủ ngập kem. Leo và Hakase\nbắt đầu bày biện đồ ăn lên bàn.",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
+          "pop": true,
+          "popTarget": 0,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 247"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 246"
+        },
+        {
+          "id": "m038-e001-p01-c0253",
+          "kind": "dialogue",
+          "speaker": "Hải Quỳ",
+          "text": "Bàn tiệc giáng sinh\nđã chuẩn bị xong!",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
+          "pop": true,
+          "popTarget": 0,
+          "background": 0,
+          "position": 2,
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 1 / Lệnh 253"
         }
       ],
       "mapId": 38,
@@ -32353,7 +32423,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m038-e001-p03-c0009",
           "kind": "dialogue",
           "speaker": "",
-          "text": "\\cbm Sierra phủ tuyết lên cả văn\nphòng. Tiếng Kohi và Shylvie\nla toáng nối tiếp tiếng chén",
+          "text": "\\cbm Sierra phủ tuyết lên cả văn\nphòng.",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -32364,10 +32434,10 @@ window.WCF_DIALOGUE_DATA = {
           "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 3 / Lệnh 9"
         },
         {
-          "id": "m038-e001-p03-c0013",
+          "id": "m038-e001-p03-c0012",
           "kind": "dialogue",
           "speaker": "",
-          "text": "\\cbm dĩa vỡ tanh bành.",
+          "text": "\\cbm Tiếng Kohi và Shylvie la toáng\nnối tiếp tiếng chén dĩa vỡ tanh bành.",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -32375,7 +32445,7 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 3 / Lệnh 13"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 3 / Lệnh 12"
         },
         {
           "id": "m038-e001-p03-c0021",
@@ -32545,11 +32615,11 @@ window.WCF_DIALOGUE_DATA = {
         {
           "id": "m038-e001-p12-c0010",
           "kind": "dialogue",
-          "speaker": "",
+          "speaker": "CV",
           "text": "\\cbm Quỳ !! Hello !",
-          "face": "",
-          "faceName": "",
-          "faceIndex": 0,
+          "face": "CV_Giangsinh_Emote1.png",
+          "faceName": "CV_Giangsinh_Emote1",
+          "faceIndex": 1,
           "pop": false,
           "popTarget": null,
           "background": 0,
@@ -32560,7 +32630,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m038-e001-p12-c0012",
           "kind": "dialogue",
           "speaker": "",
-          "text": "\\cbm Người đầu tiên tôi gặp khi vừa\nmở cửa là Shylvie. Trên tay\nShylvie đang cầm một đĩa hoa",
+          "text": "\\cbm Người đầu tiên tôi gặp khi vừa\nmở cửa là Shylvie.",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -32571,10 +32641,10 @@ window.WCF_DIALOGUE_DATA = {
           "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 12 / Lệnh 12"
         },
         {
-          "id": "m038-e001-p12-c0016",
+          "id": "m038-e001-p12-c0015",
           "kind": "dialogue",
           "speaker": "",
-          "text": "\\cbm quả đầy ú ụ.",
+          "text": "\\cbm Trên tay Shylvie đang cầm\nmột đĩa hoa quả đầy ú ụ.",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -32582,16 +32652,16 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 12 / Lệnh 16"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 12 / Lệnh 15"
         },
         {
           "id": "m038-e001-p12-c0018",
           "kind": "dialogue",
-          "speaker": "",
-          "text": "\\cbm A…Shylvie!! Mọi người chuẩn bị\nđến đâu rồi?",
-          "face": "",
-          "faceName": "",
-          "faceIndex": 0,
+          "speaker": "Hải Quỳ",
+          "text": "\\cbm A…Shylvie!!\nMọi người chuẩn bị đến đâu rồi?",
+          "face": "HaiQuy_Giangsinh_Emote1.png",
+          "faceName": "HaiQuy_Giangsinh_Emote1",
+          "faceIndex": 4,
           "pop": false,
           "popTarget": null,
           "background": 0,
@@ -32601,11 +32671,11 @@ window.WCF_DIALOGUE_DATA = {
         {
           "id": "m038-e001-p12-c0021",
           "kind": "dialogue",
-          "speaker": "",
-          "text": "\\cbm Đã xong đâu. Leo với Hakase đi\nmua đồ để trang trí mà giờ\nchưa thấy về.",
-          "face": "",
-          "faceName": "",
-          "faceIndex": 0,
+          "speaker": "CV",
+          "text": "\\cbm Đã xong đâu.\nLeo với Hakase đi mua đồ\nđể trang trí mà giờ\nchưa thấy về.",
+          "face": "CV_Giangsinh_Emote1.png",
+          "faceName": "CV_Giangsinh_Emote1",
+          "faceIndex": 4,
           "pop": false,
           "popTarget": null,
           "background": 0,
@@ -32613,24 +32683,24 @@ window.WCF_DIALOGUE_DATA = {
           "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 12 / Lệnh 21"
         },
         {
-          "id": "m038-e001-p12-c0025",
+          "id": "m038-e001-p12-c0026",
           "kind": "dialogue",
-          "speaker": "",
+          "speaker": "Hải Quỳ",
           "text": "\\cbm Để tui trang trí cho…!",
-          "face": "",
-          "faceName": "",
-          "faceIndex": 0,
+          "face": "HaiQuy_Giangsinh_Emote.png",
+          "faceName": "HaiQuy_Giangsinh_Emote",
+          "faceIndex": 2,
           "pop": false,
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 12 / Lệnh 25"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 12 / Lệnh 26"
         },
         {
-          "id": "m038-e001-p12-c0027",
+          "id": "m038-e001-p12-c0028",
           "kind": "dialogue",
           "speaker": "",
-          "text": "\\cbm Tôi lao nhanh vào phòng họp và\nbấm bảng điều khiển loạn xạ.\nMay mắn là trước đó Damien,",
+          "text": "\\cbm Tôi lao nhanh vào phòng họp và\nbấm bảng điều khiển loạn xạ.",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -32638,13 +32708,13 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 12 / Lệnh 27"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 12 / Lệnh 28"
         },
         {
           "id": "m038-e001-p12-c0031",
           "kind": "dialogue",
           "speaker": "",
-          "text": "\\cbm quản lý siêu sáng suốt của\ntôi, đã phụ đạo tôi môn lập\ntrình nên ban nãy lúc tôi vừa",
+          "text": "\\cbm May mắn là trước đó Damien,\nquản lý siêu sáng suốt của tôi,\nđã phụ đạo tôi môn lập trình",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -32658,7 +32728,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m038-e001-p12-c0035",
           "kind": "dialogue",
           "speaker": "",
-          "text": "\\cbm thay đồ vừa đọc cuốn hướng dẫn\nsử dụng Sierra, tôi đã nắm bắt\nkha khá mã lệnh cho cô ấy.",
+          "text": "\\cbm nên ban nãy lúc tôi vừa thay đồ\nvừa đọc cuốn hướng dẫn sử dụng\nSierra, tôi đã nắm bắt\nkha khá mã lệnh cho cô ấy.",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -32669,10 +32739,10 @@ window.WCF_DIALOGUE_DATA = {
           "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 12 / Lệnh 35"
         },
         {
-          "id": "m038-e001-p12-c0039",
+          "id": "m038-e001-p12-c0040",
           "kind": "dialogue",
           "speaker": "",
-          "text": "\\cbm Chuyện thật mà tưởng như đùa,\ntôi không biết dùng Siera mặc\ndù tôi là người đã cài đặt cô",
+          "text": "\\cbm Chuyện thật mà tưởng như đùa,\ntôi không biết dùng Siera",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -32680,13 +32750,13 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 12 / Lệnh 39"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 12 / Lệnh 40"
         },
         {
           "id": "m038-e001-p12-c0043",
           "kind": "dialogue",
           "speaker": "",
-          "text": "\\cbm ấy. Não bộ của tôi thiệt sự\nkhông còn chỗ cho bộ môn lập\ntrình, hoặc là do môn lập",
+          "text": "\\cbm mặc dù tôi là người đã\ncài đặt cô ấy. Não bộ của tôi thiệt sự\nkhông còn chỗ cho bộ môn lập\ntrình",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -32697,10 +32767,10 @@ window.WCF_DIALOGUE_DATA = {
           "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 12 / Lệnh 43"
         },
         {
-          "id": "m038-e001-p12-c0047",
+          "id": "m038-e001-p12-c0048",
           "kind": "dialogue",
           "speaker": "",
-          "text": "\\cbm trình khó đến mức tôi không\ntiếp thu nổi. Hoặc là cả hai.",
+          "text": "\\cbm hoặc là do môn lập trình\nkhó đến mức tôi không\ntiếp thu nổi. Hoặc là cả hai.",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -32708,13 +32778,13 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 12 / Lệnh 47"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 12 / Lệnh 48"
         },
         {
-          "id": "m038-e001-p12-c0050",
+          "id": "m038-e001-p12-c0052",
           "kind": "dialogue",
           "speaker": "",
-          "text": "\\cbm Tôi cực kỳ nể Damien và\nMurane, người bạn mà tôi quen\ntrong một nhiệm vụ. Không hiểu",
+          "text": "\\cbm Tôi cực kỳ nể Damien và\nMurane, người bạn mà tôi quen\ntrong một nhiệm vụ.",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -32722,13 +32792,13 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 12 / Lệnh 50"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 12 / Lệnh 52"
         },
         {
-          "id": "m038-e001-p12-c0054",
+          "id": "m038-e001-p12-c0056",
           "kind": "dialogue",
           "speaker": "",
-          "text": "\\cbm sao hai con người này lại có\nthể học được lập trình.",
+          "text": "\\cbm Không hiểu sao hai con người\nnày lại có thể học được lập trình.",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -32736,13 +32806,13 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 12 / Lệnh 54"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 12 / Lệnh 56"
         },
         {
-          "id": "m038-e001-p12-c0057",
+          "id": "m038-e001-p12-c0059",
           "kind": "dialogue",
           "speaker": "",
-          "text": "\\cbm Được rồi Siera, làm việc của\ncô đi nào! Hãy cho mọi người\nthấy AI của Atlantis xịn đến",
+          "text": "\\cbm Được rồi Siera, làm việc của\ncô đi nào! Hãy cho mọi người thấy...",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -32750,13 +32820,13 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 12 / Lệnh 57"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 12 / Lệnh 59"
         },
         {
-          "id": "m038-e001-p12-c0061",
+          "id": "m038-e001-p12-c0062",
           "kind": "dialogue",
           "speaker": "",
-          "text": "\\cbm mức nào!",
+          "text": "\\cbm AI của Atlantis xịn đến mức nào!",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -32764,27 +32834,41 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 12 / Lệnh 61"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 12 / Lệnh 62"
         },
         {
-          "id": "m038-e001-p12-c0063",
+          "id": "m038-e001-p12-c0064",
           "kind": "dialogue",
-          "speaker": "",
+          "speaker": "Kohi",
           "text": "\\cbm Ối cái gì thế Shylvie!",
-          "face": "",
-          "faceName": "",
-          "faceIndex": 0,
+          "face": "Kohi_Giangsinh_Emote1.png",
+          "faceName": "Kohi_Giangsinh_Emote1",
+          "faceIndex": 4,
           "pop": false,
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 12 / Lệnh 63"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 12 / Lệnh 64"
         },
         {
-          "id": "m038-e001-p12-c0065",
+          "id": "m038-e001-p12-c0066",
           "kind": "dialogue",
-          "speaker": "",
+          "speaker": "CV",
           "text": "\\cbm Không phải do tôi!!",
+          "face": "CV_Giangsinh_Emote1.png",
+          "faceName": "CV_Giangsinh_Emote1",
+          "faceIndex": 3,
+          "pop": false,
+          "popTarget": null,
+          "background": 0,
+          "position": 2,
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 12 / Lệnh 66"
+        },
+        {
+          "id": "m038-e001-p12-c0068",
+          "kind": "dialogue",
+          "speaker": "",
+          "text": "\\cbm Tôi nghe thấy tiếng la toáng\ncủa Kohi và Shylvie ở bên\nngoài phòng họp.",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -32792,13 +32876,13 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 12 / Lệnh 65"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 12 / Lệnh 68"
         },
         {
-          "id": "m038-e001-p12-c0067",
+          "id": "m038-e001-p12-c0072",
           "kind": "dialogue",
           "speaker": "",
-          "text": "\\cbm Tôi nghe thấy tiếng la toáng\ncủa Kohi và Shylvie ở bên\nngoài phòng họp. Nối tiếp sau",
+          "text": "\\cbm Nối tiếp sau đó là\ntiếng chén dĩa vỡ tanh bành.",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -32806,13 +32890,13 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 12 / Lệnh 67"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 12 / Lệnh 72"
         },
         {
-          "id": "m038-e001-p12-c0071",
+          "id": "m038-e001-p12-c0075",
           "kind": "dialogue",
           "speaker": "",
-          "text": "\\cbm đó là tiếng chén dĩa vỡ tanh\nbành.",
+          "text": "\\cbm Tôi nghĩ mình nên\nra ngoài giúp họ.",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -32820,27 +32904,27 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 12 / Lệnh 71"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 12 / Lệnh 75"
         },
         {
-          "id": "m038-e001-p12-c0074",
+          "id": "m038-e001-p12-c0078",
           "kind": "dialogue",
-          "speaker": "",
-          "text": "\\cbm Tôi nghĩ mình nên ra ngoài\ngiúp họ.",
-          "face": "",
-          "faceName": "",
-          "faceIndex": 0,
-          "pop": false,
-          "popTarget": null,
-          "background": 0,
-          "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 12 / Lệnh 74"
-        },
-        {
-          "id": "m038-e001-p12-c0077",
-          "kind": "dialogue",
-          "speaker": "",
+          "speaker": "Hải Quỳ",
           "text": "\\cbm Kohi, Shylvie! Mọi người-",
+          "face": "HaiQuy_Giangsinh_Emote.png",
+          "faceName": "HaiQuy_Giangsinh_Emote",
+          "faceIndex": 2,
+          "pop": false,
+          "popTarget": null,
+          "background": 0,
+          "position": 2,
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 12 / Lệnh 78"
+        },
+        {
+          "id": "m038-e001-p12-c0080",
+          "kind": "dialogue",
+          "speaker": "",
+          "text": "\\cbm Tôi mở cửa, chưa kịp nói xong\ncâu thì một đống tuyết nặng\ntrịch đổ ầm xuống đầu tôi.",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -32848,13 +32932,13 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 12 / Lệnh 77"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 12 / Lệnh 80"
         },
         {
-          "id": "m038-e001-p12-c0079",
+          "id": "m038-e001-p12-c0090",
           "kind": "dialogue",
           "speaker": "",
-          "text": "\\cbm Tôi mở cửa, chưa kịp nói xong\ncâu thì một đống tuyết nặng\ntrịch đổ ầm xuống đầu tôi. Cả",
+          "text": "\\cbm Cả cơ thể của tôi bị chôn vùi\ntrong tuyết, cố gắng lắm tôi\nmới ngoi đầu lên được.",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -32862,13 +32946,13 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 12 / Lệnh 79"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 12 / Lệnh 90"
         },
         {
-          "id": "m038-e001-p12-c0089",
+          "id": "m038-e001-p12-c0101",
           "kind": "dialogue",
           "speaker": "",
-          "text": "\\cbm cơ thể của tôi bị chôn vùi\ntrong tuyết, cố gắng lắm tôi\nmới ngoi đầu lên được. Vừa mở",
+          "text": "\\cbm Vừa mở mắt ra thì tôi\nnhìn thấy gương mặt đang\nnhịn cười từ Kohi và Shylvie.",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -32876,55 +32960,41 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 12 / Lệnh 89"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 12 / Lệnh 101"
         },
         {
-          "id": "m038-e001-p12-c0100",
+          "id": "m038-e001-p12-c0105",
           "kind": "dialogue",
-          "speaker": "",
-          "text": "\\cbm mắt ra thì tôi nhìn thấy gương\nmặt đang nhịn cười từ Kohi và\nShylvie.",
-          "face": "",
-          "faceName": "",
-          "faceIndex": 0,
-          "pop": false,
-          "popTarget": null,
-          "background": 0,
-          "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 12 / Lệnh 100"
-        },
-        {
-          "id": "m038-e001-p12-c0104",
-          "kind": "dialogue",
-          "speaker": "",
+          "speaker": "CV",
           "text": "\\cbm Kh—Khục….!",
-          "face": "",
-          "faceName": "",
+          "face": "CV_Giangsinh_Emote1.png",
+          "faceName": "CV_Giangsinh_Emote1",
           "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 12 / Lệnh 104"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 12 / Lệnh 105"
         },
         {
-          "id": "m038-e001-p12-c0106",
+          "id": "m038-e001-p12-c0107",
           "kind": "dialogue",
-          "speaker": "",
+          "speaker": "Kohi",
           "text": "\\cbm AHAHAHAHAHAHAHA!",
-          "face": "",
-          "faceName": "",
+          "face": "Kohi_Giangsinh_Emote1.png",
+          "faceName": "Kohi_Giangsinh_Emote1",
           "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 12 / Lệnh 106"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 12 / Lệnh 107"
         },
         {
-          "id": "m038-e001-p12-c0108",
+          "id": "m038-e001-p12-c0109",
           "kind": "dialogue",
           "speaker": "",
-          "text": "\\cbm Shylvie không thèm giúp tôi\nthoát khỏi đống tuyết mà lại\nlấy điện thoại ra chụp liên",
+          "text": "\\cbm Shylvie không thèm giúp tôi\nthoát khỏi đống tuyết",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -32932,13 +33002,13 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 12 / Lệnh 108"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 12 / Lệnh 109"
         },
         {
           "id": "m038-e001-p12-c0112",
           "kind": "dialogue",
           "speaker": "",
-          "text": "\\cbm hồi. Sau đấy còn vui vẻ chạy\nlại đưa cho tôi xem.",
+          "text": "\\cbm mà lại lấy điện thoại ra\nchụp liên hồi. Sau đấy còn vui vẻ\nchạy lại đưa cho tôi xem.",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -32949,10 +33019,10 @@ window.WCF_DIALOGUE_DATA = {
           "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 12 / Lệnh 112"
         },
         {
-          "id": "m038-e001-p12-c0115",
+          "id": "m038-e001-p12-c0116",
           "kind": "dialogue",
           "speaker": "",
-          "text": "\\cbm Kohi hợp sức cùng Shylvie để\nkéo tôi ra khỏi đống tuyết.\nNgay khi họ vừa cứu tôi thoát",
+          "text": "\\cbm Kohi hợp sức cùng Shylvie để\nkéo tôi ra khỏi đống tuyết.",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -32960,13 +33030,13 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 12 / Lệnh 115"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 12 / Lệnh 116"
         },
         {
           "id": "m038-e001-p12-c0121",
           "kind": "dialogue",
           "speaker": "",
-          "text": "\\cbm ra khỏi đống tuyết, Leo và\nHakase về đến văn phòng.\nShylvie nhanh nhảu chạy đến",
+          "text": "\\cbm Ngay khi họ vừa cứu tôi\nthoát ra khỏi đống tuyết, Leo và Hakase\nvề đến văn phòng.",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -32980,7 +33050,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m038-e001-p12-c0125",
           "kind": "dialogue",
           "speaker": "",
-          "text": "\\cbm đưa cho cả hai người họ xem\nbức hình xấu hổ ban nãy. Và\nđoán xem, họ phản ứng thế nào",
+          "text": "\\cbm Shylvie nhanh nhảu chạy đến\nđưa cho cả hai người họ xem\nbức hình xấu hổ ban nãy.",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -32994,7 +33064,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m038-e001-p12-c0129",
           "kind": "dialogue",
           "speaker": "",
-          "text": "\\cbm nào?",
+          "text": "\\cbm Và đoán xem, họ phản ứng\nthế nào nào?",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -33005,7 +33075,7 @@ window.WCF_DIALOGUE_DATA = {
           "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 12 / Lệnh 129"
         },
         {
-          "id": "m038-e001-p12-c0131",
+          "id": "m038-e001-p12-c0132",
           "kind": "dialogue",
           "speaker": "",
           "text": "\\cbm Hakase ôm bụng cười ngặt\nnghẽo. Ổng ngồi bệt xuống sàn,\nvừa cười vừa dậm chân.",
@@ -33016,10 +33086,10 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 12 / Lệnh 131"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 12 / Lệnh 132"
         },
         {
-          "id": "m038-e001-p12-c0135",
+          "id": "m038-e001-p12-c0136",
           "kind": "dialogue",
           "speaker": "",
           "text": "\\cbm Leo cố nhịn cười một lúc nhưng\nrồi không chịu được đành cười\nphá lên.",
@@ -33030,13 +33100,13 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 12 / Lệnh 135"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 12 / Lệnh 136"
         },
         {
-          "id": "m038-e001-p12-c0139",
+          "id": "m038-e001-p12-c0140",
           "kind": "dialogue",
           "speaker": "",
-          "text": "\\cbm Mọi người cùng nhau dọn dẹp\nđống chén dĩa vỡ hồi nãy.\nShylvie sử dụng phép phục hồi,",
+          "text": "\\cbm Mọi người cùng nhau dọn dẹp\nđống chén dĩa vỡ hồi nãy.",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -33044,13 +33114,13 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 12 / Lệnh 139"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 12 / Lệnh 140"
         },
         {
           "id": "m038-e001-p12-c0144",
           "kind": "dialogue",
           "speaker": "",
-          "text": "\\cbm khiến chúng quay trở về hình\ndạng cũ. Kohi và Hakase bắt\nđầu bày biện đồ ăn lên bàn.",
+          "text": "\\cbm Shylvie sử dụng phép phục hồi,\nkhiến chúng quay trở về hình\ndạng cũ.",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -33064,7 +33134,7 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m038-e001-p12-c0148",
           "kind": "dialogue",
           "speaker": "",
-          "text": "\\cbm Tôi với Leo cùng nhau dọn bớt\ntuyết rồi dùng số tuyết ấy để\nnặn ra mấy con người tuyết có",
+          "text": "\\cbm Kohi và Hakase bắt đầu\nbày biện đồ ăn lên bàn.",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -33075,10 +33145,10 @@ window.WCF_DIALOGUE_DATA = {
           "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 12 / Lệnh 148"
         },
         {
-          "id": "m038-e001-p12-c0152",
+          "id": "m038-e001-p12-c0151",
           "kind": "dialogue",
           "speaker": "",
-          "text": "\\cbm hình thù kỳ lạ.",
+          "text": "\\cbm Tôi với Leo cùng nhau dọn bớt\ntuyết rồi dùng số tuyết ấy để\nnặn ra mấy con người tuyết\ncó hình thù kỳ lạ.",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
@@ -33086,86 +33156,86 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 12 / Lệnh 152"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 12 / Lệnh 151"
         },
         {
-          "id": "m038-e001-p12-c0154",
+          "id": "m038-e001-p12-c0156",
           "kind": "dialogue",
-          "speaker": "",
+          "speaker": "Leo",
           "text": "\\cbm Vậy \" kiệt tác \" này là do bà\nlàm à?",
-          "face": "",
-          "faceName": "",
-          "faceIndex": 0,
+          "face": "Leo_Giangsinh_Emote.png",
+          "faceName": "Leo_Giangsinh_Emote",
+          "faceIndex": 7,
           "pop": false,
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 12 / Lệnh 154"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 12 / Lệnh 156"
         },
         {
-          "id": "m038-e001-p12-c0157",
+          "id": "m038-e001-p12-c0159",
           "kind": "dialogue",
-          "speaker": "",
+          "speaker": "Hải Quỳ",
           "text": "\\cbm Ừm! Tui nghĩ rằng cho cả Văn\nPhòng ngập trong tuyết sẽ hay\nlắm mà dè đâu…",
-          "face": "",
-          "faceName": "",
-          "faceIndex": 0,
+          "face": "HaiQuy_Giangsinh_Emote.png",
+          "faceName": "HaiQuy_Giangsinh_Emote",
+          "faceIndex": 2,
           "pop": false,
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 12 / Lệnh 157"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 12 / Lệnh 159"
         },
         {
-          "id": "m038-e001-p12-c0161",
+          "id": "m038-e001-p12-c0163",
           "kind": "dialogue",
-          "speaker": "",
-          "text": "\\cbm Haha. Ý tưởng không tồi. Cũng\nlâu lắm rồi tui chưa thấy\ntuyết.",
-          "face": "",
-          "faceName": "",
-          "faceIndex": 0,
+          "speaker": "Leo",
+          "text": "\\cbm Haha. Ý tưởng không tồi.\nCũng lâu lắm rồi\ntui chưa thấy tuyết.",
+          "face": "Leo_Giangsinh_Emote.png",
+          "faceName": "Leo_Giangsinh_Emote",
+          "faceIndex": 1,
           "pop": false,
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 12 / Lệnh 161"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 12 / Lệnh 163"
         },
         {
-          "id": "m038-e001-p12-c0165",
+          "id": "m038-e001-p12-c0167",
           "kind": "dialogue",
-          "speaker": "",
+          "speaker": "Hải Quỳ",
           "text": "\\cbm Khoan, chả lẽ Luminus cũng bị\nbiến đổi khí hậu hả?",
-          "face": "",
-          "faceName": "",
-          "faceIndex": 0,
+          "face": "HaiQuy_Giangsinh_Emote.png",
+          "faceName": "HaiQuy_Giangsinh_Emote",
+          "faceIndex": 3,
           "pop": false,
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 12 / Lệnh 165"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 12 / Lệnh 167"
         },
         {
-          "id": "m038-e001-p12-c0168",
+          "id": "m038-e001-p12-c0170",
           "kind": "dialogue",
-          "speaker": "",
-          "text": "\\cbm Đâu có. Tui cắm mặt vào công\nviệc sổ sách nhiều đến mức\ntrôi qua không biết bao nhiêu",
-          "face": "",
-          "faceName": "",
-          "faceIndex": 0,
+          "speaker": "Leo",
+          "text": "\\cbm Đâu có.",
+          "face": "Leo_Giangsinh_Emote.png",
+          "faceName": "Leo_Giangsinh_Emote",
+          "faceIndex": 2,
           "pop": false,
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 12 / Lệnh 168"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 12 / Lệnh 170"
         },
         {
           "id": "m038-e001-p12-c0172",
           "kind": "dialogue",
-          "speaker": "",
-          "text": "\\cbm mùa đông luôn.",
-          "face": "",
-          "faceName": "",
-          "faceIndex": 0,
+          "speaker": "Leo",
+          "text": "\\cbm Tui cắm mặt vào\ncông việc sổ sách nhiều đến mức\ntrôi qua không biết\nbao nhiêu mùa đông luôn.",
+          "face": "Leo_Giangsinh_Emote.png",
+          "faceName": "Leo_Giangsinh_Emote",
+          "faceIndex": 2,
           "pop": false,
           "popTarget": null,
           "background": 0,
@@ -33173,27 +33243,13 @@ window.WCF_DIALOGUE_DATA = {
           "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 12 / Lệnh 172"
         },
         {
-          "id": "m038-e001-p12-c0174",
-          "kind": "dialogue",
-          "speaker": "",
-          "text": "\\cbm Làm vệ thần không gian mệt\nthiệt ha...",
-          "face": "",
-          "faceName": "",
-          "faceIndex": 0,
-          "pop": false,
-          "popTarget": null,
-          "background": 0,
-          "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 12 / Lệnh 174"
-        },
-        {
           "id": "m038-e001-p12-c0177",
           "kind": "dialogue",
-          "speaker": "",
-          "text": "\\cbm Ừ…Làm đặc vụ cũng mệt ngang\nngửa mà ha…",
-          "face": "",
-          "faceName": "",
-          "faceIndex": 0,
+          "speaker": "Hải Quỳ",
+          "text": "\\cbm Làm vệ thần không gian mệt\nthiệt ha...",
+          "face": "HaiQuy_Giangsinh_Emote1.png",
+          "faceName": "HaiQuy_Giangsinh_Emote1",
+          "faceIndex": 1,
           "pop": false,
           "popTarget": null,
           "background": 0,
@@ -33201,60 +33257,74 @@ window.WCF_DIALOGUE_DATA = {
           "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 12 / Lệnh 177"
         },
         {
-          "id": "m038-e001-p12-c0182",
+          "id": "m038-e001-p12-c0180",
           "kind": "dialogue",
-          "speaker": "",
-          "text": "\\cbm Bàn tiệc giáng sinh đã chuẩn\nbị xong! Năm nay Kohi và\nShylvie cùng nhau đứng bếp.",
-          "face": "",
-          "faceName": "",
-          "faceIndex": 0,
+          "speaker": "Leo",
+          "text": "\\cbm Ừ…Làm đặc vụ cũng mệt ngang\nngửa mà ha…",
+          "face": "Leo_Giangsinh_Emote.png",
+          "faceName": "Leo_Giangsinh_Emote",
+          "faceIndex": 2,
           "pop": false,
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 12 / Lệnh 182"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 12 / Lệnh 180"
         },
         {
           "id": "m038-e001-p12-c0186",
           "kind": "dialogue",
-          "speaker": "",
-          "text": "\\cbm Shylvie thì chuẩn bị một nồi\nbò hầm kem ăn cùng bánh mì men\nvà một nồi phô mai thập cẩm",
+          "speaker": "Hải Quỳ",
+          "text": "Bàn tiệc giáng sinh đã chuẩn\nbị xong!",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 0,
           "background": 0,
           "position": 2,
           "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 12 / Lệnh 186"
         },
         {
-          "id": "m038-e001-p12-c0190",
+          "id": "m038-e001-p12-c0189",
           "kind": "dialogue",
-          "speaker": "",
-          "text": "\\cbm được đun chảy ăn cùng một số\nloại thực phẩm phù hợp. Kohi\nthì chuẩn bị bánh socola tan",
+          "speaker": "Hải Quỳ",
+          "text": "Năm nay Kohi và Shylvie\ncùng nhau đứng bếp.",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 0,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 12 / Lệnh 190"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 12 / Lệnh 189"
         },
         {
-          "id": "m038-e001-p12-c0194",
+          "id": "m038-e001-p12-c0192",
           "kind": "dialogue",
-          "speaker": "",
-          "text": "\\cbm chảy cùng bánh khúc gỗ to đùng\nphủ ngập kem.",
+          "speaker": "Hải Quỳ",
+          "text": "Shylvie thì Chuẩn bị một nồi\nbò hầm kem ăn cùng bánh mì men\nvà một nồi phô mai\nthập cẩm được đun chảy",
           "face": "",
           "faceName": "",
           "faceIndex": 0,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 0,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 12 / Lệnh 194"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 12 / Lệnh 192"
+        },
+        {
+          "id": "m038-e001-p12-c0197",
+          "kind": "dialogue",
+          "speaker": "Hải Quỳ",
+          "text": "ăn cùng một số loại\nthực phẩm phù hợp.\nKohi thì chuẩn bị bánh socola tan chảy\ncùng bánh khúc gỗ to đùng phủ ngập kem.",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
+          "pop": true,
+          "popTarget": 0,
+          "background": 0,
+          "position": 2,
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 12 / Lệnh 197"
         }
       ],
       "mapId": 38,
@@ -33272,11 +33342,11 @@ window.WCF_DIALOGUE_DATA = {
         {
           "id": "m038-e001-p15-c0010",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
+          "speaker": "",
           "text": "\\cbm Văn phòng hoàn toàn im ắng\nkhông một bóng người, tuyệt\nvời. Tôi thích sự yên ắng này.",
-          "face": "HaiQuy_Giangsinh_Emote.png",
-          "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 1,
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
@@ -33286,11 +33356,11 @@ window.WCF_DIALOGUE_DATA = {
         {
           "id": "m038-e001-p15-c0014",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
-          "text": "\\cbm Tôi nhướn mắt lên nhìn chiếc\nđồng hồ treo trên tường, còn\ngần nửa ngày nữa mới đến tiệc",
-          "face": "HaiQuy_Giangsinh_Emote.png",
-          "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 1,
+          "speaker": "",
+          "text": "\\cbm Tôi nhướn mắt lên nhìn chiếc\nđồng hồ treo trên tường",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
@@ -33298,27 +33368,27 @@ window.WCF_DIALOGUE_DATA = {
           "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 15 / Lệnh 14"
         },
         {
-          "id": "m038-e001-p15-c0018",
+          "id": "m038-e001-p15-c0017",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
-          "text": "\\cbm giáng sinh.",
-          "face": "HaiQuy_Giangsinh_Emote.png",
-          "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 1,
+          "speaker": "",
+          "text": "\\cbm còn gần nửa ngày nữa\nmới đến tiệc giáng sinh.",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 15 / Lệnh 18"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 15 / Lệnh 17"
         },
         {
           "id": "m038-e001-p15-c0020",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "\\cbm Thế thì thừa sức! Xem bà đây\ntrình diễn tuyệt kỹ viết mã có\nmột không hai nhanh như tia",
+          "text": "\\cbm Thế thì thừa sức! Xem bà đây\ntrình diễn tuyệt kỹ viết mã có\nmột không hai",
           "face": "HaiQuy_Giangsinh_Emote.png",
           "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 1,
+          "faceIndex": 2,
           "pop": false,
           "popTarget": null,
           "background": 0,
@@ -33329,10 +33399,10 @@ window.WCF_DIALOGUE_DATA = {
           "id": "m038-e001-p15-c0024",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "\\cbm chớp đây!",
+          "text": "\\cbm nhanh như tia chớp đây!",
           "face": "HaiQuy_Giangsinh_Emote.png",
           "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 1,
+          "faceIndex": 2,
           "pop": false,
           "popTarget": null,
           "background": 0,
@@ -33342,11 +33412,11 @@ window.WCF_DIALOGUE_DATA = {
         {
           "id": "m038-e001-p15-c0026",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
-          "text": "\\cbm Tôi đạp cửa bước vào phòng họp\nvà bấm bảng điều khiển như bấm\nphím đàn Piano. Trước đó,",
-          "face": "HaiQuy_Giangsinh_Emote.png",
-          "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 1,
+          "speaker": "",
+          "text": "\\cbm Tôi đạp cửa bước vào\nphòng họp và bấm bảng\nđiều khiển như bấm phím đàn Piano.",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
@@ -33356,11 +33426,11 @@ window.WCF_DIALOGUE_DATA = {
         {
           "id": "m038-e001-p15-c0030",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
-          "text": "\\cbm Damien, quản lý của Dahria, đã\nphụ đạo nó môn lập trình nên\nba cái mã này dễ ợt. Tôi có",
-          "face": "HaiQuy_Giangsinh_Emote.png",
-          "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 1,
+          "speaker": "",
+          "text": "\\cbm Damien, quản lý của Dahria,\nđã phụ đạo nó môn lập trình nên\nba cái mã này dễ ợt.",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
@@ -33370,11 +33440,11 @@ window.WCF_DIALOGUE_DATA = {
         {
           "id": "m038-e001-p15-c0034",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
-          "text": "\\cbm thể nhìn lại ký ức của nó để\nhọc hỏi mà.",
-          "face": "HaiQuy_Giangsinh_Emote.png",
-          "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 1,
+          "speaker": "",
+          "text": "\\cbm Tôi có thể nhìn lại ký ức\ncủa nó để học hỏi mà.",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
@@ -33384,11 +33454,11 @@ window.WCF_DIALOGUE_DATA = {
         {
           "id": "m038-e001-p15-c0037",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
+          "speaker": "",
           "text": "\\cbm Xem nào…Sao chép và dán…Chỉnh\nsửa lại…tạch tạch tạch…",
-          "face": "HaiQuy_Giangsinh_Emote.png",
-          "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 5,
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
@@ -33398,11 +33468,11 @@ window.WCF_DIALOGUE_DATA = {
         {
           "id": "m038-e001-p15-c0040",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
+          "speaker": "",
           "text": "\\cbm Dahria là một con hâm gàn dở.\nBản thân chưa bao giờ học về\nlập trình mà nó dám \" mượn \"",
-          "face": "HaiQuy_Giangsinh_Emote.png",
-          "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 1,
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
@@ -33412,11 +33482,11 @@ window.WCF_DIALOGUE_DATA = {
         {
           "id": "m038-e001-p15-c0044",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
-          "text": "\\cbm AI Sierra về, thậm chí còn cài\nđặt thành công vào văn phòng\noái ăm này. Nó cũng cố học đấy",
-          "face": "HaiQuy_Giangsinh_Emote.png",
-          "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 1,
+          "speaker": "",
+          "text": "\\cbm AI Sierra về, thậm chí\ncòn cài đặt thành công\nvào văn phòng oái ăm này.",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
@@ -33426,11 +33496,11 @@ window.WCF_DIALOGUE_DATA = {
         {
           "id": "m038-e001-p15-c0048",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
-          "text": "\\cbm nhưng mà não nó quá nhỏ để có\nthể tiếp thu.",
-          "face": "HaiQuy_Giangsinh_Emote.png",
-          "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 1,
+          "speaker": "",
+          "text": "\\cbm Nó cũng cố học đấy\nnhưng mà não nó\nquá nhỏ để có thể tiếp thu.",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
@@ -33438,27 +33508,27 @@ window.WCF_DIALOGUE_DATA = {
           "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 15 / Lệnh 48"
         },
         {
-          "id": "m038-e001-p15-c0051",
+          "id": "m038-e001-p15-c0052",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
-          "text": "\\cbm Thiệt sự chứ, nó tiếp thu ba\ncái không cần thiết thì nhanh\nlắm mà mấy cái cần thiết nó cứ",
-          "face": "HaiQuy_Giangsinh_Emote.png",
-          "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 1,
+          "speaker": "",
+          "text": "\\cbm Thiệt sự chứ, nó tiếp thu ba\ncái không cần thiết thì nhanh",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 15 / Lệnh 51"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 15 / Lệnh 52"
         },
         {
           "id": "m038-e001-p15-c0055",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
-          "text": "\\cbm vứt bạ đi đâu ấy. Mỗi lần tôi\nmuốn học là lại phải cố nhìn\nlại mớ ký ức hỗn độn bị chèn",
-          "face": "HaiQuy_Giangsinh_Emote.png",
-          "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 1,
+          "speaker": "",
+          "text": "\\cbm mà mấy cái cần thiết nó cứ\nvứt bạ đi đâu ấy.",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
@@ -33466,27 +33536,27 @@ window.WCF_DIALOGUE_DATA = {
           "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 15 / Lệnh 55"
         },
         {
-          "id": "m038-e001-p15-c0059",
+          "id": "m038-e001-p15-c0058",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
-          "text": "\\cbm ép bởi sự tưởng tượng mộng mơ\ncủa nó về mấy cặp đôi trong\ntruyện tranh, trò chơi điện",
-          "face": "HaiQuy_Giangsinh_Emote.png",
-          "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 1,
+          "speaker": "",
+          "text": "\\cbm Mỗi lần tôi muốn học là\nlại phải cố nhìn lại mớ ký ức\nhỗn độn bị chèn ép bởi\nsự tưởng tượng mộng mơ",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 15 / Lệnh 59"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 15 / Lệnh 58"
         },
         {
           "id": "m038-e001-p15-c0063",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
-          "text": "\\cbm tử.",
-          "face": "HaiQuy_Giangsinh_Emote.png",
-          "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 1,
+          "speaker": "",
+          "text": "\\cbm của nó về mấy cặp đôi trong\ntruyện tranh, trò chơi điện tử.",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
@@ -33494,108 +33564,108 @@ window.WCF_DIALOGUE_DATA = {
           "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 15 / Lệnh 63"
         },
         {
-          "id": "m038-e001-p15-c0065",
+          "id": "m038-e001-p15-c0066",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
           "text": "\\cbm Axx, mệt cái đầu!",
-          "face": "HaiQuy_Giangsinh_Emote.png",
-          "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 5,
+          "face": "HaiQuy_Giangsinh_Emote1.png",
+          "faceName": "HaiQuy_Giangsinh_Emote1",
+          "faceIndex": 1,
           "pop": false,
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 15 / Lệnh 65"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 15 / Lệnh 66"
         },
         {
-          "id": "m038-e001-p15-c0067",
+          "id": "m038-e001-p15-c0068",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
           "text": "\\cbm Ồ, không gian thực sự bị méo\nmó giống như trong sách hướng\ndẫn sử dụng Sierra này!",
           "face": "HaiQuy_Giangsinh_Emote.png",
           "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 1,
+          "faceIndex": 4,
           "pop": false,
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 15 / Lệnh 67"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 15 / Lệnh 68"
         },
         {
-          "id": "m038-e001-p15-c0071",
+          "id": "m038-e001-p15-c0072",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
-          "text": "\\cbm Nhìn qua camera, tôi thấy cả\nvăn phòng Wanderer đã ngập\ntrong tuyết. Cơ mà cách bày",
-          "face": "HaiQuy_Giangsinh_Emote.png",
-          "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 1,
+          "speaker": "",
+          "text": "\\cbm Nhìn qua camera, tôi thấy cả\nvăn phòng Wanderer đã ngập\ntrong tuyết.",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 15 / Lệnh 71"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 15 / Lệnh 72"
         },
         {
-          "id": "m038-e001-p15-c0075",
+          "id": "m038-e001-p15-c0076",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
-          "text": "\\cbm trí này trông xấu kinh khủng\nkhiếp, long nhãn của tôi sắp\nnổ rồi. Phải chỉnh lại mới",
-          "face": "HaiQuy_Giangsinh_Emote.png",
-          "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 1,
+          "speaker": "",
+          "text": "\\cbm Cơ mà cách bày trí này\ntrông xấu kinh khủng khiếp,\nlong nhãn của tôi sắp nổ rồi.",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 15 / Lệnh 75"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 15 / Lệnh 76"
         },
         {
-          "id": "m038-e001-p15-c0079",
+          "id": "m038-e001-p15-c0080",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
-          "text": "\\cbm được.",
-          "face": "HaiQuy_Giangsinh_Emote.png",
-          "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 1,
+          "speaker": "",
+          "text": "\\cbm Phải chỉnh lại mới được.",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 15 / Lệnh 79"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 15 / Lệnh 80"
         },
         {
-          "id": "m038-e001-p15-c0081",
+          "id": "m038-e001-p15-c0082",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
+          "speaker": "",
           "text": "\\cbm Tôi bước ra ngoài kiểm tra.\nToàn bộ văn phòng bị phủ đầy\ntuyết trắng xóa.",
-          "face": "HaiQuy_Giangsinh_Emote.png",
-          "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 1,
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 15 / Lệnh 81"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 15 / Lệnh 82"
         },
         {
-          "id": "m038-e001-p15-c0085",
+          "id": "m038-e001-p15-c0086",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
-          "text": "\\cbm Tôi chạm thử vào tuyết dưới\nsàn. Nó là tuyết thật. Đúng là\ncông nghệ Atlantis có khác.",
-          "face": "HaiQuy_Giangsinh_Emote.png",
-          "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 1,
+          "speaker": "",
+          "text": "\\cbm Tôi chạm thử vào tuyết dưới\nsàn. Nó là tuyết thật",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 15 / Lệnh 85"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 15 / Lệnh 86"
         },
         {
           "id": "m038-e001-p15-c0089",
           "kind": "dialogue",
           "speaker": "CV",
-          "text": "\\cbm Ơ! Quỳ à! Bà đến sớm\nthế?",
+          "text": "\\cbm Ơ! Quỳ à!\nBà đến sớm thế?",
           "face": "CV_Giangsinh_Emote1.png",
           "faceName": "CV_Giangsinh_Emote1",
           "faceIndex": 1,
@@ -33612,7 +33682,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "\\cbm Sao, chả lẽ không được\nđến sớm à?",
           "face": "HaiQuy_Giangsinh_Emote.png",
           "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 1,
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
@@ -33636,11 +33706,11 @@ window.WCF_DIALOGUE_DATA = {
         {
           "id": "m038-e001-p15-c0099",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
+          "speaker": "",
           "text": "\\cbm Nói rồi Kohi nhanh nhảu cúi\nngười xuống hốt một mớ tuyết\nvào tay rồi nhào nặn nó thành",
-          "face": "HaiQuy_Giangsinh_Emote.png",
-          "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 1,
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
@@ -33650,11 +33720,11 @@ window.WCF_DIALOGUE_DATA = {
         {
           "id": "m038-e001-p15-c0103",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
-          "text": "\\cbm một quả bóng, ném thẳng vào\nlưng của Shylvie. Shylvie\nhưởng ứng theo. Nó dậm chân",
-          "face": "HaiQuy_Giangsinh_Emote.png",
-          "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 1,
+          "speaker": "",
+          "text": "\\cbm một quả bóng, ném thẳng vào\nlưng của Shylvie. Shylvie\nhưởng ứng theo.",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
@@ -33664,11 +33734,11 @@ window.WCF_DIALOGUE_DATA = {
         {
           "id": "m038-e001-p15-c0107",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
-          "text": "\\cbm xuống, hàng chục quả bóng\ntuyết tròn vo từ dưới sàn bay\nlên.",
-          "face": "HaiQuy_Giangsinh_Emote.png",
-          "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 1,
+          "speaker": "",
+          "text": "\\cbm Nó dậm chân xuống,\nhàng chục quả bóng tuyết\ntròn vo từ dưới sàn bay lên.",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
@@ -33696,7 +33766,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "\\cbm Xin kiếu!",
           "face": "HaiQuy_Giangsinh_Emote.png",
           "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 1,
+          "faceIndex": 2,
           "pop": false,
           "popTarget": null,
           "background": 0,
@@ -33720,11 +33790,11 @@ window.WCF_DIALOGUE_DATA = {
         {
           "id": "m038-e001-p15-c0120",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
-          "text": "\\cbm vào văn phòng. Đúng lúc đấy\nShylvie vừa nặn xong một quả\nbóng tuyết khổng lồ. Bị giật",
-          "face": "HaiQuy_Giangsinh_Emote.png",
-          "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 1,
+          "speaker": "",
+          "text": "\\cbm vào văn phòng. Đúng lúc đấy\nShylvie vừa nặn xong một quả\nbóng tuyết khổng lồ.",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
@@ -33734,11 +33804,11 @@ window.WCF_DIALOGUE_DATA = {
         {
           "id": "m038-e001-p15-c0124",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
-          "text": "\\cbm mình, Shylvie trượt tay ném\nthẳng vào đầu tôi.",
-          "face": "HaiQuy_Giangsinh_Emote.png",
-          "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 1,
+          "speaker": "",
+          "text": "\\cbm Bị giật mình, Shylvie trượt\ntay ném thẳng vào đầu tôi.",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
@@ -33748,11 +33818,11 @@ window.WCF_DIALOGUE_DATA = {
         {
           "id": "m038-e001-p15-c0133",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
+          "speaker": "",
           "text": "\\cbm Cả cơ thể của tôi bị chôn vùi\ntrong quả bóng tuyết, cố gắng\nlắm tôi mới ngoi đầu lên được.",
-          "face": "HaiQuy_Giangsinh_Emote.png",
-          "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 1,
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
@@ -33762,11 +33832,11 @@ window.WCF_DIALOGUE_DATA = {
         {
           "id": "m038-e001-p15-c0144",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
+          "speaker": "",
           "text": "\\cbm Vừa mở mắt ra thì tôi nhìn\nthấy gương mặt đang nhịn cười\ntừ Kohi và Shylvie.",
-          "face": "HaiQuy_Giangsinh_Emote.png",
-          "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 1,
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
@@ -33776,11 +33846,11 @@ window.WCF_DIALOGUE_DATA = {
         {
           "id": "m038-e001-p15-c0148",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
+          "speaker": "CV",
           "text": "\\cbm Kh—Khục….!",
-          "face": "HaiQuy_Giangsinh_Emote.png",
-          "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 5,
+          "face": "CV_Giangsinh_Emote1.png",
+          "faceName": "CV_Giangsinh_Emote1",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
@@ -33794,7 +33864,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "\\cbm AHAHAHAHAHAHAHA!",
           "face": "Kohi_Giangsinh_Emote1.png",
           "faceName": "Kohi_Giangsinh_Emote1",
-          "faceIndex": 2,
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
@@ -33804,11 +33874,11 @@ window.WCF_DIALOGUE_DATA = {
         {
           "id": "m038-e001-p15-c0152",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
-          "text": "\\cbm Shylvie không thèm giúp tôi\nthoát khỏi đống tuyết mà lại\nlấy điện thoại ra chụp liên",
-          "face": "HaiQuy_Giangsinh_Emote.png",
-          "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 1,
+          "speaker": "",
+          "text": "\\cbm Shylvie không thèm giúp tôi\nthoát khỏi đống tuyết",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
@@ -33816,41 +33886,41 @@ window.WCF_DIALOGUE_DATA = {
           "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 15 / Lệnh 152"
         },
         {
-          "id": "m038-e001-p15-c0156",
+          "id": "m038-e001-p15-c0155",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
-          "text": "\\cbm hồi. Sau đấy còn vui vẻ chạy\nlại đưa cho tôi xem, miệng\nkhông ngừng khen là trông tôi",
-          "face": "HaiQuy_Giangsinh_Emote.png",
-          "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 1,
+          "speaker": "",
+          "text": "\\cbm mà lại lấy điện thoại ra\nchụp liên hồi. Sau đấy còn vui vẻ\nchạy lại đưa cho tôi xem",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 15 / Lệnh 156"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 15 / Lệnh 155"
         },
         {
-          "id": "m038-e001-p15-c0160",
+          "id": "m038-e001-p15-c0159",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
-          "text": "\\cbm dễ thương lắm.",
-          "face": "HaiQuy_Giangsinh_Emote.png",
-          "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 1,
+          "speaker": "",
+          "text": "\\cbm miệng không ngừng khen\nlà trông tôi dễ thương lắm.",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 15 / Lệnh 160"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 15 / Lệnh 159"
         },
         {
           "id": "m038-e001-p15-c0162",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
-          "text": "\\cbm Đó là lý do mà Shylvie có tên\ntrong danh sách đen của tôi.\nTừ hôm nay tôi sẽ nâng nó lên",
-          "face": "HaiQuy_Giangsinh_Emote.png",
-          "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 1,
+          "speaker": "",
+          "text": "\\cbm Đó là lý do mà Shylvie có tên\ntrong danh sách đen của tôi.",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
@@ -33858,18 +33928,18 @@ window.WCF_DIALOGUE_DATA = {
           "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 15 / Lệnh 162"
         },
         {
-          "id": "m038-e001-p15-c0166",
+          "id": "m038-e001-p15-c0165",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
-          "text": "\\cbm hạng nhất.",
-          "face": "HaiQuy_Giangsinh_Emote.png",
-          "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 1,
+          "speaker": "",
+          "text": "\\cbm Từ hôm nay tôi sẽ\nnâng nó lên hạng nhất.",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 15 / Lệnh 166"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 15 / Lệnh 165"
         },
         {
           "id": "m038-e001-p15-c0168",
@@ -33888,11 +33958,11 @@ window.WCF_DIALOGUE_DATA = {
         {
           "id": "m038-e001-p15-c0170",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
-          "text": "\\cbm Leo mở cửa bước vào, lập tức\nnhìn về phía tôi. Ngay sau\nlưng Leo là Hakase, một tên ma",
-          "face": "HaiQuy_Giangsinh_Emote.png",
-          "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 1,
+          "speaker": "",
+          "text": "\\cbm Leo mở cửa bước vào, lập tức\nnhìn về phía tôi.",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
@@ -33900,27 +33970,27 @@ window.WCF_DIALOGUE_DATA = {
           "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 15 / Lệnh 170"
         },
         {
-          "id": "m038-e001-p15-c0174",
+          "id": "m038-e001-p15-c0173",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
-          "text": "\\cbm vương đáng gờm vừa mới tuyển\nvào văn phòng được vài tháng,\nđang bám lên vai Leo, nhón",
-          "face": "HaiQuy_Giangsinh_Emote.png",
-          "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 1,
+          "speaker": "",
+          "text": "\\cbm Ngay sau lưng Leo là Hakase,\nmột tên ma vương đáng gờm\nvừa mới tuyển vào văn phòng\nđược vài tháng",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 15 / Lệnh 174"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 15 / Lệnh 173"
         },
         {
           "id": "m038-e001-p15-c0178",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
-          "text": "\\cbm người lên để xem chuyện gì vừa\ndiễn ra.",
-          "face": "HaiQuy_Giangsinh_Emote.png",
-          "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 1,
+          "speaker": "",
+          "text": "\\cbm đang bám lên vai Leo,\nnhón người lên để xem\nchuyện gì vừa diễn ra.",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
@@ -33928,49 +33998,49 @@ window.WCF_DIALOGUE_DATA = {
           "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 15 / Lệnh 178"
         },
         {
-          "id": "m038-e001-p15-c0181",
+          "id": "m038-e001-p15-c0182",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
+          "speaker": "",
           "text": "\\cbm Hakase ôm bụng cười phá lên,\ntay không ngừng chỉ vào tôi.",
-          "face": "HaiQuy_Giangsinh_Emote.png",
-          "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 1,
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 15 / Lệnh 181"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 15 / Lệnh 182"
         },
         {
-          "id": "m038-e001-p15-c0184",
+          "id": "m038-e001-p15-c0185",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
+          "speaker": "",
           "text": "\\cbm Leo quay mặt đị cố nhịn cười\nmột lúc nhưng rồi không chịu\nđược đành cười theo Hakase.",
-          "face": "HaiQuy_Giangsinh_Emote.png",
-          "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 1,
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 15 / Lệnh 184"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 15 / Lệnh 185"
         },
         {
-          "id": "m038-e001-p15-c0188",
+          "id": "m038-e001-p15-c0189",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
-          "text": "\\cbm Cả bọn cùng hợp sức để kéo tôi\nra khỏi đống tuyết.",
-          "face": "HaiQuy_Giangsinh_Emote.png",
-          "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 1,
+          "speaker": "",
+          "text": "\\cbm Cả bọn cùng hợp sức\nđể kéo tôi ra khỏi đống tuyết.",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
           "pop": false,
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 15 / Lệnh 188"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 15 / Lệnh 189"
         },
         {
-          "id": "m038-e001-p15-c0193",
+          "id": "m038-e001-p15-c0194",
           "kind": "dialogue",
           "speaker": "Leo",
           "text": "\\cbm Quỳ à, cảm ơn bà nha!\nTrang trí đẹp đấy!",
@@ -33981,27 +34051,27 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 15 / Lệnh 193"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 15 / Lệnh 194"
         },
         {
-          "id": "m038-e001-p15-c0196",
+          "id": "m038-e001-p15-c0197",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
           "text": "\\cbm Ờ. Không có gì đâu, nhìn\nđẹp là được rồi.",
           "face": "HaiQuy_Giangsinh_Emote.png",
           "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 1,
+          "faceIndex": 2,
           "pop": false,
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 15 / Lệnh 196"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 15 / Lệnh 197"
         },
         {
-          "id": "m038-e001-p15-c0199",
+          "id": "m038-e001-p15-c0200",
           "kind": "dialogue",
           "speaker": "Leo",
-          "text": "\\cbm Đẹp chứ. Nó làm tui nhớ\nđến quê nhà. Cũng lâu\nlắm rồi tui chưa thấy",
+          "text": "\\cbm Đẹp chứ. Nó làm tui nhớ\nđến quê nhà.",
           "face": "Leo_Giangsinh_Emote.png",
           "faceName": "Leo_Giangsinh_Emote",
           "faceIndex": 1,
@@ -34009,13 +34079,13 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 15 / Lệnh 199"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 15 / Lệnh 200"
         },
         {
           "id": "m038-e001-p15-c0203",
           "kind": "dialogue",
           "speaker": "Leo",
-          "text": "\\cbm tuyết.",
+          "text": "\\cbm Cũng lâu lắm rồi\ntui chưa thấy tuyết.",
           "face": "Leo_Giangsinh_Emote.png",
           "faceName": "Leo_Giangsinh_Emote",
           "faceIndex": 1,
@@ -34026,7 +34096,7 @@ window.WCF_DIALOGUE_DATA = {
           "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 15 / Lệnh 203"
         },
         {
-          "id": "m038-e001-p15-c0205",
+          "id": "m038-e001-p15-c0206",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
           "text": "\\cbm Luminus cũng bị biến đổi\nkhí hậu hả?",
@@ -34037,38 +34107,38 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 15 / Lệnh 205"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 15 / Lệnh 206"
         },
         {
-          "id": "m038-e001-p15-c0208",
+          "id": "m038-e001-p15-c0209",
           "kind": "dialogue",
           "speaker": "Leo",
-          "text": "\\cbm Đâu có. Tui cắm mặt vào\ncông việc sổ sách nhiều\nđến mức trôi qua không",
+          "text": "\\cbm Đâu có.",
           "face": "Leo_Giangsinh_Emote.png",
           "faceName": "Leo_Giangsinh_Emote",
-          "faceIndex": 1,
+          "faceIndex": 2,
           "pop": false,
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 15 / Lệnh 208"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 15 / Lệnh 209"
         },
         {
-          "id": "m038-e001-p15-c0212",
+          "id": "m038-e001-p15-c0211",
           "kind": "dialogue",
           "speaker": "Leo",
-          "text": "\\cbm biết bao nhiêu mùa đông\nluôn.",
+          "text": "\\cbm Tui cắm mặt vào công việc\nsổ sách nhiều đến mức\ntrôi qua không biết\nbao nhiêu mùa đông luôn.",
           "face": "Leo_Giangsinh_Emote.png",
           "faceName": "Leo_Giangsinh_Emote",
-          "faceIndex": 1,
+          "faceIndex": 2,
           "pop": false,
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 15 / Lệnh 212"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 15 / Lệnh 211"
         },
         {
-          "id": "m038-e001-p15-c0215",
+          "id": "m038-e001-p15-c0216",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
           "text": "\\cbm Nghe khổ thân vậy? Có\ntính nghỉ việc chưa?",
@@ -34079,133 +34149,147 @@ window.WCF_DIALOGUE_DATA = {
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 15 / Lệnh 215"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 15 / Lệnh 216"
         },
         {
-          "id": "m038-e001-p15-c0218",
+          "id": "m038-e001-p15-c0219",
           "kind": "dialogue",
           "speaker": "Leo",
-          "text": "\\cbm Trời, muốn nghỉ mà có\nnghỉ được đâu. Lần nào\nnghỉ là i xì đúc hôm đấy",
+          "text": "Trời, muốn nghỉ mà có\nnghỉ được đâu.",
           "face": "Leo_Giangsinh_Emote.png",
           "faceName": "Leo_Giangsinh_Emote",
-          "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "faceIndex": 4,
+          "pop": true,
+          "popTarget": 5,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 15 / Lệnh 218"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 15 / Lệnh 219"
         },
         {
           "id": "m038-e001-p15-c0222",
           "kind": "dialogue",
           "speaker": "Leo",
-          "text": "\\cbm mấy đứa đồng nghiệp sẽ\nđể lọt một sự kiện dị\nbiến chiều không gian",
+          "text": "Lần nào nghỉ là i xì đúc\nhôm đấy",
           "face": "Leo_Giangsinh_Emote.png",
           "faceName": "Leo_Giangsinh_Emote",
-          "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "faceIndex": 4,
+          "pop": true,
+          "popTarget": 5,
           "background": 0,
           "position": 2,
           "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 15 / Lệnh 222"
         },
         {
-          "id": "m038-e001-p15-c0226",
+          "id": "m038-e001-p15-c0225",
           "kind": "dialogue",
           "speaker": "Leo",
-          "text": "\\cbm liền…! Đi khắc phục mệt\nchết đi được.",
+          "text": "mấy đứa đồng nghiệp sẽ\nđể lọt một sự kiện dị\nbiến chiều không gian",
           "face": "Leo_Giangsinh_Emote.png",
           "faceName": "Leo_Giangsinh_Emote",
-          "faceIndex": 7,
-          "pop": false,
-          "popTarget": null,
+          "faceIndex": 2,
+          "pop": true,
+          "popTarget": 5,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 15 / Lệnh 226"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 15 / Lệnh 225"
         },
         {
           "id": "m038-e001-p15-c0229",
           "kind": "dialogue",
-          "speaker": "Hải Quỳ",
-          "text": "\\cbm Rồi, hiểu luôn. Haiz….",
-          "face": "HaiQuy_Giangsinh_Emote.png",
-          "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 5,
-          "pop": false,
-          "popTarget": null,
+          "speaker": "Leo",
+          "text": "Đi khắc phục mệt\nchết đi được.",
+          "face": "Leo_Giangsinh_Emote.png",
+          "faceName": "Leo_Giangsinh_Emote",
+          "faceIndex": 2,
+          "pop": true,
+          "popTarget": 5,
           "background": 0,
           "position": 2,
           "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 15 / Lệnh 229"
         },
         {
-          "id": "m038-e001-p15-c0231",
+          "id": "m038-e001-p15-c0232",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "\\cbm Năm nay Kohi và Shylvie cùng\nnhau đứng bếp. Shylvie thì\nchuẩn bị một nồi bò hầm kem ăn",
-          "face": "HaiQuy_Giangsinh_Emote.png",
-          "faceName": "HaiQuy_Giangsinh_Emote",
+          "text": "\\cbm Rồi, hiểu luôn. Haiz….",
+          "face": "HaiQuy_Giangsinh_Emote1.png",
+          "faceName": "HaiQuy_Giangsinh_Emote1",
           "faceIndex": 1,
           "pop": false,
           "popTarget": null,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 15 / Lệnh 231"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 15 / Lệnh 232"
         },
         {
           "id": "m038-e001-p15-c0235",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "\\cbm cùng bánh mì men và một nồi\nphô mai thập cẩm được đun chảy\năn cùng một số loại thực phẩm",
-          "face": "HaiQuy_Giangsinh_Emote.png",
-          "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "text": "Năm nay Kohi và Shylvie cùng\nnhau đứng bếp.",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
+          "pop": true,
+          "popTarget": 0,
           "background": 0,
           "position": 2,
           "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 15 / Lệnh 235"
         },
         {
-          "id": "m038-e001-p15-c0239",
+          "id": "m038-e001-p15-c0238",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "\\cbm phù hợp. Kohi thì chuẩn bị\nbánh socola tan chảy cùng bánh\nkhúc gỗ to đùng phủ ngập kem.",
-          "face": "HaiQuy_Giangsinh_Emote.png",
-          "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "text": "Shylvie thì chuẩn bị một nồi\nbò hầm kem ăn cùng bánh mì men\nvà một nồi phô mai thập cẩm\nđược đun chảy",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
+          "pop": true,
+          "popTarget": 0,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 15 / Lệnh 239"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 15 / Lệnh 238"
         },
         {
           "id": "m038-e001-p15-c0243",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "\\cbm Leo và Hakase bắt đầu bày biện\nđồ ăn lên bàn.",
-          "face": "HaiQuy_Giangsinh_Emote.png",
-          "faceName": "HaiQuy_Giangsinh_Emote",
-          "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "text": "ăn cùng một số loại\nthực phẩm phù hợp. Kohi thì\nchuẩn bị bánh socola tan chảy",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
+          "pop": true,
+          "popTarget": 0,
           "background": 0,
           "position": 2,
           "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 15 / Lệnh 243"
         },
         {
-          "id": "m038-e001-p15-c0248",
+          "id": "m038-e001-p15-c0247",
           "kind": "dialogue",
           "speaker": "Hải Quỳ",
-          "text": "\\cbm Bàn tiệc giáng sinh đã chuẩn\nbị xong!",
+          "text": "cùng bánh khúc gỗ to đùng\nphủ ngập kem. Leo và Hakase\nbắt đầu bày biện đồ ăn lên bàn.",
           "face": "HaiQuy_Giangsinh_Emote.png",
           "faceName": "HaiQuy_Giangsinh_Emote",
           "faceIndex": 1,
-          "pop": false,
-          "popTarget": null,
+          "pop": true,
+          "popTarget": 0,
           "background": 0,
           "position": 2,
-          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 15 / Lệnh 248"
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 15 / Lệnh 247"
+        },
+        {
+          "id": "m038-e001-p15-c0254",
+          "kind": "dialogue",
+          "speaker": "Hải Quỳ",
+          "text": "Bàn tiệc giáng sinh\nđã chuẩn bị xong!",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
+          "pop": true,
+          "popTarget": 0,
+          "background": 0,
+          "position": 2,
+          "source": "Map038 / Event 1 SCN-MKT-CHRISTMAS-PARTY [E001] / Trang 15 / Lệnh 254"
         }
       ],
       "mapId": 38,
@@ -83949,6 +84033,71 @@ window.WCF_DIALOGUE_DATA = {
       "search": "69 TEST — Route Checkpoint Hub — Route Checkpoint Hub BGM TEST — 20 TRACKS [E042]"
     },
     {
+      "id": "m069-e043-p01",
+      "title": "Map69 · THỬ BIẾN HÌNH - 4 DẠNG [E043] · Trang 1",
+      "group": "Map69 (TEST — Route Checkpoint Hub — Route Checkpoint Hub)",
+      "start": "Map069 / Event 43 THỬ BIẾN HÌNH - 4 DẠNG [E043] / Trang 1",
+      "end": "Hết nội dung của event/page này",
+      "frames": [
+        {
+          "id": "m069-e043-p01-c0001",
+          "kind": "dialogue",
+          "speaker": "",
+          "text": "Riu có sẵn ngay từ đầu.\nChọn thẻ mở trong lượt chơi thử này.\nBấm D để dùng phép biến hình.",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
+          "pop": false,
+          "popTarget": null,
+          "background": 0,
+          "position": 2,
+          "source": "Map069 / Event 43 THỬ BIẾN HÌNH - 4 DẠNG [E043] / Trang 1 / Lệnh 1"
+        },
+        {
+          "id": "m069-e043-p01-choice-c0005",
+          "kind": "choice",
+          "title": "Lựa chọn xuất hiện trong game",
+          "text": "1. Thử biến hình\n2. Mở từng thẻ\n3. Thiết lập nhanh\n4. Hủy",
+          "choices": [
+            "Thử biến hình",
+            "Mở từng thẻ",
+            "Thiết lập nhanh",
+            "Hủy"
+          ],
+          "source": "Map069 / Event 43 THỬ BIẾN HÌNH - 4 DẠNG [E043] / Trang 1 / Lệnh 5"
+        },
+        {
+          "id": "m069-e043-p01-choice-c0014",
+          "kind": "choice",
+          "title": "Lựa chọn xuất hiện trong game",
+          "text": "1. Gamemerr\n2. Sanic\n3. Diana\n4. Hủy",
+          "choices": [
+            "Gamemerr",
+            "Sanic",
+            "Diana",
+            "Hủy"
+          ],
+          "source": "Map069 / Event 43 THỬ BIẾN HÌNH - 4 DẠNG [E043] / Trang 1 / Lệnh 14"
+        },
+        {
+          "id": "m069-e043-p01-choice-c0029",
+          "kind": "choice",
+          "title": "Lựa chọn xuất hiện trong game",
+          "text": "1. Mở cả 4 thẻ\n2. Chỉ giữ thẻ Riu\n3. Hủy",
+          "choices": [
+            "Mở cả 4 thẻ",
+            "Chỉ giữ thẻ Riu",
+            "Hủy"
+          ],
+          "source": "Map069 / Event 43 THỬ BIẾN HÌNH - 4 DẠNG [E043] / Trang 1 / Lệnh 29"
+        }
+      ],
+      "mapId": 69,
+      "eventId": 43,
+      "pageIndex": 1,
+      "search": "69 TEST — Route Checkpoint Hub — Route Checkpoint Hub THỬ BIẾN HÌNH - 4 DẠNG [E043]"
+    },
+    {
       "id": "ce019",
       "title": "Common Event 19 · MKT — Checkout now or keep shopping [CE19]",
       "group": "Common Event",
@@ -84055,6 +84204,84 @@ window.WCF_DIALOGUE_DATA = {
       "search": "common event 19 MKT — Checkout now or keep shopping [CE19]"
     },
     {
+      "id": "ce020",
+      "title": "Common Event 20 · ITEM — Receive RAM [CE20]",
+      "group": "Common Event",
+      "start": "Common Event 20 ITEM — Receive RAM [CE20]",
+      "end": "Hết Common Event",
+      "frames": [
+        {
+          "id": "ce020-c0002",
+          "kind": "dialogue",
+          "speaker": "Hải Quỳ",
+          "text": "Cái gì thế này? một thanh ram?",
+          "face": "HaiQuy_Giangsinh_Emote.png",
+          "faceName": "HaiQuy_Giangsinh_Emote",
+          "faceIndex": 1,
+          "pop": false,
+          "popTarget": null,
+          "background": 0,
+          "position": 2,
+          "source": "Common Event 20 ITEM — Receive RAM [CE20] / Lệnh 2"
+        }
+      ],
+      "commonEventId": 20,
+      "search": "common event 20 ITEM — Receive RAM [CE20]"
+    },
+    {
+      "id": "ce021",
+      "title": "Common Event 21 · CARD — Diana: encounter after 10 RAM [CE21]",
+      "group": "Common Event",
+      "start": "Common Event 21 CARD — Diana: encounter after 10 RAM [CE21]",
+      "end": "Hết Common Event",
+      "frames": [
+        {
+          "id": "ce021-c0009",
+          "kind": "dialogue",
+          "speaker": "Hải Quỳ",
+          "text": "Hải Quỳ: Thật không ngờ\nGiáng sinh vẫn có khách tới\nvăn phòng",
+          "face": "HaiQuy_Giangsinh_Emote.png",
+          "faceName": "HaiQuy_Giangsinh_Emote",
+          "faceIndex": 1,
+          "pop": false,
+          "popTarget": null,
+          "background": 0,
+          "position": 2,
+          "source": "Common Event 21 CARD — Diana: encounter after 10 RAM [CE21] / Lệnh 9"
+        },
+        {
+          "id": "ce021-c0013",
+          "kind": "dialogue",
+          "speaker": "",
+          "text": "Diana: Cảm ơn chị đã tặng em\nchỗ Ram này, đủ cho em ăn no\nrồi",
+          "face": "",
+          "faceName": "",
+          "faceIndex": 0,
+          "pop": false,
+          "popTarget": null,
+          "background": 0,
+          "position": 2,
+          "source": "Common Event 21 CARD — Diana: encounter after 10 RAM [CE21] / Lệnh 13"
+        },
+        {
+          "id": "ce021-c0017",
+          "kind": "dialogue",
+          "speaker": "Hải Quỳ",
+          "text": "Hải Quỳ: Vậy cũng coi như yêu\ncầu hoàn thành nhỉ",
+          "face": "HaiQuy_Giangsinh_Emote.png",
+          "faceName": "HaiQuy_Giangsinh_Emote",
+          "faceIndex": 1,
+          "pop": false,
+          "popTarget": null,
+          "background": 0,
+          "position": 2,
+          "source": "Common Event 21 CARD — Diana: encounter after 10 RAM [CE21] / Lệnh 17"
+        }
+      ],
+      "commonEventId": 21,
+      "search": "common event 21 CARD — Diana: encounter after 10 RAM [CE21]"
+    },
+    {
       "id": "chat-christmas-test",
       "title": "Group Chat · christmas_test",
       "group": "Điện thoại / Group Chat",
@@ -84068,7 +84295,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Ủa, mấy nay có ai liên lạc được với Quỳ không??",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 804"
+          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 602"
         },
         {
           "id": "chat-christmas-test-002",
@@ -84077,7 +84304,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Chịu, chả biết bà ấy đi đâu.",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 805"
+          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 603"
         },
         {
           "id": "chat-christmas-test-003",
@@ -84086,7 +84313,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Tui không thấy Quỳ onl luôn ấy.",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 806"
+          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 604"
         },
         {
           "id": "chat-christmas-test-004",
@@ -84095,7 +84322,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Tôi cũng vậy.",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 807"
+          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 605"
         },
         {
           "id": "chat-christmas-test-005",
@@ -84104,7 +84331,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Hừm. Vậy mọi người tính giáng sinh năm nay tổ chức như thế nào?",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 810"
+          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 608"
         },
         {
           "id": "chat-christmas-test-006",
@@ -84113,7 +84340,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Ồ, bên mình có tổ chức giáng sinh mỗi năm luôn hả?",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 811"
+          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 609"
         },
         {
           "id": "chat-christmas-test-007",
@@ -84122,7 +84349,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Có chứ! Giáng sinh năm ngoái bọn tui đóng giả làm ông già Noel để đi tặng quà cho khách hàng ấy.",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 812"
+          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 610"
         },
         {
           "id": "chat-christmas-test-008",
@@ -84131,7 +84358,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Nói đúng hơn là đột nhập trái phép đó. Năm ngoái Leo suýt nữa bị bắt được, may mà ổng biến thành dơi nên trốn kịp.",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 813"
+          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 611"
         },
         {
           "id": "chat-christmas-test-009",
@@ -84140,7 +84367,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Nè, tại ai vậy hả?? Nếu lúc đó ông không đạp tui xuống đột ngột thì đâu có chuyện đó.",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 814"
+          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 612"
         },
         {
           "id": "chat-christmas-test-010",
@@ -84149,7 +84376,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Nhí nhí mọi người, cho tôi hỏi cái.",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 815"
+          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 613"
         },
         {
           "id": "chat-christmas-test-011",
@@ -84158,7 +84385,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Sao thế?",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 816"
+          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 614"
         },
         {
           "id": "chat-christmas-test-012",
@@ -84167,7 +84394,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Hả, hỏi gì.",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 817"
+          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 615"
         },
         {
           "id": "chat-christmas-test-013",
@@ -84176,7 +84403,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Bọn mình…có khách hàng hả?",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 818"
+          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 616"
         },
         {
           "id": "chat-christmas-test-014",
@@ -84185,7 +84412,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Trời má trùng hợp ghê, cũng đang tính hỏi. Đến giờ tôi vẫn chưa hiểu văn phòng của mình có công việc gì luôn.",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 819"
+          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 617"
         },
         {
           "id": "chat-christmas-test-015",
@@ -84194,7 +84421,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Ờm….Bà biết đó, ờm...",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 820"
+          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 618"
         },
         {
           "id": "chat-christmas-test-016",
@@ -84203,7 +84430,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Giải quyết yêu cầu của khách hàng đến từ đa chiều không gian khác nhau. Lúc thì điều tra án mạng, lúc thì điều tra chân tướng sự kiện bất thường. Có lúc thì đi bảo vệ, giải cứu dân thường hoặc là đi thanh trừng quái vật.",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 821"
+          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 619"
         },
         {
           "id": "chat-christmas-test-017",
@@ -84212,7 +84439,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Không biết lý do vì sao mà dạo gần đây bọn tôi toàn nhận được yêu cầu đi thanh trừng quái vật nên là không muốn để mọi người đi. Vì mọi người chưa được rèn luyện lẫn trang bị phù hợp nên là không thể để mọi người mạo hiểm được.",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 822"
+          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 620"
         },
         {
           "id": "chat-christmas-test-018",
@@ -84221,7 +84448,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Đa phần công việc thanh trừng quái vật bọn tui toàn để cho Hải Quỳ giải quyết thôi. Bả bắn tia năng lượng một phát là xong ngay ấy mà.",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 823"
+          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 621"
         },
         {
           "id": "chat-christmas-test-019",
@@ -84230,7 +84457,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Và…đó cũng là vấn đề mà bọn tôi đang nhức đầu đây,",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 824"
+          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 622"
         },
         {
           "id": "chat-christmas-test-020",
@@ -84239,7 +84466,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Hả? Sao lại nhức đầu?",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 825"
+          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 623"
         },
         {
           "id": "chat-christmas-test-021",
@@ -84248,7 +84475,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Đừng nói là bả bắn beam xuyên không gian nhé?",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 826"
+          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 624"
         },
         {
           "id": "chat-christmas-test-022",
@@ -84257,7 +84484,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Nah, không phải đâu.",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 827"
+          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 625"
         },
         {
           "id": "chat-christmas-test-023",
@@ -84266,7 +84493,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Để du hành sang chiều không gian khác, tôi cùng với cựu thành viên đã chế tạo ra một trang bị, một chiếc vòng tay có gắn la bàn, giúp cho người du hành có thể thích ứng kịp thời với quy luật sống ở chiều không gian đấy.",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 828"
+          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 626"
         },
         {
           "id": "chat-christmas-test-024",
@@ -84275,7 +84502,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Mỗi chiều không gian sẽ có quy luật sống riêng, cũng như là quy luật và trật tự ma pháp riêng.",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 829"
+          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 627"
         },
         {
           "id": "chat-christmas-test-025",
@@ -84284,7 +84511,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Và Hải Quỳ…Ở một số chiều không gian, ma lực của bả vượt xa cả quy luật ở đó. Dẫn đến việc trang bị bị quá tải và hỏng liên tục.",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 830"
+          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 628"
         },
         {
           "id": "chat-christmas-test-026",
@@ -84293,7 +84520,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Yeah. Bọn tui cố sửa chữa để kịp cho các yêu cầu tiếp theo nhưng không kịp. Thế nên bọn tui đành cho bả mượn trang bị của bọn tui lẫn các trang bị dự phòng. Đó cũng là lý do mà tui vẫn chưa giao nhiệm vụ nào cho hai người đó.",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 831"
+          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 629"
         },
         {
           "id": "chat-christmas-test-027",
@@ -84302,7 +84529,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Trời má, ghê dữ vậy hả.",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 832"
+          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 630"
         },
         {
           "id": "chat-christmas-test-028",
@@ -84311,7 +84538,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Bả làm hỏng hết luôn?",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 833"
+          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 631"
         },
         {
           "id": "chat-christmas-test-029",
@@ -84320,7 +84547,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Chứ sao nữa. Hỏng hết. Có cái không còn sửa được luôn.",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 834"
+          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 632"
         },
         {
           "id": "chat-christmas-test-030",
@@ -84329,7 +84556,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Ồ, nói ra mới nhớ. Tần suất hoạt động của Quái Vật Vực Sâu tăng lên đáng kể những tháng cuối năm nhỉ. Năm ngoái cũng vậy, tui nhớ là đến tận những ngày gần cuối năm bả mới ló mặt đến Văn Phòng Wanderer đó. Chả lẽ năm nay cũng vậy??",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 835"
+          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 633"
         },
         {
           "id": "chat-christmas-test-031",
@@ -84338,7 +84565,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Có lẽ nào…",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 836"
+          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 634"
         },
         {
           "id": "chat-christmas-test-032",
@@ -84347,7 +84574,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Hải Quỳ join the chat",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 838"
+          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 636"
         },
         {
           "id": "chat-christmas-test-033",
@@ -84356,7 +84583,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Ông cũng để ý nhỉ. Cơ mà tui đã giải quyết xong hết rồi, tui đoán vậy.",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 840"
+          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 638"
         },
         {
           "id": "chat-christmas-test-034",
@@ -84365,7 +84592,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Quỳ! Cuối cùng bà cũng onl! Ý bà giải quyết xong hết rồi là sao?",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 841"
+          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 639"
         },
         {
           "id": "chat-christmas-test-035",
@@ -84374,7 +84601,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Thì tui làm hết nhiệm vụ cấp trên giao cho và được nghỉ lễ trước cả mấy bạn ở Silver Wing luôn đấy. Khen tui cái coi.",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 842"
+          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 640"
         },
         {
           "id": "chat-christmas-test-036",
@@ -84383,7 +84610,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Trời ơi, Ma pháp thiếu nữ Hải Quỳ toàn năng tài giỏi quá trời ơi, làm hết việc luôn cơ!! Đỉnh cao đỉnh cao!!",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 843"
+          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 641"
         },
         {
           "id": "chat-christmas-test-037",
@@ -84392,7 +84619,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Tui đánh ông giờ. Khen hay là khịa đấy.",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 844"
+          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 642"
         },
         {
           "id": "chat-christmas-test-038",
@@ -84401,7 +84628,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Tùy bà nghĩ thôi, lmao.",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 845"
+          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 643"
         },
         {
           "id": "chat-christmas-test-039",
@@ -84410,7 +84637,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Để tôi đoán nhé, ông tính hỏi tui về hoạt động Noel năm nay hả?",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 846"
+          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 644"
         },
         {
           "id": "chat-christmas-test-040",
@@ -84419,7 +84646,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Ừ.",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 847"
+          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 645"
         },
         {
           "id": "chat-christmas-test-041",
@@ -84428,7 +84655,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Năm nay tui muốn mọi người sẽ tặng quà theo vòng cho nhau!",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 848"
+          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 646"
         },
         {
           "id": "chat-christmas-test-042",
@@ -84437,7 +84664,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Ý Quỳ là sao á?",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 849"
+          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 647"
         },
         {
           "id": "chat-christmas-test-043",
@@ -84446,7 +84673,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Nghe…rất gì và này nọ…? Nói rõ hơn đi.",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 850"
+          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 648"
         },
         {
           "id": "chat-christmas-test-044",
@@ -84455,7 +84682,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Thì giả sử tui tặng cho Leo, Leo sẽ tặng cho Shylvie, Shylvie tặng Kohi và Kohi tặng Hakase.",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 851"
+          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 649"
         },
         {
           "id": "chat-christmas-test-045",
@@ -84464,7 +84691,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Nghe thú vị thế!",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 852"
+          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 650"
         },
         {
           "id": "chat-christmas-test-046",
@@ -84473,7 +84700,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "À à, tui hiểu ý bà rồi. Là tặng theo vòng tròn, người cuối cùng sẽ tặng cho bà đúng không?",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 853"
+          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 651"
         },
         {
           "id": "chat-christmas-test-047",
@@ -84482,7 +84709,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Yeh, nó đó!! Tui sẽ là người bắt đầu!",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 854"
+          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 652"
         },
         {
           "id": "chat-christmas-test-048",
@@ -84491,7 +84718,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "À. Thế thì Quỳ chuẩn bị quà sớm rồi thông báo người tiếp theo nhé để bọn tôi chuẩn bị quà kịp!! Tại nay cũng là 21 rồi đó!",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 855"
+          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 653"
         },
         {
           "id": "chat-christmas-test-049",
@@ -84500,7 +84727,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Đi siêu thị",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 857"
+          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 655"
         },
         {
           "id": "chat-christmas-test-050",
@@ -84509,7 +84736,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Đi về nhà",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 858"
+          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 656"
         },
         {
           "id": "chat-christmas-test-051",
@@ -84518,7 +84745,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Tôi đi mua quà ngay đây",
           "branch": 1,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 860"
+          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 658"
         },
         {
           "id": "chat-christmas-test-052",
@@ -84527,7 +84754,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Ok, hẹn gặp lại bà sau",
           "branch": 1,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 861"
+          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 659"
         },
         {
           "id": "chat-christmas-test-053",
@@ -84536,7 +84763,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Tôi nghĩ thêm cái đã",
           "branch": 2,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 863"
+          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 661"
         },
         {
           "id": "chat-christmas-test-054",
@@ -84545,7 +84772,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "nhớ nhắn sớm nhé",
           "branch": 2,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 864"
+          "source": "Scripts/Cutscene Group Chat.rb / christmas_test / dòng 662"
         }
       ],
       "search": "group chat phone christmas_test"
@@ -84564,7 +84791,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Mọi người ơi, tui đã quyết định được giáng sinh này sẽ tặng quà cho ai rồi.",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / market_recipient / dòng 880"
+          "source": "Scripts/Cutscene Group Chat.rb / market_recipient / dòng 678"
         },
         {
           "id": "chat-market-recipient-002",
@@ -84573,7 +84800,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Ai thế? Là tôi hả?!",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / market_recipient / dòng 881"
+          "source": "Scripts/Cutscene Group Chat.rb / market_recipient / dòng 679"
         },
         {
           "id": "chat-market-recipient-003",
@@ -84582,7 +84809,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Ai vậy?",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / market_recipient / dòng 882"
+          "source": "Scripts/Cutscene Group Chat.rb / market_recipient / dòng 680"
         },
         {
           "id": "chat-market-recipient-004",
@@ -84591,7 +84818,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Ai rứa?",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / market_recipient / dòng 883"
+          "source": "Scripts/Cutscene Group Chat.rb / market_recipient / dòng 681"
         },
         {
           "id": "chat-market-recipient-005",
@@ -84600,7 +84827,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Leo",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / market_recipient / dòng 884"
+          "source": "Scripts/Cutscene Group Chat.rb / market_recipient / dòng 682"
         },
         {
           "id": "chat-market-recipient-006",
@@ -84609,7 +84836,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Kohi",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / market_recipient / dòng 885"
+          "source": "Scripts/Cutscene Group Chat.rb / market_recipient / dòng 683"
         },
         {
           "id": "chat-market-recipient-007",
@@ -84618,7 +84845,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Shylvie",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / market_recipient / dòng 886"
+          "source": "Scripts/Cutscene Group Chat.rb / market_recipient / dòng 684"
         },
         {
           "id": "chat-market-recipient-008",
@@ -84627,7 +84854,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Hakase",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / market_recipient / dòng 887"
+          "source": "Scripts/Cutscene Group Chat.rb / market_recipient / dòng 685"
         },
         {
           "id": "chat-market-recipient-009",
@@ -84636,7 +84863,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Là Leo!",
           "branch": 1,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / market_recipient / dòng 890"
+          "source": "Scripts/Cutscene Group Chat.rb / market_recipient / dòng 688"
         },
         {
           "id": "chat-market-recipient-010",
@@ -84645,7 +84872,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Hả? Là tui á? Bà chắc chưa á?",
           "branch": 1,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / market_recipient / dòng 891"
+          "source": "Scripts/Cutscene Group Chat.rb / market_recipient / dòng 689"
         },
         {
           "id": "chat-market-recipient-011",
@@ -84654,7 +84881,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Như đinh đóng cột! Mọi người tiếp tục vòng tặng nhé! Tớ sủi đây, hihi!",
           "branch": 1,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / market_recipient / dòng 892"
+          "source": "Scripts/Cutscene Group Chat.rb / market_recipient / dòng 690"
         },
         {
           "id": "chat-market-recipient-012",
@@ -84663,7 +84890,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Là Kohi",
           "branch": 2,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / market_recipient / dòng 895"
+          "source": "Scripts/Cutscene Group Chat.rb / market_recipient / dòng 693"
         },
         {
           "id": "chat-market-recipient-013",
@@ -84672,7 +84899,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Oa!! Hóng quá!!",
           "branch": 2,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / market_recipient / dòng 896"
+          "source": "Scripts/Cutscene Group Chat.rb / market_recipient / dòng 694"
         },
         {
           "id": "chat-market-recipient-014",
@@ -84681,7 +84908,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Kohi hóng như vậy sao?! Cơ mà Mọi người tiếp tục vòng tặng nhé! Tớ sủi đây, hihi!",
           "branch": 2,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / market_recipient / dòng 897"
+          "source": "Scripts/Cutscene Group Chat.rb / market_recipient / dòng 695"
         },
         {
           "id": "chat-market-recipient-015",
@@ -84690,7 +84917,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Là Kohi!!",
           "branch": 2,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / market_recipient / dòng 899"
+          "source": "Scripts/Cutscene Group Chat.rb / market_recipient / dòng 697"
         },
         {
           "id": "chat-market-recipient-016",
@@ -84699,7 +84926,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Ui! Hóng quá!",
           "branch": 2,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / market_recipient / dòng 900"
+          "source": "Scripts/Cutscene Group Chat.rb / market_recipient / dòng 698"
         },
         {
           "id": "chat-market-recipient-017",
@@ -84708,7 +84935,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Bà chắc sẽ tặng Kohi chưa?",
           "branch": 2,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / market_recipient / dòng 901"
+          "source": "Scripts/Cutscene Group Chat.rb / market_recipient / dòng 699"
         },
         {
           "id": "chat-market-recipient-018",
@@ -84717,7 +84944,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Như đinh đóng cột! Mọi người tiếp tục vòng tặng nhé! Tớ sủi đây, hihi!",
           "branch": 2,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / market_recipient / dòng 902"
+          "source": "Scripts/Cutscene Group Chat.rb / market_recipient / dòng 700"
         },
         {
           "id": "chat-market-recipient-019",
@@ -84726,7 +84953,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Là Shylvie",
           "branch": 3,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / market_recipient / dòng 905"
+          "source": "Scripts/Cutscene Group Chat.rb / market_recipient / dòng 703"
         },
         {
           "id": "chat-market-recipient-020",
@@ -84735,7 +84962,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Ôi vinh dự thế!!",
           "branch": 3,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / market_recipient / dòng 906"
+          "source": "Scripts/Cutscene Group Chat.rb / market_recipient / dòng 704"
         },
         {
           "id": "chat-market-recipient-021",
@@ -84744,7 +84971,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Phải vinh dự chứ! Tui cá chắc chưa ai tặng ông món này luôn!",
           "branch": 3,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / market_recipient / dòng 908"
+          "source": "Scripts/Cutscene Group Chat.rb / market_recipient / dòng 706"
         },
         {
           "id": "chat-market-recipient-022",
@@ -84753,7 +84980,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Gì, nghe hoành tráng vậy? Tò mò ghê.",
           "branch": 3,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / market_recipient / dòng 909"
+          "source": "Scripts/Cutscene Group Chat.rb / market_recipient / dòng 707"
         },
         {
           "id": "chat-market-recipient-023",
@@ -84762,7 +84989,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Vậy là không muốn được tặng hả?",
           "branch": 3,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / market_recipient / dòng 911"
+          "source": "Scripts/Cutscene Group Chat.rb / market_recipient / dòng 709"
         },
         {
           "id": "chat-market-recipient-024",
@@ -84771,7 +84998,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Ừ đúng rồi đó~ Không muốn được tặng đó",
           "branch": 3,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / market_recipient / dòng 912"
+          "source": "Scripts/Cutscene Group Chat.rb / market_recipient / dòng 710"
         },
         {
           "id": "chat-market-recipient-025",
@@ -84780,7 +85007,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Thì thôi~",
           "branch": 3,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / market_recipient / dòng 913"
+          "source": "Scripts/Cutscene Group Chat.rb / market_recipient / dòng 711"
         },
         {
           "id": "chat-market-recipient-026",
@@ -84789,7 +85016,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Bà chắc sẽ tặng Shylvie chưa?",
           "branch": 3,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / market_recipient / dòng 915"
+          "source": "Scripts/Cutscene Group Chat.rb / market_recipient / dòng 713"
         },
         {
           "id": "chat-market-recipient-027",
@@ -84798,7 +85025,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Chắc chắn rồi. Mọi người tiếp tục vòng tặng nhé. Tớ đi đây.",
           "branch": 3,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / market_recipient / dòng 916"
+          "source": "Scripts/Cutscene Group Chat.rb / market_recipient / dòng 714"
         },
         {
           "id": "chat-market-recipient-028",
@@ -84807,7 +85034,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Là Hakase đó!",
           "branch": 4,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / market_recipient / dòng 917"
+          "source": "Scripts/Cutscene Group Chat.rb / market_recipient / dòng 715"
         },
         {
           "id": "chat-market-recipient-029",
@@ -84816,7 +85043,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Yatta!! Vui quá!! Hóng quà à nghen!!",
           "branch": 4,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / market_recipient / dòng 918"
+          "source": "Scripts/Cutscene Group Chat.rb / market_recipient / dòng 716"
         },
         {
           "id": "chat-market-recipient-030",
@@ -84825,7 +85052,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Bà chắc sẽ tặng Hakase chưa?",
           "branch": 4,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / market_recipient / dòng 919"
+          "source": "Scripts/Cutscene Group Chat.rb / market_recipient / dòng 717"
         },
         {
           "id": "chat-market-recipient-031",
@@ -84834,7 +85061,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Chắc chắn rồi!! Tớ đi đây, gặp lại mấy cậu sau!!",
           "branch": 4,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / market_recipient / dòng 920"
+          "source": "Scripts/Cutscene Group Chat.rb / market_recipient / dòng 718"
         }
       ],
       "search": "group chat phone market_recipient"
@@ -84853,7 +85080,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Mọi người ơi, tui đã quyết định được giáng sinh này sẽ tặng quà cho ai rồi.",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / noodle_recipient / dòng 931"
+          "source": "Scripts/Cutscene Group Chat.rb / noodle_recipient / dòng 729"
         },
         {
           "id": "chat-noodle-recipient-002",
@@ -84862,7 +85089,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Ai thế? Là tôi hả?!",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / noodle_recipient / dòng 932"
+          "source": "Scripts/Cutscene Group Chat.rb / noodle_recipient / dòng 730"
         },
         {
           "id": "chat-noodle-recipient-003",
@@ -84871,7 +85098,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Ai vậy?",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / noodle_recipient / dòng 933"
+          "source": "Scripts/Cutscene Group Chat.rb / noodle_recipient / dòng 731"
         },
         {
           "id": "chat-noodle-recipient-004",
@@ -84880,7 +85107,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Ai rứa?",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / noodle_recipient / dòng 934"
+          "source": "Scripts/Cutscene Group Chat.rb / noodle_recipient / dòng 732"
         },
         {
           "id": "chat-noodle-recipient-005",
@@ -84889,7 +85116,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Là Leo.",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / noodle_recipient / dòng 935"
+          "source": "Scripts/Cutscene Group Chat.rb / noodle_recipient / dòng 733"
         },
         {
           "id": "chat-noodle-recipient-006",
@@ -84898,7 +85125,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Ui! Hóng quá!",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / noodle_recipient / dòng 936"
+          "source": "Scripts/Cutscene Group Chat.rb / noodle_recipient / dòng 734"
         },
         {
           "id": "chat-noodle-recipient-007",
@@ -84907,7 +85134,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Bà chắc sẽ tặng tôi chưa?",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / noodle_recipient / dòng 937"
+          "source": "Scripts/Cutscene Group Chat.rb / noodle_recipient / dòng 735"
         },
         {
           "id": "chat-noodle-recipient-008",
@@ -84916,7 +85143,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Như đinh đóng cột! Mọi người tiếp tục vòng tặng nhé! Tớ sủi đây, hihi!",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / noodle_recipient / dòng 938"
+          "source": "Scripts/Cutscene Group Chat.rb / noodle_recipient / dòng 736"
         }
       ],
       "search": "group chat phone noodle_recipient"
@@ -84935,7 +85162,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Hải Quỳ, bà tính đi đâu mua đồ vậy?",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / leo_shop_choice / dòng 952"
+          "source": "Scripts/Cutscene Group Chat.rb / leo_shop_choice / dòng 750"
         },
         {
           "id": "chat-leo-shop-choice-002",
@@ -84944,7 +85171,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Tôi đang tính đi ra siêu thị hoặc là về Atlantis để mua á. Sao vậy?",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / leo_shop_choice / dòng 953"
+          "source": "Scripts/Cutscene Group Chat.rb / leo_shop_choice / dòng 751"
         },
         {
           "id": "chat-leo-shop-choice-003",
@@ -84953,7 +85180,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Bà có muốn tôi giới thiệu bà đến mấy cửa hàng mà tôi quen ở các chiều không gian khác không? Họ có mấy món mà các thành viên khác sẽ thích đấy.",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / leo_shop_choice / dòng 954"
+          "source": "Scripts/Cutscene Group Chat.rb / leo_shop_choice / dòng 752"
         },
         {
           "id": "chat-leo-shop-choice-004",
@@ -84962,7 +85189,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Tuyệt vời ông mặt trời!! Vậy ông gửi cho tui tọa độ của…",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / leo_shop_choice / dòng 955"
+          "source": "Scripts/Cutscene Group Chat.rb / leo_shop_choice / dòng 753"
         },
         {
           "id": "chat-leo-shop-choice-005",
@@ -84971,7 +85198,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Cửa hàng cà phê",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / leo_shop_choice / dòng 956"
+          "source": "Scripts/Cutscene Group Chat.rb / leo_shop_choice / dòng 754"
         },
         {
           "id": "chat-leo-shop-choice-006",
@@ -84980,7 +85207,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Cửa hàng vũ khí",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / leo_shop_choice / dòng 957"
+          "source": "Scripts/Cutscene Group Chat.rb / leo_shop_choice / dòng 755"
         },
         {
           "id": "chat-leo-shop-choice-007",
@@ -84989,7 +85216,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Cửa tiệm dụng cụ ma pháp",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / leo_shop_choice / dòng 958"
+          "source": "Scripts/Cutscene Group Chat.rb / leo_shop_choice / dòng 756"
         },
         {
           "id": "chat-leo-shop-choice-008",
@@ -84998,7 +85225,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Ờ, đợi xíu!",
           "branch": 1,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / leo_shop_choice / dòng 959"
+          "source": "Scripts/Cutscene Group Chat.rb / leo_shop_choice / dòng 757"
         },
         {
           "id": "chat-leo-shop-choice-009",
@@ -85007,7 +85234,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Ờ, đợi xíu!",
           "branch": 2,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / leo_shop_choice / dòng 960"
+          "source": "Scripts/Cutscene Group Chat.rb / leo_shop_choice / dòng 758"
         },
         {
           "id": "chat-leo-shop-choice-010",
@@ -85016,7 +85243,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Ờ, đợi xíu!",
           "branch": 3,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / leo_shop_choice / dòng 961"
+          "source": "Scripts/Cutscene Group Chat.rb / leo_shop_choice / dòng 759"
         }
       ],
       "search": "group chat phone leo_shop_choice"
@@ -85035,7 +85262,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Hải Quỳ, bà có muốn tạt ngang qua cửa tiệm bán đá phong thủy không?",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / shylvie_jewel_invite / dòng 973"
+          "source": "Scripts/Cutscene Group Chat.rb / shylvie_jewel_invite / dòng 771"
         },
         {
           "id": "chat-shylvie-jewel-invite-002",
@@ -85044,7 +85271,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Shylvie nhiệt tình giới thiệu quá nên chắc là có.",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / shylvie_jewel_invite / dòng 974"
+          "source": "Scripts/Cutscene Group Chat.rb / shylvie_jewel_invite / dòng 772"
         },
         {
           "id": "chat-shylvie-jewel-invite-003",
@@ -85053,7 +85280,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Để tui gửi tọa độ cho.",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / shylvie_jewel_invite / dòng 975"
+          "source": "Scripts/Cutscene Group Chat.rb / shylvie_jewel_invite / dòng 773"
         },
         {
           "id": "chat-shylvie-jewel-invite-004",
@@ -85062,7 +85289,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Ừ, gửi tọa độ lẹ lên!",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / shylvie_jewel_invite / dòng 976"
+          "source": "Scripts/Cutscene Group Chat.rb / shylvie_jewel_invite / dòng 774"
         }
       ],
       "search": "group chat phone shylvie_jewel_invite"
@@ -85081,7 +85308,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Mọi người ơi…",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / atlantis_chase_ending / dòng 986"
+          "source": "Scripts/Cutscene Group Chat.rb / atlantis_chase_ending / dòng 784"
         },
         {
           "id": "chat-atlantis-chase-ending-002",
@@ -85090,7 +85317,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Sao vậy Quỳ? Có chuyện gì vậy?",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / atlantis_chase_ending / dòng 987"
+          "source": "Scripts/Cutscene Group Chat.rb / atlantis_chase_ending / dòng 785"
         },
         {
           "id": "chat-atlantis-chase-ending-003",
@@ -85099,7 +85326,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "E là giáng sinh lần này…tui không tham gia được.",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / atlantis_chase_ending / dòng 988"
+          "source": "Scripts/Cutscene Group Chat.rb / atlantis_chase_ending / dòng 786"
         },
         {
           "id": "chat-atlantis-chase-ending-004",
@@ -85108,7 +85335,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Hả! Sao đột ngột vậy?",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / atlantis_chase_ending / dòng 989"
+          "source": "Scripts/Cutscene Group Chat.rb / atlantis_chase_ending / dòng 787"
         },
         {
           "id": "chat-atlantis-chase-ending-005",
@@ -85117,7 +85344,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Sao lại không tham gia?",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / atlantis_chase_ending / dòng 990"
+          "source": "Scripts/Cutscene Group Chat.rb / atlantis_chase_ending / dòng 788"
         },
         {
           "id": "chat-atlantis-chase-ending-006",
@@ -85126,7 +85353,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Đại khái là tui bị úp sọt…!",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / atlantis_chase_ending / dòng 991"
+          "source": "Scripts/Cutscene Group Chat.rb / atlantis_chase_ending / dòng 789"
         },
         {
           "id": "chat-atlantis-chase-ending-007",
@@ -85135,7 +85362,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Giờ đang phải dưỡng thương…!",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / atlantis_chase_ending / dòng 992"
+          "source": "Scripts/Cutscene Group Chat.rb / atlantis_chase_ending / dòng 790"
         },
         {
           "id": "chat-atlantis-chase-ending-008",
@@ -85144,7 +85371,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Cái gì? Bà bị úp sọt? Khó tin thế?",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / atlantis_chase_ending / dòng 993"
+          "source": "Scripts/Cutscene Group Chat.rb / atlantis_chase_ending / dòng 791"
         },
         {
           "id": "chat-atlantis-chase-ending-009",
@@ -85153,7 +85380,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Úp sọt thật mà.",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / atlantis_chase_ending / dòng 994"
+          "source": "Scripts/Cutscene Group Chat.rb / atlantis_chase_ending / dòng 792"
         },
         {
           "id": "chat-atlantis-chase-ending-010",
@@ -85162,7 +85389,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Tui bị úp sọt bởi quái vật vực sâu có khả năng cải trang.",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / atlantis_chase_ending / dòng 995"
+          "source": "Scripts/Cutscene Group Chat.rb / atlantis_chase_ending / dòng 793"
         },
         {
           "id": "chat-atlantis-chase-ending-011",
@@ -85171,7 +85398,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Chuyện kể ra thì dài lắm!",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / atlantis_chase_ending / dòng 996"
+          "source": "Scripts/Cutscene Group Chat.rb / atlantis_chase_ending / dòng 794"
         },
         {
           "id": "chat-atlantis-chase-ending-012",
@@ -85180,7 +85407,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Nhưng tóm cái quần lại là tui không tham gia chung với mọi người được!",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / atlantis_chase_ending / dòng 997"
+          "source": "Scripts/Cutscene Group Chat.rb / atlantis_chase_ending / dòng 795"
         },
         {
           "id": "chat-atlantis-chase-ending-013",
@@ -85189,7 +85416,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Không sao!",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / atlantis_chase_ending / dòng 998"
+          "source": "Scripts/Cutscene Group Chat.rb / atlantis_chase_ending / dòng 796"
         },
         {
           "id": "chat-atlantis-chase-ending-014",
@@ -85198,7 +85425,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Cứ nghỉ ngơi cho khỏe đã!",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / atlantis_chase_ending / dòng 999"
+          "source": "Scripts/Cutscene Group Chat.rb / atlantis_chase_ending / dòng 797"
         },
         {
           "id": "chat-atlantis-chase-ending-015",
@@ -85207,7 +85434,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Aww, không lần này thì lần khác!!",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / atlantis_chase_ending / dòng 1000"
+          "source": "Scripts/Cutscene Group Chat.rb / atlantis_chase_ending / dòng 798"
         },
         {
           "id": "chat-atlantis-chase-ending-016",
@@ -85216,7 +85443,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Quan trọng là sức khỏe.",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / atlantis_chase_ending / dòng 1001"
+          "source": "Scripts/Cutscene Group Chat.rb / atlantis_chase_ending / dòng 799"
         },
         {
           "id": "chat-atlantis-chase-ending-017",
@@ -85225,7 +85452,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Không tham gia trực tiếp được thì tham gia gián tiếp được mà, đúng không?",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / atlantis_chase_ending / dòng 1002"
+          "source": "Scripts/Cutscene Group Chat.rb / atlantis_chase_ending / dòng 800"
         },
         {
           "id": "chat-atlantis-chase-ending-018",
@@ -85234,7 +85461,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Ừ ha!",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / atlantis_chase_ending / dòng 1003"
+          "source": "Scripts/Cutscene Group Chat.rb / atlantis_chase_ending / dòng 801"
         },
         {
           "id": "chat-atlantis-chase-ending-019",
@@ -85243,7 +85470,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Triển đi!!",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / atlantis_chase_ending / dòng 1004"
+          "source": "Scripts/Cutscene Group Chat.rb / atlantis_chase_ending / dòng 802"
         },
         {
           "id": "chat-atlantis-chase-ending-020",
@@ -85252,7 +85479,7 @@ window.WCF_DIALOGUE_DATA = {
           "text": "Mọi người…!!",
           "branch": null,
           "pop": false,
-          "source": "Scripts/Cutscene Group Chat.rb / atlantis_chase_ending / dòng 1005"
+          "source": "Scripts/Cutscene Group Chat.rb / atlantis_chase_ending / dòng 803"
         }
       ],
       "search": "group chat phone atlantis_chase_ending"

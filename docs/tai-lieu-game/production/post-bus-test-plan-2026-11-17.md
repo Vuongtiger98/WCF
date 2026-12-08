@@ -1,6 +1,6 @@
 # Kế hoạch kiểm tra sau xe bus — 17/11/2026
 
-Trạng thái: **đã chạy nhóm siêu thị; các nhóm khác chưa chạy**. Xem [báo cáo siêu thị 17/11/2026](market-route-test-2026-11-17.md): 16 tổ hợp chính + 4 lượt cà phê Atlantis giả lập kết quả minigame, hai lỗi tương tác và các mục nội dung cần review. Loại trừ minigame. Lượt lập kế hoạch ban đầu chỉ đọc dữ liệu; lượt test tiếp theo cũng không sửa runtime, map, checkpoint hoặc web app.
+Trạng thái: **đã chạy đủ 29 kịch bản nền trong phạm vi kế hoạch**. [Báo cáo siêu thị 17/11/2026](market-route-test-2026-11-17.md) ghi 16 tổ hợp chính và các lỗi khám phá còn mở. [Review mì cay 07/12/2026](noodle-route-review-2026-12-07.md) ghi hai lựa chọn và lỗi thoại lặp đã sửa. [Review các route còn lại 07/12/2026](remaining-routes-review-2026-12-07.md) ghi 3 Leo, 4 đá, 3 Atlantis và tuyến phòng kho/ký ức, cùng hai lỗi chặn luồng đã sửa. Gameplay minigame, mê cung và chase/QTE vẫn ngoài phạm vi; đoạn qua lối ra mê cung được giả lập, đoạn hậu chase bắt đầu từ checkpoint.
 
 Giả định phạm vi để review: phần thử thách mê cung/rượt đuổi (clone, bẫy, choáng, QTE) cũng để ngoài đợt này, nhưng các đoạn truyện và chuyển cảnh bao quanh vẫn nằm trong kế hoạch. Không dùng cách phân loại này để bỏ qua cả route phòng kho.
 
@@ -123,4 +123,4 @@ Thứ tự xử lý khi có yêu cầu sửa sau test:
 
 Ưu tiên sửa nguyên nhân ở script dùng chung và regression các route liên quan. Sửa kỹ thuật phải giữ nguyên thứ tự script và các chỉnh sửa map/event của tác giả. Đổi tọa độ, hitbox, hành vi/canon chưa rõ, lời thoại bổ sung hoặc thay asset cần review; không dựng lại map hoặc tự cập nhật web app.
 
-Báo cáo theo từng đợt: ma trận case đã chạy, lỗi gốc và phạm vi ảnh hưởng, ảnh/log tái hiện, phần đã sửa nếu được yêu cầu, phần còn cần tác giả review và checklist playtest trực tiếp. Không đợi tới hết 29 kịch bản mới báo một lỗi chặn chung.
+Báo cáo theo từng đợt: ma trận case đã chạy, lỗi gốc và phạm vi ảnh hưởng, ảnh/log tái hiện, phần đã sửa nếu được yêu cầu, phần còn cần tác giả review và checklist playtest trực tiếp. Các lượt đã chạy được liên kết ở phần trạng thái đầu tài liệu.

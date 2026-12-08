@@ -291,12 +291,20 @@ try {
     Copy-Item -LiteralPath (Join-Path $PSScriptRoot 'WcfUpdater.psm1') -Destination $worker
     Copy-Item -LiteralPath $PSCommandPath -Destination (Join-Path $worker 'Update.ps1')
     Import-Module (Join-Path $worker 'WcfUpdater.psm1') -Force -DisableNameChecking
+    # A copy upgraded by the earlier updater gets the QA payload first. The
+    # new updater installs its static files on the next launch, even offline.
+    try { $null=Install-WcfQaPayload $GameRoot }
+    catch { try { [IO.File]::AppendAllText((Join-Path $GameRoot 'gameupdate/update.log'),('QA install: '+$_.Exception.Message+"`r`n")) } catch { } }
     switch ($StartupMode) {
         'Check' { Invoke-StartupCheck }
         'Update' { Show-StartupUpdater (Join-Path $worker 'Update.ps1') }
         'Apply' { Invoke-StartupApply }
         default {
             $result = Invoke-WcfUpdate -GameRoot $GameRoot -PackageDirectory $PackageDirectory -CheckOnly:$CheckOnly -Rollback:$Rollback
+            if ($result.status -eq 'updated') {
+                try { $null=Install-WcfQaPayload $GameRoot }
+                catch { try { [IO.File]::AppendAllText((Join-Path $GameRoot 'gameupdate/update.log'),('QA install: '+$_.Exception.Message+"`r`n")) } catch { } }
+            }
             Write-Host $result.message
         }
     }

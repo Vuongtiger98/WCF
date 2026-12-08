@@ -74,6 +74,11 @@ function Test-WcfManagedPath([string]$Path) {
     return $false
 }
 
+function Test-WcfQaStaticPath([string]$Path) {
+    Assert-WcfRelativePath $Path
+    return [bool]($Path -match '^WonderChristmas_QA_Offline_V4/(?:index\.html|README\.txt|app/[^/]+\.(?:js|css)|data/[^/]+\.js|faces/[^/]+\.png)$')
+}
+
 function Resolve-WcfChild([string]$Root,[string]$Relative) {
     Assert-WcfRelativePath $Relative
     $base = [IO.Path]::GetFullPath($Root).TrimEnd('\','/')
@@ -106,6 +111,53 @@ function Write-WcfAtomicBytes([string]$Path,[byte[]]$Bytes) {
 
 function Write-WcfJson([string]$Path,$Value) {
     Write-WcfAtomicBytes $Path ($script:Utf8.GetBytes(($Value | ConvertTo-Json -Depth 20)))
+}
+
+function Install-WcfQaPayload([string]$GameRoot) {
+    $root=Assert-WcfGameRoot $GameRoot
+    $state=Resolve-WcfChild $root 'gameupdate/installed.json'
+    if (!(Test-Path -LiteralPath $state -PathType Leaf)) { return 0 }
+    $manifest=Read-WcfManifest $state
+    $payloadEntry=@($manifest.files | Where-Object { $_.path -ceq 'Data/WCF_QA_V4.rvdata2' })
+    if ($payloadEntry.Count -eq 0) { return 0 }
+    if ($payloadEntry.Count -ne 1) { throw 'Duplicate QA payload in installed manifest.' }
+    $payload=Resolve-WcfChild $root 'Data/WCF_QA_V4.rvdata2'
+    if (!(Test-Path -LiteralPath $payload -PathType Leaf) -or
+        (Get-Item -LiteralPath $payload).Length -ne [long]$payloadEntry[0].size -or
+        (Get-WcfHash $payload) -ne $payloadEntry[0].sha256) { throw 'QA payload is missing or damaged.' }
+    $zip=[IO.Compression.ZipFile]::OpenRead($payload)
+    try {
+        $seen=New-Object 'System.Collections.Generic.HashSet[string]' ([StringComparer]::OrdinalIgnoreCase)
+        $entries=@($zip.Entries)
+        $total=[long]0
+        foreach ($entry in $entries) {
+            if (!(Test-WcfQaStaticPath $entry.FullName) -or !$seen.Add($entry.FullName) -or
+                [long]$entry.Length -gt 16777216) { throw "Unsafe QA payload entry: $($entry.FullName)" }
+            $total += [long]$entry.Length
+            if ($total -gt 67108864) { throw 'QA payload exceeds the size limit.' }
+            $null=Resolve-WcfChild $root $entry.FullName
+        }
+        foreach ($required in @('WonderChristmas_QA_Offline_V4/index.html','WonderChristmas_QA_Offline_V4/data/scope.js')) {
+            if (!$seen.Contains($required)) { throw "Incomplete QA payload: $required" }
+        }
+        $written=0
+        foreach ($entry in $entries) {
+            $target=Resolve-WcfChild $root $entry.FullName
+            $stream=$entry.Open(); $buffer=New-Object IO.MemoryStream
+            try { $stream.CopyTo($buffer); $bytes=$buffer.ToArray() }
+            finally { $buffer.Dispose(); $stream.Dispose() }
+            if ((Test-Path -LiteralPath $target -PathType Leaf) -and
+                (Get-Item -LiteralPath $target).Length -eq $bytes.Length) {
+                $hash=[Security.Cryptography.SHA256]::Create()
+                try { $expected=([BitConverter]::ToString($hash.ComputeHash($bytes))).Replace('-','').ToLowerInvariant() }
+                finally { $hash.Dispose() }
+                if ((Get-WcfHash $target) -eq $expected) { continue }
+            }
+            Write-WcfAtomicBytes $target $bytes
+            $written++
+        }
+        return $written
+    } finally { $zip.Dispose() }
 }
 
 function Read-WcfJson([string]$Path,[long]$MaxBytes=8388608) {
@@ -496,6 +548,7 @@ function Invoke-WcfUpdate {
             $journal=Read-WcfJson (Resolve-WcfChild $folder 'journal.json')
             if ($journal.phase -ne 'committed') { throw 'The previous update was already restored.' }
             Restore-WcfTransaction $root $id
+            $null=Install-WcfQaPayload $root
             return [pscustomobject]@{status='rolled-back'; message='The previous game version has been restored.'}
         }
         if ($recovered) {
@@ -549,4 +602,4 @@ function Invoke-WcfUpdate {
 }
 
 Export-ModuleMember -Function Get-WcfHash,ConvertTo-WcfVersion,Compare-WcfVersion,Assert-WcfRelativePath,
-    Test-WcfManagedPath,Resolve-WcfChild,Write-WcfJson,Read-WcfJson,Read-WcfManifest,Select-WcfRelease,Get-WcfStartupVersion,Invoke-WcfUpdate
+    Test-WcfManagedPath,Test-WcfQaStaticPath,Install-WcfQaPayload,Resolve-WcfChild,Write-WcfJson,Read-WcfJson,Read-WcfManifest,Select-WcfRelease,Get-WcfStartupVersion,Invoke-WcfUpdate

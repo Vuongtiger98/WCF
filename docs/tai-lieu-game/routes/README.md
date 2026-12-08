@@ -40,6 +40,7 @@ Map010 → Map020 → Map019 hoặc Map020 → Map037 → Map014 → Map038 → 
 - Cảnh chuẩn bị dùng page variant 47 của Map037. Map047 cũ chỉ còn là archive, không có incoming transfer.
 - Map014 E025 tự khóa bằng Self Switch A để không lặp cảnh nấu khi quay lại bếp.
 - Map038 dùng Switch 55/58/59 và E118 cho phần tiệc riêng của route mì cay.
+- Hai lựa chọn với Aira đã được [review 07/12/2026](../production/noodle-route-review-2026-12-07.md); cảnh tuyết ở E001 page 3 chỉ hiện lời kể đúng CG đã chọn.
 
 ## Hai route sách Atlantis
 
@@ -79,6 +80,7 @@ Map022 → Map026 → Map024 → Map028 → Map034 → Map029
 - Map024 kết thúc animation layer rồi mới hiện player và `falling_path` để free roam.
 - Map028 là mê cung tự do với clone, choáng/reset, gai, đá lăn, cửa/nút, thùng lửa và KUL.
 - Map034 là vòng vây clone và jumpscare.
+- Lệnh mở Save ngoài ý muốn ở Map034 E001 đã được bỏ; cutscene đi tiếp tới cửa chase Map029 trong [review 07/12/2026](../production/remaining-routes-review-2026-12-07.md). Lượt này giả lập vị trí gần lối ra Map028 và không đánh giá gameplay mê cung/chase.
 - Map029 là chase QTE; bốn lần thất bại tại chase vẫn dẫn tới Game Over. Không nhầm với Map028, nơi lần choáng thứ tư reset người chơi về đầu mê cung.
 
 ## Hỏi Leo ba lần
@@ -91,6 +93,8 @@ Map013 E097 → Map056 → Map057/058/059 → Map037 variant 60
 - Map057: dụng cụ ma pháp/áo choàng tàng hình → Hakase.
 - Map058: cà phê đặc biệt → Kohi.
 - Map059: cửa hàng vũ khí/khiên → Shylvie.
+- Map056 E001 đã sửa điều kiện V55=2/3 nằm sai trong nhánh V55=1; cả ba lựa chọn đi được tới đúng Hint 22–24 trong [review 07/12/2026](../production/remaining-routes-review-2026-12-07.md).
+- Map059 hiện chạy cutscene liên tục tới Map037; không trả free roam như Map057/058. Cần chốt chủ ý thiết kế trước khi thay đổi.
 - Map060 đã archive; phần chuẩn bị dùng Map037.
 
 ## Hỏi Shylvie ba lần

@@ -2,6 +2,13 @@
 
 Tài liệu này chỉ giữ các vấn đề còn mở ở runtime hiện tại. Các câu hỏi lịch sử như “Atlantis chưa dựng”, “Map019 đã đủ 16 tổ hợp chưa” hoặc “event hỏi Leo/Shylvie là event nào” đã được giải quyết và không còn là open issue.
 
+## Lỗi đã tái hiện, chưa sửa
+
+- **MKT-001 — cửa ra phòng chế tạo Map063:** player không thể bước vào ô E002 `(4,10)` để quay về văn phòng. Cần chốt ô/hitbox có thể đi tới, sửa và chạy lại lượt vào/ra Map038 ↔ Map063. Xem [báo cáo siêu thị](market-route-test-2026-11-17.md#mkt-001--không-thể-ra-khỏi-phòng-chế-tạo-map063).
+- **MKT-002 — NPC thu ngân E005 Map019:** không thể nói chuyện từ phía trước quầy do ô ngăn cách không có Counter và các ô cạnh NPC không tiếp cận được. Cần chốt vùng tương tác, sửa và thử cả page đầu lẫn tương tác lặp. Xem [báo cáo siêu thị](market-route-test-2026-11-17.md#mkt-002--không-thể-nói-chuyện-npc-e005-ở-siêu-thị).
+
+Hai lỗi này vẫn được ghi là chưa sửa trong các ghi chú release tới `0.1.0-test.8`; review mì cay và [review các route còn lại 07/12](remaining-routes-review-2026-12-07.md) không đụng Map019/063. **NOODLE-001** (thoại lặp ở cảnh tuyết), **LEO-001** (hai choice cửa hàng bị kẹt) và **ATL-001** (vòng vây mở Save) đã sửa và chạy lại trong workspace, nhưng các bản sửa chưa được commit/release cho tester tại thời điểm cập nhật tài liệu này.
+
 ## Cần playtest thủ công
 
 - Chạy toàn bộ 33 đường test được định nghĩa trong `tester-web-app-content-spec.md`, ưu tiên bắt đầu từ Map069 để kiểm tra cả state route, sprite, KUL và dữ liệu điện thoại.
@@ -17,10 +24,12 @@ Tài liệu này chỉ giữ các vấn đề còn mở ở runtime hiện tại
 - Chưa có sprite/face Drosalya và một số face NPC cửa hàng; không thay bằng face nhân vật khác.
 - Chưa có sprite Hakase sau khi hấp thụ ma lực hoặc ending CG riêng cho nhánh sách Ma Vương Cổ Đại.
 - Một số ending Gallery siêu thị vẫn là artwork placeholder; tên và ID runtime đã ổn định nhưng hình cuối cần artist thay.
+- Route mì cay vẫn hiện placeholder chữ `[ẢNH BÌNH STING 20 LÍT]` tại Map038 E118 vì chưa có ảnh bình Sting 20 lít.
 - Pose né hoàn chỉnh cho Snowball Rhythm vẫn cần spritesheet riêng; runtime hiện dùng offset/scale sprite.
 
 ## Nội dung cần người phụ trách duyệt
 
+- Map059 cửa hàng vũ khí hiện là cutscene tự chạy tới Map037, trong khi Map057/058 trả free roam và kế hoạch test trước đây ghi cả ba cửa hàng là free roam. Cần xác nhận Map059 có chủ ý khác hai cửa hàng kia hay cần đổi thành tương tác chọn khiên.
 - Hai nguồn siêu thị còn khác nhau ở cách gọi “Wanderer/siêu thị” và đại từ của Kohi; runtime đang dùng ngữ cảnh siêu thị và gọi Kohi là “bà”.
 - Quyết định có bổ sung portrait cho quái vật Vực Sâu hay tiếp tục giữ các câu thoại vô diện.
 - Các map/scene chưa được gán BGM cố ý fade out về im lặng để dễ phát hiện; bổ sung nhạc theo `systems/audio-map.md`, không tự chọn bài ngoài danh sách đã duyệt.

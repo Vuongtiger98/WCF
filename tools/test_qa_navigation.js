@@ -59,7 +59,7 @@ const deadline=setTimeout(()=>{browser.kill();console.error('BROWSER_TIMEOUT',er
   ({sessionId:session}=await call('Target.attachToTarget',{targetId,flatten:true}));
   await call('Page.enable',{},session);await call('Runtime.enable',{},session);
   await call('Emulation.setDeviceMetricsOverride',{width:1055,height:675,deviceScaleFactor:1,mobile:false},session);
-  const url=pathToFileURL(path.join(root,'WonderChristmas_QA_Offline_V3/WonderChristmas_QA_Offline_V3/index.html')).href;
+  const url=pathToFileURL(path.join(root,'WonderChristmas_QA_Offline_V4/index.html')).href;
   await call('Page.navigate',{url:url+'#dialogues'},session);
   await waitFor('document.querySelectorAll(".item-card").length>100');
   // Seed valid old records to prove the UI update keeps existing progress intact.

@@ -615,6 +615,34 @@ class Game_Map
     end
     # Original method.
     ms_ecam_original_update_scroll
+    ms_ecam_keep_player_visible
+  end
+
+  # Keep fast dashes inside the viewport while retaining the normal smooth
+  # follow in the middle of the screen. Do not interfere with authored camera
+  # targets, locks, or timed pans.
+  def ms_ecam_keep_player_visible
+    return if @ms_ecam_target || @ms_ecam_ignore_player || @ms_ecam_locked
+    return if @ms_ecam_iterations || scrolling?
+    return unless $game_player && !$game_player.transparent
+    left = Graphics.width / 4.0
+    right = Graphics.width - left
+    top = Graphics.height / 4.0
+    bottom = Graphics.height - top
+    px = $game_player.screen_x
+    py = $game_player.screen_y
+    @display_x += (px - right) / 32.0 if px > right
+    @display_x -= (left - px) / 32.0 if px < left
+    @display_y += (py - bottom) / 32.0 if py > bottom
+    @display_y -= (top - py) / 32.0 if py < top
+    unless loop_horizontal?
+      @display_x = [[@display_x, 0].max, [width - screen_tile_x, 0].max].min
+    end
+    unless loop_vertical?
+      @display_y = [[@display_y, 0].max, [height - screen_tile_y, 0].max].min
+    end
+    @display_x %= width if loop_horizontal?
+    @display_y %= height if loop_vertical?
   end
 
 end

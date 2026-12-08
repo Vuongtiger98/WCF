@@ -303,6 +303,18 @@ class Window_Message < Window_Base
                                     @bubble_sprite.width, @bubble_sprite.height)
       end
     end
+    # A cutscene can keep the player as the speaker while moving the camera
+    # elsewhere. Keep the dialogue visible even when its anchor is off-screen.
+    # Hide the tail when it would point at an invisible or off-screen sprite.
+    desired_y = self.y
+    maximum_y = [Graphics.height - self.height, 0].max
+    self.y = [[self.y, 0].max, maximum_y].min
+    if @bubble_sprite
+      anchor_visible = anchor_x >= 0 && anchor_x <= Graphics.width &&
+        baseline_y >= 0 && baseline_y <= Graphics.height
+      @bubble_sprite.visible = false if self.y != desired_y ||
+        !anchor_visible || character.transparent
+    end
   end
 
   # Keep dynamically-sized pop windows inside the actual 640x480 game area.
@@ -565,12 +577,21 @@ class Window_Message < Window_Base
     yes_pop_message_open_and_wait
     @face_window ||= Window_MessageFace.new
     @face_window.draw_content_face
+    sync_pop_face_window_position
+    @face_window.show_face
+  end
+
+  # The main pop window follows its event every frame. The auxiliary face
+  # window must use the same live position, especially while the camera is
+  # still easing after a fast player interaction.
+  def sync_pop_face_window_position
+    return unless @face_window && !@face_window.disposed?
     maximum_x = [Graphics.width - @face_window.width, 0].max
     maximum_y = [Graphics.height - @face_window.height, 0].max
-    @face_window.x = [[self.x + 8, 0].max, maximum_x].min
+    move_x = @face_window.instance_variable_get(:@move_x).to_i
+    @face_window.x = [[self.x + 8, 0].max, maximum_x].min - move_x
     @face_window.y = [[self.y + self.height - @face_window.height, 0].max,
                       maximum_y].min
-    @face_window.show_face
   end
   
   #--------------------------------------------------------------------------
@@ -593,7 +614,10 @@ class Window_Message < Window_Base
   alias yes_pop_message_update update
   def update
     yes_pop_message_update
-    adjust_window_position(@pop_message_id) if @pop_message_id && self.visible
+    if @pop_message_id && self.visible
+      adjust_window_position(@pop_message_id)
+      sync_pop_face_window_position
+    end
     if @face_window
       @face_window.update 
       @face_window.z = self.z

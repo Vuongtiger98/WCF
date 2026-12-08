@@ -53,6 +53,8 @@ try {
     }
     Set-TestFile $seed 'Game.ini' "[Game]`r`nTitle=Wonder Christmas Fiesta`r`nLibrary=System\RGSS301.dll`r`nScripts=Data\Scripts.rvdata2`r`n"
     Set-TestFile $seed 'Game.rvproj2' 'RPGVXAce 1.02'
+    Set-TestFile $seed 'WonderChristmas_QA_Offline_V4/index.html' '<html>QA V4 first build</html>'
+    Set-TestFile $seed 'WonderChristmas_QA_Offline_V4/data/scope.js' 'window.WCF_SCOPE={};'
     $image='Graphics/Pictures/$H'+[char]0x1EA3+'i Qu'+[char]0x1EF3+' [1]! %.png'
     Set-TestFile $seed $image 'picture one'
     Set-TestFile $seed 'Graphics/Pictures/source.psd' 'not for players'
@@ -77,10 +79,13 @@ try {
     $m1=Read-WcfManifest (Join-Path $v1 'release/wcf-update.json')
     Assert-Update (@($m1.files | Where-Object {$_.path -eq $image}).Count -eq 1) 'Unicode/special-character resource names are preserved'
     Assert-Update (!(Test-Path -LiteralPath (Join-Path $v1 'game/Save01.rvdata2'))) 'packager omits developer saves'
+    Assert-Update (Test-Path -LiteralPath (Join-Path $v1 'game/WonderChristmas_QA_Offline_V4/index.html')) 'QA V4 ships in the unpacked game'
+    Assert-Update (@($m1.files | Where-Object {$_.path -eq 'Data/WCF_QA_V4.rvdata2' -and $_.package -eq 'wcf-qa.zip'}).Count -eq 1) 'QA payload uses an updater-compatible managed path'
     Assert-Update (!(Test-Path -LiteralPath (Join-Path $v1 'game/HaiQuy.txt'))) 'packager omits mutable title-state flag'
     Assert-Update (@($m1.files | Where-Object {$_.path -match 'source.psd|codex_backup'}).Count -eq 0) 'packager omits source art and data backups'
     Set-TestFile $seed 'Data/Map001.rvdata2' 'v2 map'
     Set-TestFile $seed 'Data/Map002.rvdata2' 'new map'
+    Set-TestFile $seed 'WonderChristmas_QA_Offline_V4/index.html' '<html>QA V4 updated</html>'
     [IO.File]::Delete((Join-Path $seed 'Data/Map099.rvdata2'))
     Set-TestFile $seed $image 'picture two'
     $v2=Join-Path $caseRoot 'v2'
@@ -88,7 +93,7 @@ try {
     $m2=Read-WcfManifest (Join-Path $v2 'release/wcf-update.json')
     $game=Join-Path $caseRoot ('Game '+[char]0x1ED9+' [test]! % space')
     Copy-TestTree (Join-Path $v1 'game') $game
-    $protected=@('Save01.rvdata2','Save/GlobalGallery.rvdata2','Save/preferences.txt','Graphics Settings.cfg','HaiQuy.txt','Graphics/Pictures/user-mod.png')
+    $protected=@('Save01.rvdata2','Save/GlobalGallery.rvdata2','Save/preferences.txt','Graphics Settings.cfg','HaiQuy.txt','Graphics/Pictures/user-mod.png','WonderChristmas_QA_Offline_V4/evidence/screenshots/tester.png')
     $protectedHashes=@{}
     foreach ($p in $protected) { Set-TestFile $game $p ('player '+$p); $protectedHashes[$p]=Get-WcfHash (Join-Path $game $p) }
     $before=Snapshot-TestGame $game
@@ -96,14 +101,16 @@ try {
     Assert-Update ($check.status -eq 'available') 'check-only finds an update'
     Assert-Snapshot $game $before 'check-only does not change game/state/player data'
     # Unchanged audio/core/system packages need not even be available locally.
-    foreach ($p in @($m2.packages | Where-Object {$_.name -notin @('wcf-data.zip','wcf-graphics-pictures.zip')})) {
+    foreach ($p in @($m2.packages | Where-Object {$_.name -notin @('wcf-data.zip','wcf-graphics-pictures.zip','wcf-qa.zip')})) {
         [IO.File]::Delete((Join-Path $v2 ('release/'+$p.name)))
     }
     $result=Invoke-WcfUpdate -GameRoot $game -PackageDirectory (Join-Path $v2 'release')
     Assert-Update ($result.status -eq 'updated') 'only changed package groups are downloaded/applied'
+    Assert-Update ((Install-WcfQaPayload $game) -gt 0) 'QA payload refreshes the static web app'
     Assert-Update ([IO.File]::ReadAllText((Join-Path $game 'Data/Map001.rvdata2')) -eq 'v2 map') 'changed map updated'
     Assert-Update (!(Test-Path -LiteralPath (Join-Path $game 'Data/Map099.rvdata2'))) 'obsolete previously-managed file removed'
     Assert-Update (Test-Path -LiteralPath (Join-Path $game 'Data/Map002.rvdata2')) 'new managed file installed'
+    Assert-Update ([IO.File]::ReadAllText((Join-Path $game 'WonderChristmas_QA_Offline_V4/index.html')) -match 'updated') 'QA V4 updates through the release package'
     foreach ($p in $protected) { Assert-Update ((Get-WcfHash (Join-Path $game $p)) -eq $protectedHashes[$p]) ('player data/mod preserved: '+$p) }
     Assert-Update ((Invoke-WcfUpdate -GameRoot $game -PackageDirectory (Join-Path $v2 'release')).status -eq 'up-to-date') 'repeated update is a no-op'
     Assert-Update ((Invoke-WcfUpdate -GameRoot $game -PackageDirectory (Join-Path $v1 'release')).status -eq 'newer-installed') 'older version never silently downgrades'
