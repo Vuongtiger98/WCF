@@ -7,7 +7,7 @@ Tài liệu này chỉ giữ các vấn đề còn mở ở runtime hiện tại
 - **MKT-001 — cửa ra phòng chế tạo Map063:** player không thể bước vào ô E002 `(4,10)` để quay về văn phòng. Cần chốt ô/hitbox có thể đi tới, sửa và chạy lại lượt vào/ra Map038 ↔ Map063. Xem [báo cáo siêu thị](market-route-test-2026-11-17.md#mkt-001--không-thể-ra-khỏi-phòng-chế-tạo-map063).
 - **MKT-002 — NPC thu ngân E005 Map019:** không thể nói chuyện từ phía trước quầy do ô ngăn cách không có Counter và các ô cạnh NPC không tiếp cận được. Cần chốt vùng tương tác, sửa và thử cả page đầu lẫn tương tác lặp. Xem [báo cáo siêu thị](market-route-test-2026-11-17.md#mkt-002--không-thể-nói-chuyện-npc-e005-ở-siêu-thị).
 
-Hai lỗi này vẫn được ghi là chưa sửa trong các ghi chú release tới `0.1.0-test.8`; review mì cay và [review các route còn lại 07/12](remaining-routes-review-2026-12-07.md) không đụng Map019/063. **NOODLE-001** (thoại lặp ở cảnh tuyết), **LEO-001** (hai choice cửa hàng bị kẹt) và **ATL-001** (vòng vây mở Save) đã sửa và chạy lại trong workspace, nhưng các bản sửa chưa được commit/release cho tester tại thời điểm cập nhật tài liệu này.
+Hai lỗi này vẫn chưa được sửa trong `0.1.0-test.10`; review mì cay và [review các route còn lại 07/12](remaining-routes-review-2026-12-07.md) không đụng Map019/063. **NOODLE-001** (thoại lặp ở cảnh tuyết), **LEO-001** (hai choice cửa hàng bị kẹt) và **ATL-001** (vòng vây mở Save) đã sửa, chạy lại và phát hành trong test.10.
 
 ## Cần playtest thủ công
 

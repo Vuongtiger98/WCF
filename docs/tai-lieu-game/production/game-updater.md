@@ -1,5 +1,7 @@
 # Bộ cập nhật game trên Windows
 
+Trạng thái ngày 08/12/2026: đã công bố [bản tester **0.1.0-test.10**](https://github.com/Vuongtiger98/WCF/releases/tag/v0.1.0-test.10), từ commit `3b960ef77559d769da802735d8943cc3e2811dc8`. Bản này đưa web app QA V4 vào gói game và cập nhật tự động, cùng các sửa thoại, camera/pop, route và cảnh ăn mì/câu tôm. Updater test.9 đã được kiểm tra nhận bản mới qua API công khai; nâng cấp test.9 → test.10 trên bản sao giữ save, Gallery và ảnh bằng chứng.
+
 Trạng thái ngày 06/12/2026: đã công bố [bản tester **0.1.0-test.9**](https://github.com/Vuongtiger98/WCF/releases/tag/v0.1.0-test.9), gắn với commit `80fcdb1fea3a73b9c129197a3bd7beb4f1a0ca0a`, cập nhật minigame Invaders và các trận boss; [ghi chú phát hành](releases/0.1.0-test.9.md). Không cần Game mới; updater giữ save, bộ sưu tập và thiết lập. Các bản trước: [test.8](releases/0.1.0-test.8.md) bổ sung phản hồi NPC khi biến hình; [test.7](releases/0.1.0-test.7.md) thêm bốn dạng biến hình; [test.6](releases/0.1.0-test.6.md) đồng bộ ending hint; [test.5](releases/0.1.0-test.5.md) sửa cuộn web app; [test.4](releases/0.1.0-test.4.md) thêm giao diện kiểm tra cập nhật. Thư mục `dist/` chứa kết quả đóng gói và được Git bỏ qua.
 
 ## Cách hoạt động
