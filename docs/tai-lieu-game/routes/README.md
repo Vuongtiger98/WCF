@@ -37,6 +37,7 @@ Map010 → Map020 → Map019 hoặc Map020 → Map037 → Map014 → Map038 → 
 - Tin Aira: Map019 chỉ chạy montage nguyên liệu, không kích hoạt hệ thống chọn quà.
 - Không tin Aira: Hải Quỳ tự phân tích và chuẩn bị.
 - Người nhận luôn là Leo.
+- Sau khi chọn cách chuẩn bị, Hải Quỳ nhắn vào nhóm Wanderer ngay tại quán mì (Map020); cuộc chat được lưu vào điện thoại trước khi rời quán ở cả hai nhánh.
 - Cảnh chuẩn bị dùng page variant 47 của Map037. Map047 cũ chỉ còn là archive, không có incoming transfer.
 - Map014 E025 tự khóa bằng Self Switch A để không lặp cảnh nấu khi quay lại bếp.
 - Map038 dùng Switch 55/58/59 và E118 cho phần tiệc riêng của route mì cay.
@@ -93,6 +94,7 @@ Map013 E097 → Map056 → Map057/058/059 → Map037 variant 60
 - Map057: dụng cụ ma pháp/áo choàng tàng hình → Hakase.
 - Map058: cà phê đặc biệt → Kohi.
 - Map059: cửa hàng vũ khí/khiên → Shylvie.
+- Với lựa chọn tiệm ma pháp hoặc cà phê, đoạn Leo gửi tọa độ, vòng tay và túi châu báu chạy tại trạm xe buýt Map056 sau cuộc chat, trước khi tới cửa hàng. Kịch bản nhánh vũ khí đi thẳng tới nền cửa hàng sau chat.
 - Map056 E001 đã sửa điều kiện V55=2/3 nằm sai trong nhánh V55=1; cả ba lựa chọn đi được tới đúng Hint 22–24 trong [review 07/12/2026](../production/remaining-routes-review-2026-12-07.md).
 - Map059 hiện chạy cutscene liên tục tới Map037; không trả free roam như Map057/058. Cần chốt chủ ý thiết kế trước khi thay đổi.
 - Map060 đã archive; phần chuẩn bị dùng Map037.
@@ -108,6 +110,7 @@ Map013 E098 → Map064 → Map037 variant 65 → Map038
 - Kim cương hình hạt cà phê → Kohi.
 - Congo Tourmaline → Shylvie.
 - Rainbow Fluorite → Hakase.
+- Sau khi rời văn phòng, Map013 E098 phát tin nhắn riêng của Shylvie và đoạn Hải Quỳ nhận tọa độ, vòng tay, túi châu báu; sau đó mới chuyển sang Map064 và hiện cảnh cửa tiệm.
 - Map065 đã archive; phần chuẩn bị dùng Map037.
 
 ## Điểm hội tụ Map037 và Map038

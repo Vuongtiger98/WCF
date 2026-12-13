@@ -4,6 +4,7 @@
 /Mapshots/
 /Screenshots/
 /Data/codex_backup*/
+/tools/recovery/
 
 # Office temporary lock files
 ~$*.docx

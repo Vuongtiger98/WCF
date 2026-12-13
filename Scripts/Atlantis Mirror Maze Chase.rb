@@ -415,51 +415,75 @@ class AtlantisMirrorManager
   # a real roaming clone from its own tile.
   def spawn(mirror_id, clone_id, kind, sensor_id)
     return if @disposed
-    hide_clone(clone_id) if @clones[clone_id]
-    while @clones.size >= MAX_ACTIVE_CLONES
-      oldest_id = @clones.min_by { |_id, data| data[:serial] }[0]
-      hide_clone(oldest_id)
-    end
+    # Adjacent floor sensors cover both lanes of a corridor. Crossing the
+    # second one must not restart a clone that has already appeared.
+    return if @clones[clone_id]
+    kind = kind.to_sym
     mirror = @mirror_events[mirror_id]
     clone = @clone_events[clone_id]
     sensor = $game_map.events[sensor_id]
     return unless mirror && clone && sensor
-    kind = kind.to_sym
+    if kind == :gaze
+      # Give this encounter its own beat instead of stacking a lingering
+      # pursuer from the previous corridor on top of the observation rule.
+      @clones.keys.each { |event_id| hide_clone(event_id) }
+    end
     # The sensor only decides *when* the scare begins.  Its authored position
     # must never become the clone's landing position: designers are free to
     # move/copy sensors farther down the corridor without making a clone spawn
     # on top of the player.
     target = clone_landing(sensor, mirror)
     return unless target
+    while @clones.size >= MAX_ACTIVE_CLONES
+      oldest_id = @clones.min_by { |_id, data| data[:serial] }[0]
+      hide_clone(oldest_id)
+    end
     stop_clone(clone)
     clone.moveto(mirror.x, mirror.y)
     clone.set_graphic(CLONE_GRAPHICS[clone_id] || "$Clone12", 0)
     clone.set_direction(direction_from_delta(target[0] - mirror.x,
       target[1] - mirror.y))
     clone.instance_variable_set(:@pattern, 1)
-    clone.instance_variable_set(:@move_speed, kind == :pursuer ? 4 : 3)
+    speed = kind == :gaze ? 4.5 : (kind == :pursuer ? 4 : 3)
+    clone.instance_variable_set(:@move_speed, speed)
     clone.instance_variable_set(:@move_frequency, 6)
     clone.instance_variable_set(:@walk_anime, true)
     clone.instance_variable_set(:@step_anime, true)
     clone.instance_variable_set(:@through, true)
     clone.opacity = 0
     clone.give_light("atlantis_clone")
-    mirror.give_light(kind == :watcher ? "atlantis_eerie_violet" :
+    mirror.give_light([:watcher, :gaze].include?(kind) ? "atlantis_eerie_violet" :
       "atlantis_eerie_blue")
-    mirror.balloon_id = kind == :watcher ? 2 : 1
+    mirror.balloon_id = [:watcher, :gaze].include?(kind) ? 2 : 1
     randomize(mirror_id)
     @spawn_serial += 1
     @clones[clone_id] = {
-      :kind => kind, :stage => :warning, :timer => 22,
+      :kind => kind, :stage => :warning,
+      :timer => kind == :gaze ? 30 : 22,
       :life => CLONE_LIFETIME, :mirror_id => mirror_id,
       :target_x => target[0], :target_y => target[1],
       :path_tick => 0, :watched => false, :serial => @spawn_serial
     }
+    if kind == :gaze
+      # The early sensor pair and the original pair all belong to this one
+      # encounter. Crossing either lane later must not restart the enemy.
+      [27, 43, 71, 72].each do |id|
+        event = $game_map.events[id]
+        next unless event
+        $game_self_switches[[@map_id, id, "A"]] = true
+        event.refresh
+      end
+    end
   end
 
   def clone_touch(event_id)
     state = @clones[event_id]
     return false unless state && state[:stage] == :active
+    if state[:kind] == :gaze
+      clone = @clone_events[event_id]
+      return false if clone && player_looking_at?(clone) &&
+        !clone.pos?($game_player.x, $game_player.y)
+    end
     return false unless increase_daze(:clone)
     hide_clone(event_id)
     true
@@ -504,8 +528,11 @@ class AtlantisMirrorManager
     when :active
       state[:life] -= 1
       return hide_clone(event_id) if state[:life] <= 0
-      barrel = nearby_lit_barrel(clone)
+      return hide_clone(event_id) if state[:kind] == :gaze &&
+        $game_player.y >= 42
+      barrel = nearby_lit_barrel(clone) unless state[:kind] == :gaze
       return explode_clone(event_id, barrel) if barrel
+      update_gaze(clone, state) if state[:kind] == :gaze
       return if clone_reached_player?(clone) && clone_touch(event_id)
       update_watcher(clone, state) if state[:kind] == :watcher
     when :exploding
@@ -518,7 +545,8 @@ class AtlantisMirrorManager
   def emerge_clone(clone, state)
     clone.opacity = 255
     execute_char_effect(clone, "Appear")
-    RPG::SE.new("Darkness2", 70, state[:kind] == :watcher ? 85 : 115).play
+    RPG::SE.new("Darkness2", 70,
+      [:watcher, :gaze].include?(state[:kind]) ? 85 : 115).play
     $game_map.screen.start_shake(3, 6, 14)
     clone.jump(state[:target_x] - clone.x, state[:target_y] - clone.y)
     state[:stage] = :landing
@@ -535,6 +563,7 @@ class AtlantisMirrorManager
     else
       stop_clone(clone)
       clone.balloon_id = 2
+      state[:path_tick] = 24 if state[:kind] == :gaze
     end
     mirror = @mirror_events[state[:mirror_id]]
     mirror.drop_light if mirror
@@ -558,17 +587,71 @@ class AtlantisMirrorManager
     clone.goto_character($game_player, true)
   end
 
+  # A short, deliberate encounter at the fork after the first long corridor.
+  # It moves only while Hải Quỳ is looking elsewhere. Looking back interrupts
+  # the current move route after its tile, making the rule visible and usable.
+  def update_gaze(clone, state)
+    watched = player_looking_at?(clone)
+    if watched
+      unless state[:watched]
+        clone.balloon_id = 3
+        clone.opacity = 185
+        state[:watched] = true
+      end
+      state[:path_tick] = 14
+      stop_forced_route(clone)
+      return
+    end
+    if state[:watched]
+      clone.opacity = 255
+      state[:watched] = false
+    end
+    state[:path_tick] -= 1
+    return if state[:path_tick] > 0 || clone.moving? ||
+      clone.move_route_forcing
+    state[:path_tick] = 24
+    clone.goto_character($game_player, true)
+  end
+
   def player_looking_at?(clone)
     dx = clone.x - $game_player.x
     dy = clone.y - $game_player.y
     return false if dx.abs + dy.abs > 10
-    case $game_player.direction
+    facing = case $game_player.direction
     when 2 then dy > 0 && dy.abs >= dx.abs
     when 4 then dx < 0 && dx.abs >= dy.abs
     when 6 then dx > 0 && dx.abs >= dy.abs
     when 8 then dy < 0 && dy.abs >= dx.abs
     else false
     end
+    facing && clear_gaze_line?(clone.x, clone.y)
+  end
+
+  # Do not freeze an enemy through a painted wall. The collision mask of this
+  # parallax map marks open cells with tile 250, so checking the intervening
+  # cells is enough; no new geometry or per-frame map scan is needed.
+  def clear_gaze_line?(target_x, target_y)
+    x = $game_player.x
+    y = $game_player.y
+    dx = (target_x - x).abs
+    dy = (target_y - y).abs
+    sx = x < target_x ? 1 : -1
+    sy = y < target_y ? 1 : -1
+    error = dx - dy
+    until x == target_x && y == target_y
+      doubled = error * 2
+      if doubled > -dy
+        error -= dy
+        x += sx
+      end
+      if doubled < dx
+        error += dx
+        y += sy
+      end
+      return false unless $game_map.valid?(x, y) &&
+        $game_map.check_passage(x, y, 0x0f)
+    end
+    true
   end
 
   def nearby_lit_barrel(clone)
