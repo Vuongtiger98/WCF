@@ -9,7 +9,7 @@ param(
     [ValidateSet('','Check','Update','Apply')][string]$StartupMode='',
     [string]$Session,
     [int]$ParentId=0,
-    [string]$CurrentVersion='0.1.0-test.6'
+    [string]$CurrentVersion='0.1.0-test.12'
 )
 $ErrorActionPreference = 'Stop'
 if (!$GameRoot) { $GameRoot=Split-Path -Parent $PSScriptRoot }
@@ -38,8 +38,11 @@ function Clear-StartupFolder([string]$Folder) {
 function Invoke-StartupCheck {
     $folder=Get-StartupFolder
     try {
-        try { $result=Get-WcfStartupVersion -GameRoot $GameRoot -CurrentVersion $CurrentVersion }
-        catch { $result=[pscustomobject]@{status='offline';version=$CurrentVersion} }
+        try { $result=Get-WcfStartupVersion -GameRoot $GameRoot -CurrentVersion $CurrentVersion -TimeoutSeconds 8 }
+        catch {
+            try { [IO.File]::AppendAllText((Join-Path $GameRoot 'gameupdate/update.log'),('Startup version check: '+$_.Exception.Message+"`r`n")) } catch { }
+            $result=[pscustomobject]@{status='offline';version=$CurrentVersion}
+        }
         if (!(Test-Path -LiteralPath (Join-Path $folder 'cancel'))) {
             $bytes=(New-Object Text.UTF8Encoding($false)).GetBytes(('status='+$result.status+"`nversion="+$result.version+"`n"))
             & (Get-Module WcfUpdater) { param($p,$b) Write-WcfAtomicBytes $p $b } (Join-Path $folder 'check.txt') $bytes

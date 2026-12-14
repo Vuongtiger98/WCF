@@ -13,7 +13,7 @@ Số liệu dưới đây được đối chiếu trực tiếp từ `MapInfos.r
 | 16 | Cảnh máy sấy | 20×15 | 21 | Gag/bad ending |
 | 17 | Hành lang Silverwing | 22×36 | 2 | Kết nối/lore |
 | 19 | Siêu thị | 50×50 | 43 | Route quà; montage mì cay |
-| 20 | Quán mì cay | 35×30 | 1 | Hai nhánh Aira/Hải Quỳ |
+| 20 | Quán mì cay | 35×30 | 2 | Hai nhánh Aira/Hải Quỳ; neo balloon chủ quán |
 | 21 | Điểm xuống Atlantis | 17×13 | 1 | Transit Atlantis |
 | 22 | Nhà Hải Quỳ | 22×43 | 48 | Khám phá, chìa khóa, pha mì |
 | 23 | Tiệm sách phép Atlantis | 30×40 | 54 | Hai sách và route chủ tiệm |
@@ -64,9 +64,10 @@ Map001/002/004/005/007/008/009/011/012/018 là map phụ, generic hoặc không 
 ## Route mì cay cho Leo
 
 - Map010 có lựa chọn thứ tư `Mua mì cay`, bật Switch 55 rồi chuyển đen sang Map020.
-- Map020 quán mì cay dùng parallax `micay` 1120×960 trên map 35×30, note `<full lock parallax>` và `<tile lock parallax>`. Asset gốc 2240×1920 được lưu tại `tools/recovery/noodle_parallax_20261214/micay_original_2240x1920.png` trước khi thu đúng tỉ lệ 50%. Tileset 5 dùng tile trong suốt 250/251 làm collision theo ô đi được của bản cũ; region, tọa độ và nội dung event giữ nguyên. Hai lựa chọn ghi Variable 50: `1` Aira, `2` Hải Quỳ.
-- Nhánh Aira qua E045 Map019 dưới dạng montage không tương tác; nhánh Hải Quỳ đi thẳng tới page chuẩn bị tương ứng trên Map037. Cả hai không ghi Variable 42–44 và không kích hoạt checkout siêu thị.
-- Map020 mở Group Chat cố định Leo và lưu cuộc chat vào điện thoại sau lựa chọn tin/không tin Aira, trước khi rời quán. Map037 variant 47 chuẩn bị Sting, ngủ và CG11–CG14; Map047 cũ đã archive. Map014 E025 dùng animation 151/59 làm demo nấu ăn rồi hiện `Mibullyquy` hoặc `Mihaiquy`. E025 bật Self Switch A trước khi sang Map038, tránh phát lại nếu người chơi quay vào bếp trong free roam. Map014 dùng `Map_Wanderer_Office_Kitchen__Chrismast_base` khi route mì đang ở bước nấu ăn hoặc khi vào từ Map038/039; các lượt vào từ văn phòng thường vẫn dùng `Map_Wanderer_Office_Kitchen_base`.
+- Map020 quán mì cay dùng parallax `micay` 1120×960 trên map 35×30, note `<full lock parallax>` và `<tile lock parallax>`. Asset gốc 2240×1920 được lưu tại `tools/recovery/noodle_parallax_20261214/micay_original_2240x1920.png` trước khi thu đúng tỉ lệ 50%. Tileset 5 dùng tile trong suốt 250/251 làm collision. Từ Map010 hoặc Test Hub Map069, Hải Quỳ vào ở (15,18) hướng lên, đi tới (15,17), màn hình tối để dịch tới (15,14), rồi đi tới (15,12) hướng lên. E002 vô hình tại (15,9) làm điểm neo balloon của chủ quán; balloon Hải Quỳ và chủ quán hiện trước phần thoại cũ của E001. Hai lựa chọn ghi Variable 50: `1` Aira, `2` Hải Quỳ.
+- Nhánh tin Aira qua E045 Map019: Hải Quỳ lần lượt đến (14,17) hướng phải, (12,13) hướng lên, (16,13) hướng lên, (11,16) hướng lên, (18,14) hướng xuống để chọn nguyên liệu; tới (16,24) hướng lên trước quầy thu ngân để thanh toán. Sau đó mới mở Group Chat cố định Leo và lưu chat vào điện thoại, có thoại quên mua Sting, Aira quát, Hải Quỳ giật mình và chạy về phía (10,13); màn hình tối khi nhân vật vẫn đang chạy trước khi chuyển Map037. Nhánh không tin Aira đi thẳng từ Map020 tới Map037, không có chat nhóm hay thoại Sting này. Cả hai không ghi Variable 42–44; E045 không gọi hệ thống checkout tương tác của route mua quà.
+- Map037 variant 47 xử lý phần chuẩn bị tiếp theo, ngủ và CG11–CG14; Map047 cũ đã archive. Map014 E025 dùng animation 151/59 làm demo nấu ăn rồi hiện `Mibullyquy` hoặc `Mihaiquy`. E025 bật Self Switch A trước khi sang Map038, tránh phát lại nếu người chơi quay vào bếp trong free roam. Map014 dùng `Map_Wanderer_Office_Kitchen__Chrismast_base` khi route mì đang ở bước nấu ăn hoặc khi vào từ Map038/039; các lượt vào từ văn phòng thường vẫn dùng `Map_Wanderer_Office_Kitchen_base`.
+- Chỉ nhánh `Có cái nịt` (Variable 50 = 2) chạy cutscene ăn mì ở Map037 variant 47: giữ hình Noodle/1 trong 30 frame không thoại, hiện hình TV tĩnh Noodle/46 trước câu ba chiếc mâm, thay nền bằng Noodle/43 cho câu bật TV rồi trở lại Noodle/1 cho câu xem anime. Khi montage 2–42 bắt đầu, TV lặp Noodle/44 và 45 trên các khung hình khác cho đến lúc cảnh tối và toàn bộ ảnh được giải phóng. Nhánh tin Aira (Variable 50 = 1) về nhà ngủ rồi tới văn phòng nấu mì, không chạy cutscene này.
 - Map038 E001 có page riêng cho phần mở đầu route mì cay, sau đó mở free roam và bốn trận ném tuyết giống các route quà. Page riêng của Leo tiếp tục bằng E118, chứa CG6/CG7, CG19, CG22–CG24, hình vật phẩm và placeholder một dòng `[ẢNH BÌNH STING 20 LÍT]`.
 - Map048 giữ nguyên làm nguồn đối chiếu/rollback cho cutscene; không còn map nào transfer vào Map048.
 - Sau cuộc gọi Silver Wing, route chuyển thẳng Map036 với `ENDING_HINT_ID = 18`; không có epilogue sáng hôm sau.
@@ -145,7 +146,7 @@ Map003 đã có nội dung phù hợp với hub Silver Wing và POV Hải Quỳ,
 ### Vấn đề cần theo dõi ở Map019
 
 - Playtest cả hai lựa chọn tại checkout: thanh toán phải sang đúng route; tiếp tục chọn phải trả đầy đủ quyền free roam.
-- E045 chỉ là montage route mì cay và không được ghi đè Variable 42–44 của route siêu thị.
+- E045 là cutscene route mì cay và không được ghi đè Variable 42–44 của route siêu thị.
 - Một số event trang trí vẫn tên `EVxxx`; không đổi tên hoặc dựng lại map nếu chưa xác định chắc chức năng.
 
 ## Map006 / Map007 / Map017 — transfer chain

@@ -26,11 +26,11 @@ Mọi code vẫn ở các file đã có trong manifest của bản 0.1.0-test.2.
 
 ## Thời gian chờ và phiên bản
 
-- API startup có timeout 4 giây. RGSS chờ tối đa 6 giây cho kết quả; khi hết hạn ghi cancel và vào Title.
+- Từ bản `0.1.0-test.12`, API startup có timeout 8 giây và RGSS chờ tối đa 18 giây cho cả lúc mở PowerShell lẫn gọi API. Bản trước chỉ chờ 6 giây tổng cộng, có thể bỏ lỡ kết quả trên máy khởi động PowerShell chậm; khi hết hạn vẫn ghi cancel và vào Title. Lỗi helper và timeout được ghi vào `gameupdate/update.log` để phân biệt với trạng thái đã cập nhật.
 - Màn hình chờ hiển thị ít nhất 5 giây (bổ sung ngày 19/11), kể cả API trả không có bản mới hoặc không có mạng. Thời gian đã chờ mạng được tính vào 5 giây, không chờ thêm 5 giây sau khi nhận kết quả.
-- Sau thông báo bản mới, chờ ít nhất một giây và đủ thời gian hiển thị tối thiểu rồi mở helper. Nếu helper không báo sẵn sàng trong 6 giây, tiếp tục game và hủy phiên đó; không đóng game chỉ vì PowerShell đã được tạo process.
+- Sau thông báo bản mới, chờ ít nhất một giây và đủ thời gian hiển thị tối thiểu rồi mở helper. Nếu cửa sổ updater không báo sẵn sàng trong 6 giây, tiếp tục game và hủy phiên đó; giới hạn này tách riêng khỏi thời gian kiểm tra phiên bản.
 - Cửa sổ updater đợi game cũ thoát tối đa 20 giây; không cưỡng bức kill game.
-- `WCFStartupUpdate::VERSION` là source floor (hiện `0.1.0-test.7`). So sánh dùng giá trị cao hơn giữa source floor và `installed.json` để không kéo code đang phát triển về Release cũ.
+- `WCFStartupUpdate::VERSION` là source floor (hiện `0.1.0-test.12`). So sánh dùng giá trị cao hơn giữa source floor và `installed.json` để không kéo code đang phát triển về Release cũ.
 - Check chỉ chạy một lần mỗi tiến trình, không chạy lại khi trở về Title. Battle Test bỏ qua startup.
 - Khi có `pending.json`, chuyển tới quy trình phục hồi trước khi chơi.
 

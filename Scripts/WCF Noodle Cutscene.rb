@@ -12,13 +12,17 @@ class WCFNoodleCutscene
     @base = Sprite.new(@viewport)
     @frame = Sprite.new(@viewport)
     @shade = Sprite.new(@viewport)
+    @tv = Sprite.new(@viewport)
+    @tv_bitmaps = []
+    @tv_tick = 0
+    @tv_playing = false
     @backdrop.bitmap = Bitmap.new(Graphics.width, Graphics.height)
     @backdrop.bitmap.fill_rect(@backdrop.bitmap.rect, Color.new(0, 0, 0))
     @base.bitmap = Bitmap.new(ROOT + 'base.png')
     @shade.bitmap = Bitmap.new(ROOT + 'Shade.png')
     left = (Graphics.width - @base.bitmap.width) / 2
     top = (Graphics.height - @base.bitmap.height) / 2
-    [@base, @frame, @shade].each do |sprite|
+    [@base, @frame, @shade, @tv].each do |sprite|
       sprite.x = left
       sprite.y = top
     end
@@ -26,6 +30,7 @@ class WCFNoodleCutscene
     @base.z = 1
     @frame.z = 2
     @shade.z = 3
+    @tv.z = 4
     @shade.zoom_x = @base.bitmap.width.to_f / @shade.bitmap.width
     @shade.zoom_y = @base.bitmap.height.to_f / @shade.bitmap.height
     # The shading PNG has opaque purple areas; use it as a translucent tint
@@ -41,10 +46,38 @@ class WCFNoodleCutscene
     previous.dispose if previous && !previous.disposed?
   end
 
+  def show_tv_still
+    clear_tv_bitmaps
+    @tv_bitmaps = [Bitmap.new(ROOT + '46.png')]
+    @tv.bitmap = @tv_bitmaps.first
+  end
+
+  def start_tv_loop
+    clear_tv_bitmaps
+    @tv_bitmaps = [Bitmap.new(ROOT + '44.png'), Bitmap.new(ROOT + '45.png')]
+    @tv.bitmap = @tv_bitmaps.first
+    @tv_tick = 0
+    @tv_playing = true
+  end
+
+  def update
+    return unless @tv_playing
+    @tv_tick += 1
+    @tv.bitmap = @tv_bitmaps[(@tv_tick / 8) % 2]
+  end
+
+  def clear_tv_bitmaps
+    @tv_playing = false
+    @tv.bitmap = nil
+    @tv_bitmaps.each { |bitmap| bitmap.dispose unless bitmap.disposed? }
+    @tv_bitmaps.clear
+  end
+
   def dispose
     return if @disposed
     @disposed = true
-    [@shade, @frame, @base, @backdrop].each do |sprite|
+    clear_tv_bitmaps
+    [@tv, @shade, @frame, @base, @backdrop].each do |sprite|
       next unless sprite && !sprite.disposed?
       sprite.bitmap.dispose if sprite.bitmap && !sprite.bitmap.disposed?
       sprite.dispose
@@ -57,6 +90,12 @@ end
 
 class Scene_Map < Scene_Base
   alias wcf_noodle_cutscene_terminate terminate
+  alias wcf_noodle_cutscene_update update
+
+  def update
+    wcf_noodle_cutscene_update
+    @wcf_noodle_cutscene.update if @wcf_noodle_cutscene
+  end
 
   def wcf_noodle_cutscene_start
     wcf_noodle_cutscene_hide
@@ -65,6 +104,14 @@ class Scene_Map < Scene_Base
 
   def wcf_noodle_cutscene_frame(number)
     @wcf_noodle_cutscene.show_frame(number) if @wcf_noodle_cutscene
+  end
+
+  def wcf_noodle_cutscene_tv_still
+    @wcf_noodle_cutscene.show_tv_still if @wcf_noodle_cutscene
+  end
+
+  def wcf_noodle_cutscene_tv_loop
+    @wcf_noodle_cutscene.start_tv_loop if @wcf_noodle_cutscene
   end
 
   def wcf_noodle_cutscene_hide
@@ -86,6 +133,14 @@ class Game_Interpreter
 
   def wcf_noodle_frame(number)
     SceneManager.scene.wcf_noodle_cutscene_frame(number)
+  end
+
+  def wcf_noodle_tv_still
+    SceneManager.scene.wcf_noodle_cutscene_tv_still
+  end
+
+  def wcf_noodle_tv_loop
+    SceneManager.scene.wcf_noodle_cutscene_tv_loop
   end
 
   def wcf_noodle_wait(frames)

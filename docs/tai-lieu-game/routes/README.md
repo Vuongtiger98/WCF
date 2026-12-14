@@ -34,10 +34,10 @@ Map010 → Map019 → Common Event 019 → [Map040 nếu máy pha cà phê]
 Map010 → Map020 → Map019 hoặc Map020 → Map037 → Map014 → Map038 → Map036 → Title
 ```
 
-- Tin Aira: Map019 chỉ chạy montage nguyên liệu, không kích hoạt hệ thống chọn quà.
-- Không tin Aira: Hải Quỳ tự phân tích và chuẩn bị.
+- Tin Aira: Hải Quỳ đi qua các quầy ở Map019, chọn nguyên liệu và thanh toán. Cuộc chat nhóm và đoạn bị Aira nhắc mua Sting chỉ diễn ra sau khi thanh toán; Hải Quỳ chạy trở lại quầy hàng rồi màn hình tối khi vẫn đang chạy, sau đó mới về nhà. Cảnh này không kích hoạt hệ thống chọn quà.
+- Không tin Aira: Hải Quỳ tự phân tích và chuẩn bị; không phát cuộc chat nhóm hay đoạn nhắc mua Sting của nhánh tin Aira.
 - Người nhận luôn là Leo.
-- Sau khi chọn cách chuẩn bị, Hải Quỳ nhắn vào nhóm Wanderer ngay tại quán mì (Map020); cuộc chat được lưu vào điện thoại trước khi rời quán ở cả hai nhánh.
+- Hai nhánh tiếp tục ở Map037 sau phần chuẩn bị tương ứng.
 - Cảnh chuẩn bị dùng page variant 47 của Map037. Map047 cũ chỉ còn là archive, không có incoming transfer.
 - Map014 E025 tự khóa bằng Self Switch A để không lặp cảnh nấu khi quay lại bếp.
 - Map038 dùng Switch 55/58/59 và E118 cho phần tiệc riêng của route mì cay.

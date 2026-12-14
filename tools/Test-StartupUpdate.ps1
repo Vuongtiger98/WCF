@@ -16,6 +16,9 @@ foreach($p in @('Game.exe','Data/Scripts.rvdata2')){[IO.File]::WriteAllText((Joi
 [IO.File]::WriteAllText((Join-Path $seed 'Game.rvproj2'),'RPGVXAce 1.02')
 [IO.File]::WriteAllText((Join-Path $seed 'Game.ini'),"[Game]`nTitle=Wonder Christmas Fiesta`n")
 foreach($p in @('GameUpdate.bat','gameupdate/Update.ps1','gameupdate/WcfUpdater.psm1','gameupdate/config.json')){[IO.File]::Copy((Join-Path $root $p),(Join-Path $seed $p))}
+[IO.Directory]::CreateDirectory((Join-Path $seed 'WonderChristmas_QA_Offline_V4/data')) | Out-Null
+[IO.File]::WriteAllText((Join-Path $seed 'WonderChristmas_QA_Offline_V4/index.html'),'<html>QA fixture</html>')
+[IO.File]::WriteAllText((Join-Path $seed 'WonderChristmas_QA_Offline_V4/data/scope.js'),'window.QA_FIXTURE=true;')
 $releases=@([pscustomobject]@{tag_name='v0.1.0-test.4';draft=$false;prerelease=$true;assets=@([pscustomobject]@{name='wcf-update.json'})})
 $locked=New-Object IO.FileStream((Join-Path $seed 'Data/Scripts.rvdata2'),[IO.FileMode]::Open,[IO.FileAccess]::ReadWrite,[IO.FileShare]::None)
 try {

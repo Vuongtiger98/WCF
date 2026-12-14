@@ -104,8 +104,9 @@ class StartupUpdateTest < Minitest::Test
   end
   def test_no_worker_reply_has_a_bounded_timeout
     assert run_case(nil)
-    assert_operator Graphics.frames,:<=,361
+    assert_operator Graphics.frames,:<=,(WCFStartupUpdate::CHECK_TIMEOUT*60).ceil+1
     assert_equal ['Check'],@calls
+    assert_includes File.read('gameupdate/update.log'),'Version check timed out'
   end
   def test_check_launch_failure_still_shows_five_seconds_without_network_wait
     clock=lambda{Time.at(Graphics.frames/60.0)}
@@ -121,6 +122,25 @@ class StartupUpdateTest < Minitest::Test
     end
     assert result
     assert_includes 300..301,Graphics.frames
+  end
+
+  def test_slow_check_reply_still_hands_off_to_updater
+    clock=lambda{Time.at(Graphics.frames/60.0)}
+    calls=[]
+    launcher=lambda do |mode|
+      calls << mode
+      if mode=='Update'
+        File.write(WCFStartupUpdate.instance_variable_get(:@folder)+'/ready','1')
+      end
+      true
+    end
+    status=lambda{Graphics.frames>=540 ? {'status'=>'available','version'=>'0.1.0-test.13'} : {}}
+    result=Time.stub(:now,clock) do
+      WCFStartupUpdate.stub(:launch,launcher){WCFStartupUpdate.stub(:read_status,status){WCFStartupUpdate.run}}
+    end
+    refute result
+    assert_equal ['Check','Update'],calls
+    assert_operator Graphics.frames,:>=,540
   end
   def test_restart_skip_is_consumed_only_once
     ENV['WCF_SKIP_STARTUP_CHECK']='1'

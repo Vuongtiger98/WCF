@@ -7,8 +7,11 @@
 # Keep the same script slot/order. The network runs in a detached PowerShell
 # helper; RGSS only renders a small wait screen and polls a local status file.
 module WCFStartupUpdate
-  VERSION = "0.1.0-test.8"
-  CHECK_TIMEOUT = 6.0
+  VERSION = "0.1.0-test.12"
+  # Cold PowerShell startup plus the GitHub request can exceed six seconds on
+  # tester laptops. Keep the check bounded without discarding a late reply.
+  CHECK_TIMEOUT = 18.0
+  UPDATE_READY_TIMEOUT = 6.0
   MIN_DISPLAY_TIME = 5.0
   UPDATE_NOTICE = 1.0
   ALIEN_COLORS = [[255,183,118],[239,174,216],[242,126,153],[190,143,250],[117,219,244]]
@@ -18,6 +21,13 @@ module WCFStartupUpdate
 
   def self.wide(value)
     (value + "\0").encode("UTF-16LE")
+  end
+
+  def self.log_issue(message)
+    File.open('gameupdate/update.log','ab') do |file|
+      file.write(Time.now.utc.strftime('%Y-%m-%dT%H:%M:%SZ')+' Startup: '+message.to_s+"\r\n")
+    end
+  rescue StandardError
   end
 
   def self.launch(mode)
@@ -149,6 +159,7 @@ module WCFStartupUpdate
     animate(0)
     Graphics.transition(0)
     started=Time.now;launched=launch('Check');frame=0;notice=nil
+    log_issue('Could not launch version check helper') unless launched
     state=launched ? {} : {'status'=>'offline'}
     loop do
       Graphics.update;Input.update;frame+=1
@@ -170,7 +181,7 @@ module WCFStartupUpdate
               @handed_off=true
               return false
             end
-            return true if Time.now-@update_started>=CHECK_TIMEOUT
+            return true if Time.now-@update_started>=UPDATE_READY_TIMEOUT
           elsif launch('Update')
             @update_started=Time.now
           else
@@ -178,6 +189,7 @@ module WCFStartupUpdate
           end
         end
       elsif !state['status'].to_s.empty? || elapsed>=CHECK_TIMEOUT
+        log_issue('Version check timed out after '+CHECK_TIMEOUT.to_s+' seconds') if state['status'].to_s.empty? && elapsed>=CHECK_TIMEOUT
         return true if elapsed>=MIN_DISPLAY_TIME
         if frame%8==0
           title=state['status']=='up-to-date' ? 'Game đã ở phiên bản mới nhất' : 'Chưa kiểm tra được phiên bản'
@@ -187,7 +199,8 @@ module WCFStartupUpdate
         draw(sprite,'Đang kiểm tra phiên bản','Đang kết nối tới máy chủ cập nhật',frame)
       end
     end
-  rescue StandardError
+  rescue StandardError => error
+    log_issue(error.class.to_s+': '+error.message.to_s)
     true
   ensure
     dispose_visuals
