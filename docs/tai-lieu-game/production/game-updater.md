@@ -1,5 +1,7 @@
 # Bộ cập nhật game trên Windows
 
+Trạng thái ngày 15/12/2026: đã công bố [bản tester **0.1.0-test.12**](https://github.com/Vuongtiger98/WCF/releases/tag/v0.1.0-test.12) từ commit `cc7465d126ac56dd6b5ac492cb6ceb6bf9503c3b`. Bản này sửa route mì cay và tăng thời gian chờ kiểm tra bản mới khi mở game. Có 31 asset Release đã khớp SHA-256 với build cục bộ; [ghi chú phát hành](releases/0.1.0-test.12.md). Người dùng bản cũ bỏ lỡ thông báo tự động cần chạy `GameUpdate.bat` một lần để nhận phần sửa.
+
 Trạng thái ngày 14/12/2026: đã công bố [bản tester **0.1.0-test.11**](https://github.com/Vuongtiger98/WCF/releases/tag/v0.1.0-test.11) từ commit `d596e001c7a92a20be8f5278d1b11dc74bf31540`. Bản này thêm cutscene Sierra và animation chỉnh mã, chuyển quán mì sang parallax, cập nhật sprite ngủ và bản thử cơ chế nhìn lại trong mê cung. Có 31 asset Release đã khớp SHA-256 với build cục bộ; [ghi chú phát hành](releases/0.1.0-test.11.md).
 
 Trạng thái ngày 08/12/2026: đã công bố [bản tester **0.1.0-test.10**](https://github.com/Vuongtiger98/WCF/releases/tag/v0.1.0-test.10), từ commit `3b960ef77559d769da802735d8943cc3e2811dc8`. Bản này đưa web app QA V4 vào gói game và cập nhật tự động, cùng các sửa thoại, camera/pop, route và cảnh ăn mì/câu tôm. Updater test.9 đã được kiểm tra nhận bản mới qua API công khai; nâng cấp test.9 → test.10 trên bản sao giữ save, Gallery và ảnh bằng chứng.
