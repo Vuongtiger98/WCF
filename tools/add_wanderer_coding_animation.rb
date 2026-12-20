@@ -88,7 +88,7 @@ end
 tiles = Digest::SHA256.hexdigest(Marshal.dump(map.instance_variable_get(:@data)))
 
 sequence = [
-  script("map_effects.set_zoom(170,18,false); ms_pro_cam_center_at(17,12,18); ms_pro_cam_wait_for_scrolling"),
+  script("map_effects.set_zoom(240,24,false); ms_pro_cam_center_at(17,13,24); ms_pro_cam_wait_for_scrolling"),
   script("layer(38,2,['Wanderer_Coding_1',0,0,255,201,0,0,0]); refresh_layers"),
   command(230, [14])
 ]

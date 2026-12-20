@@ -4,9 +4,16 @@ module ShyQA
   CONFIG = Marshal.load(File.binread('shy-case.marshal'))
   BRANCHES = {
     'leo' => [1, 4, 25, 'Purple Garnet'],
-    'kohi' => [2, 5, 26, 'Diamond Coffee'],
+    'kohi' => [2, 3, 26, 'Diamond Coffee'],
     'shylvie' => [3, 3, 27, 'Congo Tourmaline'],
     'hakase' => [4, 2, 28, 'Rainbow Fluorite']
+  }
+  # Map064 places multiple stones on the same display event. The side from
+  # which the player interacts selects the stone; event ID alone is ambiguous.
+  STONE_GOALS = {
+    'kohi' => [[13, 13], 8],
+    'shylvie' => [[13, 11], 2],
+    'hakase' => [[13, 14], 2]
   }
   class << self
     attr_accessor :last_map, :last_recorded, :pause_id, :idle_age,
@@ -66,10 +73,12 @@ module ShyQA
     log((complete ? 'COMPLETE ' : 'BLOCKED ') + reason + ' ' + result.inspect)
     SceneManager.exit
   end
-  def self.interact(eid)
+  def self.interact(eid, goal = nil)
     e = $game_map.events[eid]
     return :unreachable unless e && e.list && e.list.size > 1
-    goals = if e.normal_priority?
+    goals = if goal
+      [goal]
+    elsif e.normal_priority?
       [[2, 0, -1], [4, 1, 0], [6, -1, 0], [8, 0, 1]].inject([]) do |a, (d, dx, dy)|
         a << [[e.x + dx, e.y + dy], d]
         a << [[e.x + dx * 2, e.y + dy * 2], d] if
@@ -135,7 +144,7 @@ module ShyQA
     when 13 then interact(98)
     when 64
       return if idle_age < 5
-      result = interact(stone)
+      result = interact(stone, STONE_GOALS[CONFIG[:branch]])
       issue('SHOP_EVENT_UNREACHABLE', :event => stone) if
         result == :unreachable && !@shop_unreachable_reported
       @shop_unreachable_reported = true if result == :unreachable

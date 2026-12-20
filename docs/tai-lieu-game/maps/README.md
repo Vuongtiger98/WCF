@@ -52,7 +52,7 @@ Số liệu dưới đây được đối chiếu trực tiếp từ `MapInfos.r
 | 61 | Phòng họp | 36×25 | 2 | Phòng dùng chung |
 | 62 | Phòng họp — Movie Night | 36×25 | 2 | Phòng dùng chung |
 | 63 | Phòng chế tạo | 34×24 | 61 | Phòng dùng chung |
-| 64 | Tiệm đá phong thủy | 18×28 | 5 | Free roam/chọn đá |
+| 64 | Tiệm đá phong thủy | 18×28 | 19 | Free roam, 26 đoạn tương tác theo vị trí đứng, chọn đá |
 | 65 | Chuẩn bị đá cũ | 21×17 | 2 | Archive |
 | 66 | Tiệc đá phong thủy | 45×43 | 1 | Cảnh trao đá |
 | 67 | Hậu truyện đá phong thủy | 45×43 | 6 | Bốn biến thể hậu truyện |
@@ -102,6 +102,7 @@ Map003 đã có nội dung phù hợp với hub Silver Wing và POV Hải Quỳ,
 - Có hai cổng sang Map014 (bếp), tại `(24,10)`, `(23,10)` và một cổng khác tại `(28,8)`. Event ở `(4,3)` chuyển sang Map019 `(20,28)` khi điều kiện tương tác đã đạt.
 - Leo (E097) và Shylvie (E098) là hai scene hội thoại POV quan trọng. Variable 2/3 vẫn đếm số lần tương tác tại map; ở lần thứ ba, E097 khởi tạo route hỏi Leo bằng Switch 72/Variable 55–56 và E098 khởi tạo route đá phong thủy bằng Switch 76/Variable 57–58.
 - Ở lần tương tác thứ ba với Shylvie, E098 mở và lưu tin nhắn riêng cùng đoạn nhận tọa độ/vòng tay trước khi chuyển sang Map064; Map064 bắt đầu từ cảnh Hải Quỳ vào tiệm và khám phá cửa hàng.
+- Map064 dùng `docs/kich ban/TƯƠNG TÁC CỬA HÀNG ĐÁ QUÝ.txt`: tọa độ trong tài liệu là vị trí Hải Quỳ **đứng**, còn event hình trống nằm ở tủ/NPC mà cô ấy quay mặt tới. Tương tác chỉ có một nội dung nhận thao tác từ mọi phía; chỉ tủ có nhiều nội dung khác nhau mới xét phía tiếp cận. Tủ giữa bên phải dùng cùng một event cho Tourmaline ở phía trên và Kim Cương ở phía dưới; bốn nhánh mua đá giữ nguyên thoại, ảnh và điểm chuyển route. Ba ô `(12,13)–(14,13)` được mở va chạm để Hải Quỳ đứng đúng vị trí writer yêu cầu.
 - Đã chuẩn hóa tên các event chức năng theo cấu trúc `SCN/PUZZLE/TRANSFER/ITEM ... [E###]`. Các event trang trí chưa đổi tên vì không có logic route.
 - Camera của Leo/Shylvie đã chuyển sang Common Event 2 (Variable 40 làm event target) và Common Event 1 (trả focus về player), thay cho các lệnh `ms_pro_cam_focus_on` rải trực tiếp trong scene.
 - Event E101 tại `(21,16)` ghi nhận lại thẻ Riu bằng `TransformMagic.unlock(:riu)` (Riu đã mở sẵn từ New Game) và dùng Self Switch A để ẩn sau khi nhặt.

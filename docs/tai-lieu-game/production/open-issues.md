@@ -2,8 +2,11 @@
 
 Tài liệu này chỉ giữ các vấn đề còn mở ở runtime hiện tại. Các câu hỏi lịch sử như “Atlantis chưa dựng”, “Map019 đã đủ 16 tổ hợp chưa” hoặc “event hỏi Leo/Shylvie là event nào” đã được giải quyết và không còn là open issue.
 
+Để duyệt các sai lệch kịch bản theo từng mục và mở vị trí bằng chứng, xem [báo cáo HTML tổng hợp](script-deviations-review-2026-12-20.html). Kết quả áp dụng quyết định ở [nhật ký thực hiện 21/12](script-deviation-implementation-2026-12-21.md).
+
 ## Lỗi đã tái hiện, chưa sửa
 
+- **GIFT-002 — nội dung mua quà ở siêu thị:** theo quyết định trong `wcf-script-deviation-decisions.json`, giữ nguyên thiết kế hiện hành. Đây không phải mục cần sửa của đợt này.
 - **MKT-001 — cửa ra phòng chế tạo Map063:** player không thể bước vào ô E002 `(4,10)` để quay về văn phòng. Cần chốt ô/hitbox có thể đi tới, sửa và chạy lại lượt vào/ra Map038 ↔ Map063. Xem [báo cáo siêu thị](market-route-test-2026-11-17.md#mkt-001--không-thể-ra-khỏi-phòng-chế-tạo-map063).
 - **MKT-002 — NPC thu ngân E005 Map019:** không thể nói chuyện từ phía trước quầy do ô ngăn cách không có Counter và các ô cạnh NPC không tiếp cận được. Cần chốt vùng tương tác, sửa và thử cả page đầu lẫn tương tác lặp. Xem [báo cáo siêu thị](market-route-test-2026-11-17.md#mkt-002--không-thể-nói-chuyện-npc-e005-ở-siêu-thị).
 
@@ -11,6 +14,8 @@ Hai lỗi này vẫn chưa được sửa trong `0.1.0-test.10`; review mì cay 
 
 ## Cần playtest thủ công
 
+- Chạy ít nhất các nhánh quà nhận lại: bộ phá khóa → Kohi (không có cuộc gọi/cảnh nhận quà), dao/chảo → Shylvie, dao/chảo → Leo, khăn len → Kohi và một nhánh nhận Gundam. Kiểm tra CG quà đóng đúng lúc, cuộc gọi Alpha hiện bằng điện thoại, không bị đen khi đóng chat.
+- Chọn quà tại tiệm đá và hai nhánh mua sách Atlantis; kiểm tra chat công bố đúng người nhận trước lúc chuyển cảnh, đọc lại trong điện thoại vẫn còn các tin cũ.
 - Chạy toàn bộ 33 đường test được định nghĩa trong `tester-web-app-content-spec.md`, ưu tiên bắt đầu từ Map069 để kiểm tra cả state route, sprite, KUL và dữ liệu điện thoại.
 - Kiểm tra timing plugin ở các chuyển cảnh KUL: màn hình phải đen trong lúc transfer nhưng luôn được reveal trước khi trả quyền điều khiển.
 - Kiểm tra camera, Pop Message và balloon ở các scene có zoom/focus; static audit không chứng minh được bố cục thực tế ở mọi độ phân giải.

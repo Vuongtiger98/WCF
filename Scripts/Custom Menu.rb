@@ -3706,7 +3706,7 @@ class Scene_SimplePhoneChat < Scene_Base
 end
 
 module PhoneGroupChatSave
-  def self.save_current_cutscene(id = nil)
+  def self.save_current_cutscene(id = nil, append = false)
     gid = group_id(id).to_sym
     chat = $game_temp.group_chat_data
     return unless chat
@@ -3752,6 +3752,12 @@ module PhoneGroupChatSave
     branch_entries.each do |entry|
       rows << transcript_message(entry)
       seen[rows.size-1] = true if chat.phone_read_entries[entry.object_id]
+    end
+    if append
+      previous = group[:messages].map { |row| $game_config.phone_message_payload(row) }
+      offset = previous.size
+      seen = seen.each_with_object({}) { |(index,value),all| all[index + offset] = value }
+      rows = previous + rows
     end
     fresh = $game_config.replace_phone_transcript(gid,rows,seen)
     WCFEventNotice.new_message if fresh && defined?(WCFEventNotice)

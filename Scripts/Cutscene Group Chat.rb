@@ -703,7 +703,7 @@ module GroupChatPreset
     chat.add_branch_text(3, :quy, "Là Shylvie", :right)
     chat.add_branch_text(3, :shylvie, "Ôi vinh dự thế!!")
     if gift == 4
-      chat.add_branch_text(3, :quy, "Phải vinh dự chứ! Tui cá chắc chưa ai tặng ông món này luôn!", :right)
+      chat.add_branch_text(3, :quy, "Phải vinh dự chứ! Tui cá chắc chưa ai tặng bà món này luôn!", :right)
       chat.add_branch_text(3, :shylvie, "Gì, nghe hoành tráng vậy? Tò mò ghê.")
     else
       chat.add_branch_text(3, :quy, "Vậy là không muốn được tặng hả?", :right)
@@ -801,6 +801,70 @@ module GroupChatPreset
     chat.add_text(:leo, "Ừ ha!")
     chat.add_text(:leo, "Triển đi!!")
     chat.add_text(:quy, "Mọi người…!!", :right)
+    GroupChat.start(chat)
+  end
+end
+
+# Conversations after buying a gift.  They are shown by the same phone scene
+# as the earlier Wanderer chat and appended to its save transcript afterwards.
+module GroupChatPreset
+  def self.gift_announcement(target, special = nil)
+    chat = Game_SimplePhoneChat.new
+    chat.title = "Wanderer Office"
+    chat.subtitle = "Báo người nhận quà"
+    setup_wanderer_members(chat)
+    chat.add_text(:quy, "Mọi người ơi, tui đã quyết định được giáng sinh này sẽ tặng quà cho ai rồi.", :right)
+    chat.add_text(:shylvie, "Ai thế? Là tôi hả?!")
+    chat.add_text(:hakase, "Ai vậy?")
+    chat.add_text(:kohi, "Ai rứa?")
+    case target.to_sym
+    when :leo
+      chat.add_text(:quy, "Là Leo!", :right)
+      chat.add_text(:leo, "Hả? Là tui á? Bà chắc chưa á?")
+      chat.add_text(:quy, "Như đinh đóng cột! Mọi người tiếp tục vòng tặng nhé! Tớ sủi đây, hihi!", :right)
+    when :kohi
+      chat.add_text(:quy, "Là Kohi!!", :right)
+      chat.add_text(:shylvie, "Ui! Hóng quá!")
+      chat.add_text(:leo, "Bà chắc sẽ tặng Kohi chưa?")
+      chat.add_text(:quy, "Như đinh đóng cột! Mọi người tiếp tục vòng tặng nhé! Tớ sủi đây, hihi!", :right)
+    when :shylvie
+      chat.add_text(:quy, "Là Shylvie", :right)
+      if special == :stone
+        chat.add_text(:shylvie, "BÀ MUA THẬT HẢ?!")
+        chat.add_text(:quy, "Chứ chả lẽ mua giả hả má", :right)
+        chat.add_text(:shylvie, "TUYỆT VỜI! Mà bà mua gì đó?")
+        chat.add_text(:quy, "Quên rồi.", :right)
+      else
+        chat.add_text(:shylvie, "Ôi vinh dự thế!!")
+        chat.add_text(:quy, "Vậy là không muốn được tặng hả?", :right)
+        chat.add_text(:shylvie, "Ừ đúng rồi đó~ Không muốn được tặng đó")
+        chat.add_text(:quy, "Thì thôi~", :right)
+      end
+      chat.add_text(:leo, "Bà chắc sẽ tặng Shylvie chưa?")
+      chat.add_text(:quy, "Chắc chắn rồi. Mọi người tiếp tục vòng tặng nhé. Tớ đi đây.", :right)
+    when :hakase
+      chat.add_text(:quy, "Là Hakase đó!", :right)
+      chat.add_text(:hakase, "Yatta!! Vui quá!! Hóng quà à nghen!!")
+      chat.add_text(:leo, "Bà chắc sẽ tặng Hakase chưa?")
+      chat.add_text(:quy, "Chắc chắn rồi!! Tớ đi đây, gặp lại mấy cậu sau!!", :right)
+    end
+    GroupChat.start(chat)
+  end
+
+  def self.alpha_urgent_call
+    chat = Game_SimplePhoneChat.new
+    chat.title = "Alpha C-61"
+    chat.subtitle = "Tin nhắn khẩn từ Silver Wing"
+    chat.add_actor(:quy, "Omega D-13", "Contact_Quy")
+    chat.add_actor(:alpha, "Alpha C-61", "Contact_AlphaC61")
+    chat.add_text(:alpha, "Omega D-13! Có chuyện lớn!!")
+    chat.add_text(:alpha, "Tui biết là bây giờ đồng chí đang trong đợt nghỉ phép nhưng chuyện này cấp bách lắm rồi!")
+    chat.add_text(:alpha, "Beta M-34 đã tìm ra được điểm vô lý trong lúc kiểm tra lại hồ sơ về lỗ hổng vực sâu 61.")
+    chat.add_text(:alpha, "Ngoại trừ tôi với Beta M-34 thì những người còn lại được điều xuống khu vực rìa lỗ hổng vực sâu 61 để điều tra dị thường. Đã hơn ba ngày rồi mà không ai gửi báo cáo lại cho chúng tôi cả.")
+    chat.add_text(:alpha, "Tôi đã cố liên lạc với họ nhưng không một ai phản hồi hết! Tất cả thiết bị của bọn họ đều bị ngừng hoạt động cùng lúc!")
+    chat.add_text(:alpha, "Chúng tôi cho rằng họ đang gặp sự cố.")
+    chat.add_text(:alpha, "Beta M-34 yêu cầu đồng chí phải quay trở về gấp để thực thi nhiệm vụ giải cứu.")
+    chat.add_text(:quy, "Đã rõ.", :right)
     GroupChat.start(chat)
   end
 end

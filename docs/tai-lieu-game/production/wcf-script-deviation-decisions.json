@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "report": "script-deviations-review-2026-12-20",
+  "exportedAt": "2026-12-20T16:45:32.227Z",
+  "decisions": {
+    "GIFT-001": {
+      "decision": "fix",
+      "note": "Đồng ý, sửa lại đúng quà tặng "
+    },
+    "GIFT-003": {
+      "decision": "fix",
+      "note": "Đồng ý, sửa lại sử dụng cutscene điện thoại, đây có vẻ là cảnh được tạo trước hệ thống script điện thoại"
+    },
+    "GIFT-004": {
+      "decision": "fix",
+      "note": "đồng ý, sửa lại"
+    },
+    "GIFT-005": {
+      "decision": "fix",
+      "note": ""
+    },
+    "GIFT-006": {
+      "decision": "fix",
+      "note": ""
+    },
+    "GIFT-007": {
+      "decision": "fix",
+      "note": ""
+    },
+    "ROUTE-001": {
+      "decision": "fix",
+      "note": ""
+    },
+    "ROUTE-002": {
+      "decision": "fix",
+      "note": ""
+    },
+    "ROUTE-003": {
+      "decision": "fix",
+      "note": ""
+    },
+    "ROUTE-004": {
+      "decision": "fix",
+      "note": ""
+    },
+    "ROUTE-005": {
+      "decision": "fix",
+      "note": ""
+    },
+    "GIFT-002": {
+      "decision": "keep",
+      "note": ""
+    },
+    "ROUTE-006": {
+      "decision": "fix",
+      "note": "không phải chủ ý mà thực sự bị thiếu"
+    }
+  }
+}

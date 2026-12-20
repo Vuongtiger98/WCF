@@ -1,0 +1,96 @@
+﻿TƯƠNG TÁC CỬA HÀNG ĐÁ QUÝ
+( 014, 007 ) Ủa Damien nè!
+Damien đang chăm chú nhìn cái món bảo vật bên trong lồng kính.
+Mình không nên làm phiền ảnh.
+( 012, 008 ) Bảo vật bên trong lồng kính là một chiếc gương cầm tay
+Có gắn viên Lapis Lazuli.
+Chiếc gương được chạm khắc tinh xảo ghê!
+( 014, 008 ) Ở đây có bảng giới thiệu.
+“ Gương của Công Nương Diorama “
+“ Chiếc gương này còn có tên gọi khác là gương Apate. “
+“ Đây là chiếc gương phép thuật có khả năng nhận biết được lời nói dối “
+Uầy! Chả lẽ Damien tính mua cái gương này về để Wanderer có thể tra khảo tội phạm sao?
+( 013, 009 ) Viên Lapis Lazuli này đẹp thiệt sự!
+Màu xanh của nó hút hồn quá đi!
+
+
+( 012, 011 ) Hình như đây là Sapphire thì phải? Màu sẫm hơn viên Sapphire mình biết.
+( 013, 011 ) Ồ, hình như đây là Tourmaline!
+Mà Tourmaline có nhiều màu vậy sao? Mình biết phải tặng cho ai rồi!
+( Theo Script – Tặng Congo Tourlamine cho CV )
+( 014, 011 ) Viên chà bá kia hình như là….Thạch anh hả?
+( 012, 013 ) Uầy!!
+Padparadscha Sapphire này!
+( 014, 013 ) Viên chà bá kia hình như là….Thạch anh hả?
+
+
+( 013, 013 ) Ồ! Kim cương! Nhiều kiểu dáng quá ta!
+Leo, Hakase với CV không hạp Kim Cương lắm nên mình sẽ tặng Kohi vậy!
+( Theo Script – Tặng hạt cà phê kim cương cho Kohi )
+( 014, 014 ) Đây chả phải là Mystic Topaz sao!!
+Đẹp quá!
+( 013, 016 ) Hình như đây là Emerald!
+Nó được đẽo đều đặn luôn! Đẹp thế!
+
+
+( 013, 014 ) Cái hộp này hay thế!
+Chạm nhẹ vào một cái là phần gỗ trở nên trong suốt!!
+Hóa ra bên trong hộp là vô vàn viên Fluorite!!
+Mm! Tặng cái này cho Hakase là hợp lý nè!
+( Theo Script – Tặng Rainbow Fluorite cho Hakase )
+
+
+( 013, 021 ) Sao hai cây trượng phép thuật này nhìn quen quen…!
+Hai đầu trượng đều được gắn đá quý.
+Trượng màu hồng thì gắn Ruby, trượng màu trắng thì gắn White Topaz.
+Ở giữa hai cây trượng đều có mấu nối…
+Vậy là có thể tách đôi được à?
+Ê, NHÌN QUEN THẬT ĐẤY!
+Trời ơi muốn mua quá đi!!!
+Không được Quỳ à, mua rồi không đủ tiền mua quà đâu!!
+Nhịn đi!!!
+Mãi trung thành với Daiban Nemchua!!
+
+
+( 012, 018 )
+???: Nguyên khối Beryl đỏ mâm xôi to đùng được đẽo thành quả lựu này á?
+Ảo thật đấy!
+( 014, 016 ) Vòng tay này được làm từ đá Spinel Tím?!
+Hả, Spinel có màu tím á? Mới biết!
+
+
+( 005, 016 ), ( 004, 015 ), ( 003, 016 ), ( 004, 017 )
+Trong tủ kính này trưng nhiều loại Garnet thế!
+Đã thế chúng còn nhiều màu nữa!!
+Nào giờ mình cứ nghĩ Garnet chỉ độc màu đỏ!
+Mình biết phải tặng cho ai rồi!
+( Theo Script – Tặng Purple Garnet cho Leo )
+
+
+( 004, 019 ) Uầy! Đây chả phải là Alexandrite sao!!
+Màu nó đỏ tía kìa!! Đỉnh thiệt!
+Mỗi chiếc lông khổng tước đều được gắn một viên Alexandrite nho nhỏ!
+( 005, 020 ) Ở đây có bảng giới thiệu.
+“ Trâm cài khổng tước “
+“ Không xác định rõ niên đại của chiếc trâm cài “
+“ Truyền thuyết lưu truyền rằng chiếc trâm cài khổng tước này sẽ ban điều ước cho người sử dụng “
+Hy vọng là nó không tước đoạt bộ phận cơ thể của người sử dụng như cái giá phải trả nha.
+( 004, 021 ) Công nhận là cái trâm cài này đẹp thật!
+Lông khổng tước được chạm khắc tỉ mỉ thiệt!
+( 003, 021 ) ???: Nhìn cái cánh này na ná cánh của Erufu.
+???: Nhưng khổng tước là con gì cơ?
+
+
+( 004, 011 ) Đá gì nhìn như Opal thế này? Màu cam đẹp quá!
+( 005, 012 ) Ở đây có bảng giới thiệu.
+“ Hộp phấn của công chúa nhỏ “
+“ Hộp phấn của công chúa nhỏ được gắn một viên Fire Opal tượng trưng cho màu mắt của cô “
+Ồ…! Là Opal rực cháy!!
+( 004, 013 ) Hộp phấn này nhìn giống vật phẩm biến hình của ma pháp thiếu nữ.
+Mình cũng muốn mua nó!
+Nhưng mà mua xong là không đủ tiền mua quà mất!!
+Nhịn! Nhịn đi Quỳ!
+
+
+( 004, 009 ), ( 005, 009 ) Nhìn cô chủ tiệm giống bạn thân mình ghê!
+( 008, 005 ), ( 009, 005 ), ( 010, 005 ) Tủ đựng các hộp trang sức.

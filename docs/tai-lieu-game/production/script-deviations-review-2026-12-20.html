@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WCF · Duyệt sai lệch kịch bản</title>
+  <style>
+    :root { color-scheme: light; font-family: system-ui, "Segoe UI", sans-serif; background: #f5f3ef; color: #272b35; }
+    * { box-sizing: border-box; }
+    body { margin: 0; line-height: 1.5; }
+    a { color: #204b85; text-underline-offset: 2px; }
+    a:hover { color: #102f58; }
+    button, select, textarea, input { font: inherit; }
+    .wrap { max-width: 1180px; margin: auto; padding: 0 22px; }
+    header { background: #172338; color: #fff; padding: 38px 0 30px; }
+    header a { color: #d7e9ff; }
+    h1 { font-size: clamp(1.8rem, 3.7vw, 2.7rem); line-height: 1.16; margin: 4px 0 13px; }
+    h2 { margin: 0 0 16px; font-size: 1.45rem; }
+    h3 { margin: 0; font-size: 1.15rem; line-height: 1.3; }
+    p { margin: 9px 0; }
+    .eyebrow { color: #aac6ea; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; font-size: .75rem; }
+    .lead { max-width: 780px; color: #dbe4f0; }
+    .stats { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+    .stat { background: #2a3b57; border: 1px solid #50617e; border-radius: 12px; padding: 9px 15px; min-width: 122px; }
+    .stat b { display: block; font-size: 1.35rem; }
+    .stat span { color: #d7e1ee; font-size: .82rem; }
+    nav { background: #fff; border-bottom: 1px solid #d9dfe5; position: sticky; top: 0; z-index: 10; }
+    nav .wrap { display: flex; flex-wrap: wrap; gap: 18px; padding-top: 12px; padding-bottom: 12px; }
+    nav a { font-weight: 650; text-decoration: none; font-size: .91rem; }
+    main { padding-top: 28px; padding-bottom: 48px; }
+    .panel { background: #fff; border: 1px solid #dce1e6; border-radius: 16px; padding: 20px; margin-bottom: 22px; box-shadow: 0 3px 12px #1b2b4510; }
+    .notice { border-left: 5px solid #b87732; background: #fff9ed; }
+    .muted { color: #586270; }
+    .small { font-size: .86rem; }
+    .tools { display: flex; flex-wrap: wrap; align-items: end; gap: 12px; }
+    .tools label { display: grid; gap: 4px; font-size: .84rem; font-weight: 650; }
+    .tools input, .tools select, .review select, .review textarea { border: 1px solid #bfc9d4; border-radius: 8px; background: #fff; color: #222b37; padding: 8px 10px; }
+    .tools input { min-width: 240px; }
+    button { background: #204b85; border: 1px solid #204b85; color: #fff; border-radius: 8px; padding: 9px 13px; font-weight: 700; cursor: pointer; }
+    button:hover { background: #143861; }
+    .section-title { margin: 30px 0 12px; display: flex; align-items: baseline; gap: 10px; }
+    .section-title span { color: #657181; font-size: .9rem; }
+    .cards { display: grid; gap: 16px; }
+    .card { background: #fff; border: 1px solid #dce1e6; border-radius: 15px; padding: 21px; box-shadow: 0 3px 12px #1b2b4510; scroll-margin-top: 80px; }
+    .card[hidden] { display: none; }
+    .card-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 14px; }
+    .id { font-size: .76rem; font-weight: 800; letter-spacing: .07em; color: #45617e; margin-bottom: 4px; }
+    .badge { white-space: nowrap; font-size: .74rem; font-weight: 750; border-radius: 100px; padding: 5px 10px; }
+    .badge.high { background: #fee9e5; color: #a02f23; }
+    .badge.medium { background: #e8f0fa; color: #24548a; }
+    .badge.review { background: #fff0d3; color: #8a5a13; }
+    .finding { margin: 13px 0; }
+    .evidence { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 10px; margin: 15px 0; }
+    .ev { background: #f3f6f9; border: 1px solid #e0e6ec; border-radius: 9px; padding: 11px 12px; min-width: 0; }
+    .ev strong { display: block; font-size: .76rem; letter-spacing: .04em; text-transform: uppercase; color: #4b5e73; margin-bottom: 5px; }
+    .ev code, .path { overflow-wrap: anywhere; }
+    code { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: .86em; background: #e9eef4; border-radius: 3px; padding: 1px 3px; }
+    blockquote { margin: 12px 0; border-left: 3px solid #9eb5d1; padding: 3px 0 3px 13px; color: #485564; }
+    .review { border-top: 1px solid #e1e6eb; margin-top: 15px; padding-top: 14px; display: grid; grid-template-columns: minmax(190px, 240px) 1fr; gap: 12px; }
+    .review label { display: grid; gap: 4px; font-size: .82rem; font-weight: 700; }
+    .review textarea { resize: vertical; min-height: 43px; }
+    .table-scroll { overflow-x: auto; }
+    table { border-collapse: collapse; width: 100%; font-size: .89rem; }
+    th, td { border-bottom: 1px solid #dce3eb; padding: 8px 9px; text-align: left; vertical-align: top; }
+    th { background: #eef3f8; }
+    ul { margin: 8px 0 0; padding-left: 21px; }
+    .links { display: flex; flex-wrap: wrap; gap: 9px 16px; margin-top: 8px; }
+    .links a { font-size: .85rem; }
+    .no-results { display: none; text-align: center; padding: 24px; color: #647082; }
+    footer { border-top: 1px solid #d4dbe2; color: #627081; padding: 20px 0 30px; font-size: .84rem; }
+    @media (max-width: 760px) { .evidence { grid-template-columns: 1fr; } .review { grid-template-columns: 1fr; } nav { position: static; } }
+    @media print { nav, .tools, .review, .no-print { display: none !important; } body { background: #fff; } .card, .panel { box-shadow: none; break-inside: avoid; } header { background: #fff; color: #222; padding: 10px 0; } header .lead, .eyebrow { color: #444; } .stat { color: #222; background: #fff; border-color: #999; } .stat span { color: #444; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="eyebrow">Wonder Christmas Fiesta · đối chiếu với DOCX gốc</div>
+      <h1>Báo cáo sai lệch kịch bản<br>để duyệt</h1>
+      <p class="lead">Gộp báo cáo quà siêu thị ngày 17/12 và các route còn lại ngày 18/12/2026. Đây là bản đối chiếu trước khi sửa; quyết định đã được triển khai ngày 21/12/2026.</p>
+      <div class="stats"><div class="stat"><b>13</b><span>mục sai lệch</span></div><div class="stat"><b>11</b><span>đã xác nhận</span></div><div class="stat"><b>2</b><span>cần chốt nội dung</span></div><div class="stat"><b>34</b><span>đường QA khác nhau*</span></div></div>
+    </div>
+  </header>
+  <nav><div class="wrap"><a href="#confirmed">Sai lệch đã xác nhận</a><a href="#needs-review">Cần writer duyệt</a><a href="#source-notes">Lưu ý về nguồn</a><a href="#method">Phạm vi kiểm tra</a></div></nav>
+  <main class="wrap">
+    <section class="panel notice"><strong>Đã thực hiện:</strong> 12 mục được duyệt sửa đã cập nhật trong game; GIFT-002 được giữ nguyên. Xem <a href="script-deviation-implementation-2026-12-21.md">nhật ký thực hiện</a> để tra vị trí hiện tại. Các vị trí command trong thẻ bên dưới là trạng thái trước khi sửa.</section>
+    <section class="panel notice" aria-label="Hướng dẫn duyệt">
+      <strong>Cách duyệt:</strong> chọn quyết định và ghi chú ngay trên từng mục, rồi bấm <b>Xuất quyết định JSON</b>. Trang tự lưu trên trình duyệt nếu trình duyệt cho phép; file JSON giúp mang quyết định sang máy khác hoặc gửi lại để triển khai. Chưa có lựa chọn nào được hiểu là phê duyệt mặc định.
+      <p class="small muted">* 20 lượt quà siêu thị và 22 lượt route còn lại; 8 lượt máy pha cà phê được tính trong cả hai báo cáo, nên có 34 lượt QA khác nhau. Đường phòng kho chỉ tới điểm bàn giao cho chase; lượt sau chase bắt đầu từ checkpoint riêng.</p>
+    </section>
+    <section class="panel tools" aria-label="Bộ lọc và xuất quyết định">
+      <label>Tìm ID, route, map hoặc từ khóa<input id="search" type="search" placeholder="Ví dụ: Shylvie, Map038, chat"></label>
+      <label>Nhóm<select id="group"><option value="all">Tất cả</option><option value="gift">Quà siêu thị</option><option value="route">Route khác</option></select></label>
+      <label>Trạng thái<select id="kind"><option value="all">Tất cả</option><option value="confirmed">Đã xác nhận</option><option value="review">Cần duyệt</option></select></label>
+      <button id="export" type="button">Xuất quyết định JSON</button>
+      <span id="visible-count" class="small muted" aria-live="polite"></span>
+    </section>
+
+    <section id="confirmed">
+      <div class="section-title"><h2>Sai lệch đã xác nhận</h2><span>Vị trí cụ thể để mở DOCX và event</span></div>
+      <div class="cards">
+        <article class="card" id="GIFT-001" data-group="gift" data-kind="confirmed">
+          <div class="card-head"><div><div class="id">GIFT-001 · QUÀ SIÊU THỊ</div><h3>14/16 tổ hợp phát sai cảnh Hải Quỳ nhận quà</h3></div><span class="badge high">Ưu tiên cao</span></div>
+          <p class="finding">Cảnh đoán máy ép cam MK25 phát trong mọi lượt. Theo DOCX, cảnh đó chỉ đúng khi quà của Hải Quỳ tặng <b>Kohi</b> là khăn len hoặc máy pha cà phê.</p>
+          <div class="evidence"><div class="ev"><strong>DOCX nguồn</strong><a href="../../kich%20ban/Route%20Bophakhoa.docx">Route Bophakhoa.docx</a> đoạn 674–725; <a href="../../kich%20ban/Route%20Khanlen.docx">Route Khanlen.docx</a> cảnh 11; <a href="../../kich%20ban/Route%20Mayphacaphe.docx">Route Mayphacaphe.docx</a> đoạn 769–837.</div><div class="ev"><strong>RPG Maker</strong>Map038 → Event 7 → từ command 3373; câu “máy ép nước cam MK25” ở command 3396.</div><div class="ev"><strong>QA đối chứng</strong><a href="../../../Save/LockQA_20261217/t1/native.log">Bộ phá khóa → Leo</a>; <a href="../../../Save/RemainingScriptQA_20261218/coffee_normal_t2/native.log">Máy pha → Kohi (đúng)</a>; xem thư mục `Save/GiftQA_20261217/` cho dao/chảo, khăn len.</div></div>
+          <details><summary>Quà đúng theo từng tổ hợp</summary><div class="table-scroll"><table><thead><tr><th>Hải Quỳ tặng</th><th>Leo</th><th>Kohi</th><th>Shylvie</th><th>Hakase</th></tr></thead><tbody><tr><td>Bộ phá khóa</td><td>Váy tầng bạc hà</td><td>Không có cảnh 11</td><td>Gậy phép</td><td>Knuckles</td></tr><tr><td>Dao/chảo</td><td>Bánh phô mai cam</td><td>Tails</td><td>Gậy phép</td><td>Knuckles 1:1</td></tr><tr><td>Khăn len</td><td>Gundam RG 78-EX</td><td>Máy ép cam ✓</td><td>Knuckles 1:1</td><td>Váy tầng bạc hà</td></tr><tr><td>Máy pha cà phê</td><td>Gundam RG 78-EX</td><td>Máy ép cam ✓</td><td>Knuckles 1:1</td><td>Váy tầng bạc hà</td></tr></tbody></table></div></details>
+          <details><summary>Graphic đã nhận diện cho quà Hải Quỳ nhận lại</summary><div class="table-scroll"><table><thead><tr><th>Món trong kịch bản</th><th>Ảnh trong game</th><th>Gallery ID</th><th>Lưu ý khi duyệt</th></tr></thead><tbody><tr><td>Váy tầng bạc hà</td><td><a href="../../../Graphics/Pictures/VayQuy.png">VayQuy.png</a></td><td>81</td><td>Ảnh váy xanh bạc hà, nơ vàng; khác <code>VayCV.png</code> là váy tặng Shylvie.</td></tr><tr><td>Bánh phô mai cam</td><td><a href="../../../Graphics/Pictures/Banhkemcam.png">Banhkemcam.png</a></td><td>44</td><td>Ảnh bánh kem có họa tiết lát cam.</td></tr><tr><td>Thú bông Tails</td><td><a href="../../../Graphics/Pictures/Tailsdoll.png">Tailsdoll.png</a></td><td>78</td><td>Ảnh búp bê Tails.</td></tr><tr><td>Gậy phép</td><td><a href="../../../Graphics/Pictures/Gayphepthuat.png">Gayphepthuat.png</a></td><td>58</td><td>Gậy có cánh và ngọc đỏ.</td></tr><tr><td>Knuckles bông</td><td><a href="../../../Graphics/Pictures/Knucklesplushie.png">Knucklesplushie.png</a></td><td>68</td><td>Ảnh hiện trông như đầu Knuckles; cần xem liệu có đủ để thể hiện thú bông toàn thân 1:1.</td></tr><tr><td>Hộp mô hình Gundam</td><td><a href="../../../Graphics/Pictures/Nhua.png">Nhua.png</a></td><td>73</td><td>Ảnh hộp mô hình; danh mục cố ý ghi chung “Nhựa” vì các nhánh còn nhắc Armored Core. Chưa xác minh đúng mẫu RG 78-EX trên ảnh.</td></tr><tr><td>Máy ép cam MK25</td><td><a href="../../../Graphics/Pictures/Mayepcam.png">Mayepcam.png</a></td><td>70</td><td>Ảnh gói quà; Map038 E007 hiện đang gọi <code>WCFGalleryScene.show(70)</code> cho mọi nhánh.</td></tr></tbody></table></div><p class="small muted">Nguồn mapping: <code>Scripts/Custom Menu.rb</code> phần <code>GALLERY_PICTURE_FILES</code> và <a href="item-library-descriptions-draft-2026-11-17.md">mô tả Thư viện vật phẩm đã duyệt</a>. Tên file được kiểm tra trực tiếp; các lưu ý hình dáng dựa trên ảnh hiện có.</p></details>
+          <div class="review"></div>
+        </article>
+
+        <article class="card" id="GIFT-003" data-group="gift" data-kind="confirmed">
+          <div class="card-head"><div><div class="id">GIFT-003 · QUÀ SIÊU THỊ</div><h3>Alpha C-61 nói bằng face của Hải Quỳ</h3></div><span class="badge high">Sửa chung</span></div>
+          <p class="finding">Các câu Alpha trong cuộc gọi hiện bằng face <code>HaiQuy_Giangsinh_Emote</code> và cửa sổ thoại thường. Nội dung nguồn là cuộc gọi/CG điện thoại của Alpha; giao diện trình bày nên theo hệ thống điện thoại cutscene hiện hành.</p>
+          <div class="evidence"><div class="ev"><strong>DOCX nguồn</strong><a href="../../kich%20ban/Route%20Bophakhoa.docx">Bộ phá khóa</a> đoạn 661–662; <a href="../../kich%20ban/Route%20DaovaChao.docx">dao/chảo</a> 694–695; <a href="../../kich%20ban/Route%20Khanlen.docx">khăn len</a> 644–645; <a href="../../kich%20ban/Route%20Mayphacaphe.docx">máy pha</a> 754–755. Tìm chỉ dẫn “CG điện thoại Hải Quỳ, hộp thoại của Alpha C-61”.</div><div class="ev"><strong>RPG Maker</strong>Map038 → Event 7 → command 3319 trở đi; tìm câu “Omega D-13! Có chuyện lớn!!” và face gắn câu.</div><div class="ev"><strong>QA đối chứng</strong><a href="../../../Save/LockQA_20261217/t1/native.log">Lockpick → Leo</a>; lưu ý nhánh Lockpick → Kohi còn sai timeline ở GIFT-004.</div></div>
+          <div class="review"></div>
+        </article>
+
+        <article class="card" id="GIFT-004" data-group="gift" data-kind="confirmed">
+          <div class="card-head"><div><div class="id">GIFT-004 · BỘ PHÁ KHÓA → KOHI</div><h3>Phát ba cảnh mà nhánh Kohi không có</h3></div><span class="badge high">Ưu tiên cao</span></div>
+          <p class="finding">Runtime phát cuộc gọi Alpha, cảnh máy ép cam và chia tay ngay sau tiệc; DOCX ghi không có các cảnh 10, 11, 12 cho nhánh này. Hậu truyện Kohi nói Silver Wing gọi Hải Quỳ về sau khi đi tìm quà bù, nên cuộc gọi sớm làm sai trình tự.</p>
+          <div class="evidence"><div class="ev"><strong>DOCX nguồn</strong><a href="../../kich%20ban/Route%20Bophakhoa.docx">Route Bophakhoa.docx</a> đoạn 959 (cảnh 10), 979 (cảnh 11), 1034 (cảnh 12); đối chiếu hậu truyện Kohi.</div><div class="ev"><strong>RPG Maker</strong>Map038 → Event 7 → cuộc gọi từ command 3319; quà nhận lại từ 3373; phần chia tay kế tiếp.</div><div class="ev"><strong>QA đối chứng</strong><a href="../../../Save/LockQA_20261217/t2/native.log">Bộ phá khóa → Kohi</a>. <a href="lockpick-route-review-2026-12-17.md">Review chi tiết</a>.</div></div>
+          <div class="review"></div>
+        </article>
+
+        <article class="card" id="GIFT-005" data-group="gift" data-kind="confirmed">
+          <div class="card-head"><div><div class="id">GIFT-005 · DAO/CHẢO → SHYLVIE</div><h3>Thiếu đoạn Shylvie mở quà</h3></div><span class="badge high">Ưu tiên cao</span></div>
+          <p class="finding">Shylvie không nói ra món quà là dao/chảo hay vì sao cô vui mừng. Cảnh nhảy thẳng sang các câu phản ứng và câu hỏi về “tương lai”, khiến đoạn hội thoại đứt mạch.</p>
+          <div class="evidence"><div class="ev"><strong>DOCX nguồn</strong><a href="../../kich%20ban/Route%20DaovaChao.docx">Route DaovaChao.docx</a> đoạn 859–881: mở quà, nhận ra món, khoe Leo.</div><div class="ev"><strong>RPG Maker</strong>Map038 → Event 7 → nhánh dao/chảo tặng Shylvie, sau command 1492; tìm “Ố, là gì thế?” rồi “Hả? Nhìn trước gì cơ?”.</div><div class="ev"><strong>QA đối chứng</strong><a href="../../../Save/GiftQA_20261217/g2_t3/native.log">Dao/chảo → Shylvie</a>.</div></div>
+          <div class="review"></div>
+        </article>
+
+        <article class="card" id="GIFT-006" data-group="gift" data-kind="confirmed">
+          <div class="card-head"><div><div class="id">GIFT-006 · DAO/CHẢO → LEO</div><h3>Thiếu câu giải thích “thảm họa”</h3></div><span class="badge medium">Mức vừa</span></div>
+          <p class="finding">Kohi hỏi mọi người đang nhìn gì, nhưng game bỏ câu Shylvie đáp về việc “ngăn chặn thảm họa”; ngay sau đó Hakase lại hỏi “thảm họa nào?”.</p>
+          <div class="evidence"><div class="ev"><strong>DOCX nguồn</strong><a href="../../kich%20ban/Route%20DaovaChao.docx">Route DaovaChao.docx</a> đoạn 727: “Họ đã ngăn chặn được thảm họa…tạm thời.”</div><div class="ev"><strong>RPG Maker</strong>Map038 → Event 7 → nhánh Leo, khoảng command 1101–1103; kiểm tra khoảng giữa câu Kohi và Hakase.</div><div class="ev"><strong>QA đối chứng</strong><a href="../../../Save/GiftQA_20261217/g2_t1/native.log">Dao/chảo → Leo</a>.</div></div>
+          <div class="review"></div>
+        </article>
+
+        <article class="card" id="GIFT-007" data-group="gift" data-kind="confirmed">
+          <div class="card-head"><div><div class="id">GIFT-007 · BỘ PHÁ KHÓA → SHYLVIE</div><h3>Thiếu hai câu suy nghĩ khi chuẩn bị quà</h3></div><span class="badge medium">Mức vừa</span></div>
+          <p class="finding">Sau “Shylvie có cần nó không?”, game chuyển thẳng tới “Biểu cảm Shylvie khi ấy sẽ ra sao?”, bỏ hai câu băn khoăn về cảm nhận của Shylvie.</p>
+          <div class="evidence"><div class="ev"><strong>DOCX nguồn</strong><a href="../../kich%20ban/Route%20Bophakhoa.docx">Route Bophakhoa.docx</a> đoạn 564–565.</div><div class="ev"><strong>RPG Maker</strong>Map037 → Event 1 → variant chuẩn bị bộ phá khóa tặng Shylvie.</div><div class="ev"><strong>QA đối chứng</strong><a href="../../../Save/LockQA_20261217/t3/native.log">Bộ phá khóa → Shylvie</a>. <a href="lockpick-route-review-2026-12-17.md">Review chi tiết</a>.</div></div>
+          <div class="review"></div>
+        </article>
+
+        <article class="card" id="ROUTE-001" data-group="route" data-kind="confirmed">
+          <div class="card-head"><div><div class="id">ROUTE-001 · LEO GIỚI THIỆU CỬA HÀNG</div><h3>Chat công bố quà không lưu trong điện thoại</h3></div><span class="badge medium">Mức vừa</span></div>
+          <p class="finding">Ba nhánh đều phát nội dung bằng <code>Show Text</code> có tên nhân vật ở đầu câu. Trạng thái <code>phone_group_chats</code> cuối lượt chỉ giữ sáu tin mời và chọn cửa hàng, không có chat công bố quà để đọc lại.</p>
+          <div class="evidence"><div class="ev"><strong>DOCX nguồn</strong><a href="../../kich%20ban/NhantinLeo.docx">NhantinLeo.docx</a> đoạn 326–385: phần chat nhóm sau mua quà.</div><div class="ev"><strong>RPG Maker</strong>Map057 E002 (ma pháp), Map058 E002 (cà phê), Map059 E001 (vũ khí); tìm đoạn Shylvie hỏi “Ai thế?”.</div><div class="ev"><strong>QA đối chứng</strong><a href="../../../Save/RemainingScriptQA_20261218/leo_magic/native.log">Leo → ma pháp</a>, <a href="../../../Save/RemainingScriptQA_20261218/leo_cafe/native.log">cà phê</a>, <a href="../../../Save/RemainingScriptQA_20261218/leo_weapon/native.log">vũ khí</a>; trạng thái điện thoại trong `completion.marshal` cùng thư mục.</div></div>
+          <div class="review"></div>
+        </article>
+
+        <article class="card" id="ROUTE-002" data-group="route" data-kind="confirmed">
+          <div class="card-head"><div><div class="id">ROUTE-002 · BỐN VIÊN ĐÁ SHYLVIE</div><h3>Chat công bố quà không chạy sau khi mua đá</h3></div><span class="badge high">Ưu tiên cao</span></div>
+          <p class="finding">Bốn đường mua đúng viên đá rồi chuyển thẳng Map037. Không có chat nhóm trong event mua, log thoại hoặc trạng thái điện thoại cuối đường; chỉ còn bốn tin mời ban đầu của Shylvie.</p>
+          <div class="evidence"><div class="ev"><strong>DOCX nguồn</strong><a href="../../kich%20ban/NhantinShylvie.docx">NhantinShylvie.docx</a> đoạn 244–321: bốn biến thể chat theo người nhận.</div><div class="ev"><strong>RPG Maker</strong>Map064 → các event mua đá E002/E003/E004 → transfer Map037. Kiểm tra sau chọn Purple Garnet, kim cương, Congo Tourmaline, Rainbow Fluorite.</div><div class="ev"><strong>QA đối chứng</strong><a href="../../../Save/RemainingScriptQA_20261218/rock_leo/native.log">Leo</a>, <a href="../../../Save/RemainingScriptQA_20261218/rock_kohi_v2/native.log">Kohi</a>, <a href="../../../Save/RemainingScriptQA_20261218/rock_shylvie_v2/native.log">Shylvie</a>, <a href="../../../Save/RemainingScriptQA_20261218/rock_hakase_v2/native.log">Hakase</a>.</div></div>
+          <div class="review"></div>
+        </article>
+
+        <article class="card" id="ROUTE-003" data-group="route" data-kind="confirmed">
+          <div class="card-head"><div><div class="id">ROUTE-003 · SÁCH ATLANTIS</div><h3>Thiếu chat trước câu kể “Đọc tin nhắn xong”</h3></div><span class="badge high">Ưu tiên cao</span></div>
+          <p class="finding">Hai route mua sách không thêm chat nhóm báo người nhận. Map023 vẫn kể “Đọc tin nhắn xong mắt tôi nổ đom đóm”, khiến câu này tham chiếu tin người chơi chưa xem.</p>
+          <div class="evidence"><div class="ev"><strong>DOCX nguồn</strong><a href="../../kich%20ban/Xu%E1%BB%91ng%20Atlantis%20Mua%20S%C3%A1ch%20Ph%C3%A9p.docx">Xuống Atlantis Mua Sách Phép.docx</a> đoạn 349–379.</div><div class="ev"><strong>RPG Maker</strong>Map023 → Event 3 → đoạn sau chọn sách dịch chuyển hoặc sách Ma Vương; tìm câu “Đọc tin nhắn xong”.</div><div class="ev"><strong>QA đối chứng</strong><a href="../../../Save/RemainingScriptQA_20261218/book_teleport/native.log">Sách dịch chuyển</a>, <a href="../../../Save/RemainingScriptQA_20261218/book_demon/native.log">Sách Ma Vương</a>; trạng thái điện thoại trong `completion.marshal`.</div></div>
+          <div class="review"></div>
+        </article>
+
+        <article class="card" id="ROUTE-004" data-group="route" data-kind="confirmed">
+          <div class="card-head"><div><div class="id">ROUTE-004 · SÁCH MA VƯƠNG → HAKASE</div><h3>Thiếu lời chào, xin mở và câu hỏi về sách</h3></div><span class="badge medium">Mức vừa</span></div>
+          <p class="finding">Hakase mở gói rồi Hải Quỳ đáp “Đây là…sách Ma Vương Cổ Đại...”, nhưng không có các câu dẫn và câu hỏi “Cái này là gì vậy Hải Quỳ?” như nguồn.</p>
+          <div class="evidence"><div class="ev"><strong>DOCX nguồn</strong><a href="../../kich%20ban/Xu%E1%BB%91ng%20Atlantis%20Mua%20S%C3%A1ch%20Ph%C3%A9p.docx">Xuống Atlantis Mua Sách Phép.docx</a> đoạn 512–521.</div><div class="ev"><strong>RPG Maker</strong>Map038 → Event 120 → đầu cảnh trao sách, khoảng command 8, 12, 20.</div><div class="ev"><strong>QA đối chứng</strong><a href="../../../Save/RemainingScriptQA_20261218/book_demon/native.log">Sách Ma Vương → Hakase</a>.</div></div>
+          <div class="review"></div>
+        </article>
+
+        <article class="card" id="ROUTE-005" data-group="route" data-kind="confirmed">
+          <div class="card-head"><div><div class="id">ROUTE-005 · RAINBOW FLUORITE → HAKASE</div><h3>Hậu truyện mở bằng câu trả lời thiếu câu hỏi</h3></div><span class="badge medium">Mức vừa</span></div>
+          <p class="finding">Hải Quỳ nói “Đá phong thủy đó Hakase! Đây là Rainbow Fluorite...” nhưng nguồn để Hakase hỏi “Cái này là gì vậy Hải Quỳ?” trước đó.</p>
+          <div class="evidence"><div class="ev"><strong>DOCX nguồn</strong><a href="../../kich%20ban/NhantinShylvie.docx">NhantinShylvie.docx</a> đoạn 529–551.</div><div class="ev"><strong>RPG Maker</strong>Map066 → Event 1 → khoảng command 184, đầu đoạn Hải Quỳ giới thiệu viên đá.</div><div class="ev"><strong>QA đối chứng</strong><a href="../../../Save/RemainingScriptQA_20261218/rock_hakase_v2/native.log">Rainbow Fluorite → Hakase</a>.</div></div>
+          <div class="review"></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="needs-review">
+      <div class="section-title"><h2>Cần writer hoặc thiết kế chốt</h2><span>Chưa tự khôi phục lời DOCX</span></div>
+      <div class="cards">
+        <article class="card" id="GIFT-002" data-group="gift" data-kind="review">
+          <div class="card-head"><div><div class="id">GIFT-002 · CẢNH MUA QUÀ SIÊU THỊ</div><h3>Nội dung riêng ở kệ hàng chưa thấy trên đường mua chính</h3></div><span class="badge review">Cần chốt cách thể hiện</span></div>
+          <p class="finding">Đường chạy chỉ có xem giá, thu ngân và tính tiền. DOCX có cảnh Hải Quỳ/Bully Quỳ đi tới kệ, lấy món và chọn giấy gói theo người nhận. Có thể phần này thuộc tương tác tự do chưa được QA đi qua; cần chốt có đưa lên luồng chính hay giữ ở free roam.</p>
+          <div class="evidence"><div class="ev"><strong>DOCX nguồn</strong><a href="../../kich%20ban/Route%20Bophakhoa.docx">Route Bophakhoa.docx</a> cảnh 5, đoạn 443–517; cùng cảnh 5 trong <a href="../../kich%20ban/Route%20DaovaChao.docx">dao/chảo</a> và <a href="../../kich%20ban/Route%20Khanlen.docx">khăn len</a>.</div><div class="ev"><strong>RPG Maker</strong>Map019 → Event 34/35/36; riêng bộ phá khóa xem E036. Kiểm tra cả event kệ hàng tùy chọn trước khi kết luận thiếu.</div><div class="ev"><strong>QA đối chứng</strong><a href="../../../Save/LockQA_20261217/t1/native.log">Bộ phá khóa → Leo</a>; <a href="../../../Save/GiftQA_20261217/g2_t1/native.log">Dao/chảo → Leo</a>. <a href="lockpick-route-review-2026-12-17.md">Review chi tiết</a>.</div></div>
+          <div class="review"></div>
+        </article>
+
+        <article class="card" id="ROUTE-006" data-group="route" data-kind="review">
+          <div class="card-head"><div><div class="id">ROUTE-006 · ENDING HINT</div><h3>Bốn hint rút gọn hoặc đổi lời so với DOCX</h3></div><span class="badge review">Cần writer duyệt</span></div>
+          <p class="finding">Hint vẫn đúng ID và route. Khác biệt có thể là biên tập có chủ ý; duyệt từng hint trước khi quyết định khôi phục câu.</p>
+          <div class="evidence"><div class="ev"><strong>DOCX nguồn</strong><a href="../../kich%20ban/AFTER%20ENDING%20HINT.docx">AFTER ENDING HINT.docx</a> đoạn 144–147, 152–154, 164–165, 210–214.</div><div class="ev"><strong>RPG Maker</strong>Map036 → Event 1 <code>SYS-AFTER-ENDING-HINT-ROUTER</code> → các page điều kiện Variable 41 (<code>ENDING_HINT_ID</code>) = 25, 26, 28, 18.</div><div class="ev"><strong>QA đối chứng</strong><a href="../../../Save/RemainingScriptQA_20261218/rock_leo/native.log">Hint 25</a>, <a href="../../../Save/RemainingScriptQA_20261218/rock_kohi_v2/native.log">26</a>, <a href="../../../Save/RemainingScriptQA_20261218/rock_hakase_v2/native.log">28</a>, <a href="../../../Save/RemainingScriptQA_20261218/noodle_trust/native.log">18</a>.</div></div>
+          <div class="table-scroll"><table><thead><tr><th>Hint</th><th>Vị trí DOCX</th><th>Điểm khác</th></tr></thead><tbody><tr><td>25 · Purple Garnet</td><td>144–147</td><td>Không còn câu “Nếu mà ngươi muốn tặng thì cứ tặng đi, ta không cản đâu”.</td></tr><tr><td>26 · Kim cương Kohi</td><td>152–154</td><td>Rút lý do đá không hợp Kohi và câu “chứ tặng cái này tổn thọ”.</td></tr><tr><td>28 · Rainbow Fluorite</td><td>164–165</td><td>Bỏ lời dẫn về ý định tặng Hakase một sách phép khác.</td></tr><tr><td>18 · Mì cay</td><td>210–214</td><td>Đoạn nói về Bad/Best Ending và chơi lại được thay bằng lời ngắn hơn.</td></tr></tbody></table></div>
+          <div class="review"></div>
+        </article>
+      </div>
+    </section>
+
+    <p id="no-results" class="no-results">Không có mục nào khớp bộ lọc.</p>
+
+    <section id="source-notes" class="panel">
+      <h2>Lưu ý trước khi duyệt lời thoại</h2>
+      <ul>
+        <li><b>Xưng hô Shylvie:</b> theo <code>D:\Downloads\result.json</code> xuất ngày 07/12, các trang Map013 E098 được writer đánh dấu đạt: Shylvie xưng “tôi”, gọi Hải Quỳ “bà” hoặc “Quỳ”. Giữ cách gọi trung tính như “bạn”/tên riêng. Chỉ đổi “ông” thành “bà” nếu câu đó thật sự đang gọi Shylvie; không thay mọi “ông”.</li>
+        <li><a href="../../kich%20ban/Route%20Bophakhoa.docx">Route Bophakhoa.docx</a> đoạn 422 gọi nhầm món là khăn len; đoạn 473 trong nhánh Kohi nhắc Leo. Không bê nguyên lỗi nguồn vào game.</li>
+        <li><a href="../../kich%20ban/Route%20Khanlen.docx">Route Khanlen.docx</a> đoạn 597 ở nhánh Hakase vẫn nói khăn đỏ/Leo, trong khi các đoạn còn lại và runtime dùng khăn tím xám/kẹp chìa khóa cho Hakase.</li>
+        <li><a href="../../kich%20ban/Mua%20Mi%20Cay%20Cho%20Leo.docx">Mua Mi Cay Cho Leo.docx</a> còn flow cũ. Hai nhánh runtime theo chỉ dẫn mới hơn đã duyệt; không tính mọi câu khác DOCX là lỗi game. Map064 cửa hàng đá cũng đã đổi từ cutscene sang tương tác tự do theo yêu cầu mới.</li>
+      </ul>
+    </section>
+    <section id="method" class="panel">
+      <h2>Phạm vi và tài liệu gốc</h2>
+      <p>Đối chiếu các DOCX trong <code>docs/kich ban</code> với event, thoại, trạng thái điện thoại của bản sao QA. Tài liệu compact/merge do AI tạo không được dùng làm chuẩn kết luận. Log thoại không chứng minh được timing, camera, KUL, âm thanh hoặc mọi tương tác free roam.</p>
+      <div class="links"><a href="gift-route-script-deviations-2026-12-17.md">Báo cáo quà siêu thị</a><a href="lockpick-route-review-2026-12-17.md">Review bộ phá khóa</a><a href="remaining-route-script-deviations-2026-12-18.md">Báo cáo route còn lại</a><a href="open-issues.md">Open issues</a></div>
+      <p class="small muted">Mốc rà soát: 17–18/12/2026. Báo cáo này gộp và dẫn lại bằng chứng từ các báo cáo đó; chưa phải một lượt playtest mới. Các file DOCX mở bằng liên kết cục bộ; số đoạn là chỉ số paragraph trong dữ liệu DOCX (bắt đầu từ 0), không phải số trang in. Có thể dùng cụm chữ được nêu trong mỗi mục để tìm nhanh bằng Ctrl+F.</p>
+    </section>
+  </main>
+  <footer><div class="wrap">Wonder Christmas Fiesta · Báo cáo duyệt nội bộ · 20/12/2026</div></footer>
+  <script>
+    (() => {
+      const storageKey = 'wcf-script-deviation-review-2026-12-20-v1';
+      const cards = [...document.querySelectorAll('.card[data-group]')];
+      const search = document.getElementById('search');
+      const group = document.getElementById('group');
+      const kind = document.getElementById('kind');
+      const visibleCount = document.getElementById('visible-count');
+      const empty = document.getElementById('no-results');
+      let saved = {};
+      try { saved = JSON.parse(localStorage.getItem(storageKey) || '{}'); } catch (_) { saved = {}; }
+      function persist() {
+        try { localStorage.setItem(storageKey, JSON.stringify(saved)); } catch (_) { /* JSON export is always available. */ }
+      }
+      for (const card of cards) {
+        const review = card.querySelector('.review');
+        review.innerHTML = '<label>Quyết định<select class="decision"><option value="">Chưa duyệt</option><option value="fix">Đồng ý sửa</option><option value="keep">Giữ hiện tại</option><option value="clarify">Cần làm rõ</option></select></label><label>Ghi chú<textarea class="note" placeholder="Ví dụ: giữ lời mới; chỉ sửa face; cần writer viết lại…"></textarea></label>';
+        const decision = review.querySelector('.decision');
+        const note = review.querySelector('.note');
+        decision.value = saved[card.id]?.decision || '';
+        note.value = saved[card.id]?.note || '';
+        const update = () => { saved[card.id] = {decision: decision.value, note: note.value}; persist(); };
+        decision.addEventListener('change', update);
+        note.addEventListener('input', update);
+      }
+      function filter() {
+        const q = search.value.trim().toLocaleLowerCase('vi');
+        let count = 0;
+        for (const card of cards) {
+          const show = (group.value === 'all' || card.dataset.group === group.value) &&
+            (kind.value === 'all' || card.dataset.kind === kind.value) &&
+            (!q || card.textContent.toLocaleLowerCase('vi').includes(q));
+          card.hidden = !show;
+          if (show) count++;
+        }
+        visibleCount.textContent = `${count}/${cards.length} mục đang hiện`;
+        empty.style.display = count ? 'none' : 'block';
+      }
+      [search, group, kind].forEach(el => el.addEventListener(el === search ? 'input' : 'change', filter));
+      filter();
+      document.getElementById('export').addEventListener('click', () => {
+        const decisions = Object.fromEntries(cards.map(card => [card.id, {
+          decision: card.querySelector('.decision').value,
+          note: card.querySelector('.note').value
+        }]));
+        const content = JSON.stringify({schemaVersion: 1, report: 'script-deviations-review-2026-12-20', exportedAt: new Date().toISOString(), decisions}, null, 2);
+        const url = URL.createObjectURL(new Blob([content], {type: 'application/json'}));
+        const link = document.createElement('a');
+        link.href = url; link.download = 'wcf-script-deviation-decisions.json'; link.click();
+        setTimeout(() => URL.revokeObjectURL(url), 1000);
+      });
+    })();
+  </script>
+</body>
+</html>
