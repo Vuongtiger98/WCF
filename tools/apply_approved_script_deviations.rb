@@ -22,6 +22,10 @@ class Table
     obj.instance_variable_set(:@raw, raw)
     obj
   end
+
+  def _dump(_depth = -1)
+    @raw
+  end
 end
 
 ROOT = File.expand_path("..", __dir__)
@@ -237,7 +241,10 @@ end
 
 def load_map(id)
   path=File.join(ROOT,format("Data/Map%03d.rvdata2",id))
-  [path,Marshal.load(File.binread(path))]
+  raw=File.binread(path)
+  map=Marshal.load(raw)
+  raise "Unsafe Marshal writer for #{File.basename(path)}" unless Marshal.dump(map)==raw
+  [path,map]
 end
 def list(map,event,page=0)
   map.instance_variable_get(:@events).fetch(event).instance_variable_get(:@pages).fetch(page).instance_variable_get(:@list)

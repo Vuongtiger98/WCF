@@ -23,3 +23,5 @@ Script nguồn thay đổi: `Scripts/Cutscene Group Chat.rb` thêm preset cuộc
 Bốn câu hỏi mua đá trong Map064 được xuống dòng lại theo giới hạn 33 ký tự khi có face; không đổi câu chữ.
 
 Kiểm tra kỹ thuật: cú pháp hai script Ruby hợp lệ; 9 map giữ nguyên tọa độ event, page metadata và tile data so với trước lượt sửa; đủ 16 tổ hợp quà và chỉ một nhánh bộ phá khóa → Kohi bỏ cảnh nhận quà. Thoại ở các event đã chạm không quá bốn dòng hoặc giới hạn 33/40 ký tự. Chat ở tiệm đá mở trước lệnh làm tối/chuyển map. Chưa playtest trực tiếp toàn bộ nhánh trong VX Ace; các trường hợp quan trọng được liệt kê ở `open-issues.md`.
+
+**Vá lỗi 21/12/2026:** Bản test.13 dùng công cụ ghi map thiếu `Table#_dump`, khiến VX Ace báo `dump format error` khi vào map đã sửa. Đã khôi phục chín map từ bản sao trước lượt sửa, bổ sung hàm ghi và áp lại event. Kiểm tra bằng `Game.exe` trong bản thử riêng đã nạp cả chín map; nhánh dao/chảo → Shylvie chạy tới ending. Xem [test.14](releases/0.1.0-test.14.md).
