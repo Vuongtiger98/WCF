@@ -1,5 +1,7 @@
 # Bộ cập nhật game trên Windows
 
+Trạng thái ngày 21/12/2026: đã công bố [bản vá tester **0.1.0-test.14**](https://github.com/Vuongtiger98/WCF/releases/tag/v0.1.0-test.14) từ commit `622ee85f3a46a09430b798041470a8bcfd5ff147`. Bản này sửa dữ liệu map gây `dump format error` khi vào cảnh quà từ Test Hub. Bản test.13 đã chuyển về nháp để updater không phát tiếp; updater trong bản thử test.13 đã nhận diện test.14 và báo chín file cần cập nhật. Cả 31 asset Release đã khớp SHA-256 với build cục bộ; [ghi chú phát hành](releases/0.1.0-test.14.md).
+
 Trạng thái ngày 21/12/2026: đã công bố [bản tester **0.1.0-test.13**](https://github.com/Vuongtiger98/WCF/releases/tag/v0.1.0-test.13) từ commit `09e6e754df948942091da82e25fef84834c624c0`. Bản này đồng bộ thoại các route quà, chat điện thoại và tương tác tiệm đá. Cả 31 asset Release đã khớp SHA-256 với build cục bộ; [ghi chú phát hành](releases/0.1.0-test.13.md).
 
 Trạng thái ngày 15/12/2026: đã công bố [bản tester **0.1.0-test.12**](https://github.com/Vuongtiger98/WCF/releases/tag/v0.1.0-test.12) từ commit `cc7465d126ac56dd6b5ac492cb6ceb6bf9503c3b`. Bản này sửa route mì cay và tăng thời gian chờ kiểm tra bản mới khi mở game. Có 31 asset Release đã khớp SHA-256 với build cục bộ; [ghi chú phát hành](releases/0.1.0-test.12.md). Người dùng bản cũ bỏ lỡ thông báo tự động cần chạy `GameUpdate.bat` một lần để nhận phần sửa.
