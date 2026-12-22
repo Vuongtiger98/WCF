@@ -239,6 +239,170 @@ class Game_Interpreter
     $game_player.set_direction(2)
   end
 
+  # Map038 uses the same parallax for several route pages. Keep the cast in
+  # their existing event slots and move them in the visible scene instead of
+  # jumping between the authored dialogue beats.
+  def wcf_party_walk(id, points, speed = 5)
+    character = id == -1 ? $game_player : $game_map.events[id]
+    return unless character
+    old_through = character.instance_variable_get(:@through)
+    old_speed = character.instance_variable_get(:@move_speed)
+    old_walk = character.instance_variable_get(:@walk_anime)
+    old_fix = character.instance_variable_get(:@direction_fix)
+    character.instance_variable_set(:@through, true)
+    character.instance_variable_set(:@move_speed, speed)
+    character.instance_variable_set(:@walk_anime, true)
+    character.instance_variable_set(:@direction_fix, false)
+    points.each do |tx, ty|
+      while character.x != tx || character.y != ty
+        direction = if character.x < tx then 6
+                    elsif character.x > tx then 4
+                    elsif character.y < ty then 2
+                    else 8 end
+        before = [character.x, character.y]
+        character.move_straight(direction)
+        break if before == [character.x, character.y]
+        Fiber.yield while character.moving?
+      end
+    end
+  ensure
+    if character
+      character.instance_variable_set(:@through, old_through)
+      character.instance_variable_set(:@move_speed, old_speed)
+      character.instance_variable_set(:@walk_anime, old_walk)
+      character.instance_variable_set(:@direction_fix, old_fix)
+    end
+  end
+
+  def wcf_party_meeting_run
+    ms_pro_cam_ignore_player(false)
+    ms_pro_cam_focus_on(-1)
+    wcf_party_walk(-1, [[20, 39], [13, 39]], 5)
+  end
+
+  def wcf_party_snow_exit(x, y)
+    $game_player.moveto(13, 39)
+    $game_player.set_graphic('!$HaiQuy_GiangSinh', 0)
+    ms_pro_cam_ignore_player(true)
+    ms_pro_cam_center_at(13, 37, 24)
+    ms_pro_cam_wait_for_scrolling
+    $game_player.transparent = false
+    ms_pro_cam_ignore_player(false)
+    ms_pro_cam_focus_on(-1)
+    if [x, y] == [21, 34]
+      wcf_party_walk(-1, [[20, 39], [20, 34], [21, 34]], 5)
+    else
+      wcf_party_walk(-1, [[20, 39], [20, y], [x, y]], 5)
+    end
+  end
+
+  def wcf_party_fruit_greeting
+    shylvie = $game_map.events[3]
+    return unless shylvie
+    shylvie.moveto(20, 25)
+    shylvie.set_graphic('$CV_bungtraicay', 0)
+    shylvie.instance_variable_set(:@direction_fix, false)
+    shylvie.set_direction(2)
+    shylvie.transparent = false
+    ms_pro_cam_ignore_player(true)
+    ms_pro_cam_center_at(20, 30, 20)
+    ms_pro_cam_wait_for_scrolling
+    wcf_party_walk(3, [[20, 28]], 4)
+    shylvie.balloon_id = 1
+    $game_player.balloon_id = 1
+    shylvie.jump(0, 0)
+    $game_player.jump(0, 0)
+    22.times { Fiber.yield }
+  end
+
+  def wcf_party_fruit_exit
+    shylvie = $game_map.events[3]
+    shylvie.transparent = true if shylvie
+  end
+
+  def wcf_party_witnesses(x, y)
+    if [x, y] == [30, 16]
+      wcf_party_walk(3, [[29, 19], [29, 17]], 4)
+      wcf_party_walk(4, [[31, 19], [31, 17]], 4)
+    else
+      wcf_party_walk(3, [[20, 37], [20, 35]], 4)
+      wcf_party_walk(4, [[22, 37], [22, 35]], 4)
+    end
+    $game_map.events[3].set_direction(8)
+    $game_map.events[4].set_direction(8)
+  end
+
+  def wcf_party_photo_start
+    shylvie = $game_map.events[3]
+    return unless shylvie
+    wcf_party_walk(3, [[19, 35], [19, 32], [21, 32]], 4)
+    shylvie.set_graphic('$CVchupanh', 0)
+    shylvie.instance_variable_set(:@direction_fix, false)
+    shylvie.set_direction(2)
+    shylvie.instance_variable_set(:@direction_fix, true)
+    shylvie.instance_variable_set(:@step_anime, true)
+  end
+
+  def wcf_party_photo_finish
+    shylvie = $game_map.events[3]
+    return unless shylvie
+    shylvie.instance_variable_set(:@step_anime, false)
+    shylvie.instance_variable_set(:@direction_fix, false)
+    shylvie.set_graphic('$Shylvie_giangsinh', 0)
+    wcf_party_walk(3, [[20, 32], [20, 35]], 4)
+    shylvie.set_direction(8)
+  end
+
+  def wcf_party_post_rescue_reveal(x, y)
+    wcf_snowman_buried_hide
+    $game_player.moveto(x, y)
+    $game_player.set_graphic('!$HaiQuy_GiangSinh', 0)
+    $game_player.transparent = false
+    ms_pro_cam_ignore_player(true)
+    ms_pro_cam_center_at(x, y, 20)
+    ms_pro_cam_wait_for_scrolling
+    $game_map.shadows.set_opacity(0, 24)
+    24.times { Fiber.yield }
+  end
+
+  def wcf_party_guests_enter(x, y)
+    # A diagonal pair at the edge of the rescue group, inside its camera frame.
+    positions = [x, y] == [30, 16] ? [[27, 18], [28, 19]] : [[18, 35], [19, 36]]
+    [[5, '$Leo_giangsinh'], [6, '$Hakasa_GiangSinh']].each_with_index do |(id, graphic), index|
+      guest = $game_map.events[id]
+      next unless guest
+      guest.moveto(*([x, y] == [30, 16] ? [23, 19] : [9, 37]))
+      guest.set_graphic(graphic, 0)
+      guest.instance_variable_set(:@direction_fix, false)
+      guest.transparent = false
+      tx, ty = positions[index]
+      path = [x, y] == [30, 16] ? [[tx, 19], [tx, ty]] : [[tx, 37], [tx, ty]]
+      wcf_party_walk(id, path, 5)
+      guest.set_direction(8)
+    end
+  end
+
+  def wcf_party_guest_laugh(id, stage)
+    guest = $game_map.events[id]
+    return unless guest
+    name = id == 5 ? '$Leo_giangsinh' : '$Hakasa_GiangSinh'
+    guest.set_graphic("#{name}_laugh#{stage}", 0)
+    guest.set_direction(2)
+    guest.instance_variable_set(:@direction_fix, true)
+    guest.instance_variable_set(:@step_anime, true)
+  end
+
+  def wcf_party_guests_reset
+    [[5, '$Leo_giangsinh'], [6, '$Hakasa_GiangSinh']].each do |id, name|
+      guest = $game_map.events[id]
+      next unless guest
+      guest.instance_variable_set(:@step_anime, false)
+      guest.instance_variable_set(:@direction_fix, false)
+      guest.set_graphic(name, 0)
+      guest.set_direction(8)
+    end
+  end
+
   def wcf_wanderer_layer_scene(kind)
     return unless $game_map.map_id == 38
     scene = WCF_WANDERER_LAYER_SCENES[kind.to_sym]

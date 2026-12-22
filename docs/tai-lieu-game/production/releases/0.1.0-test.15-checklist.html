@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WCF · Checklist playtest 0.1.0-test.15</title>
+  <style>
+    :root { font: 15px/1.5 system-ui,"Segoe UI",sans-serif; color:#223048; background:#f2f5fa; }
+    * { box-sizing:border-box; }
+    body { margin:0; }
+    header { padding:28px max(20px,calc((100vw - 1120px)/2)); background:#162238; color:#f6f9ff; }
+    h1 { margin:0 0 8px; font-size:clamp(1.7rem,3vw,2.4rem); line-height:1.18; }
+    header p { max-width:830px; margin:8px 0; color:#dbe6f6; }
+    main { max-width:1160px; margin:auto; padding:22px 20px 48px; }
+    .toolbar,.notice,.case { background:#fff; border:1px solid #d7e0ec; border-radius:12px; }
+    .toolbar { position:sticky; top:0; z-index:3; display:flex; flex-wrap:wrap; align-items:center; gap:12px; padding:12px 16px; box-shadow:0 5px 14px #18304b13; }
+    .toolbar strong { margin-right:auto; }
+    button,select,textarea { font:inherit; }
+    button { padding:8px 12px; border:0; border-radius:7px; background:#225a9d; color:white; font-weight:700; cursor:pointer; }
+    button:hover { background:#174578; }
+    .toolbar select,.case select,.case textarea { border:1px solid #b6c5d8; border-radius:7px; background:white; padding:7px 9px; color:#1d2a3e; }
+    .notice { padding:14px 17px; margin:18px 0; border-left:5px solid #e3a43d; }
+    .notice p { margin:5px 0; }
+    section { scroll-margin-top:85px; }
+    section h2 { margin:27px 0 11px; font-size:1.26rem; }
+    .cases { display:grid; gap:11px; }
+    .case { padding:16px 18px; border-left:5px solid #9aacc2; }
+    .case[data-state="pass"] { border-left-color:#27915e; }
+    .case[data-state="fail"] { border-left-color:#c84d4d; }
+    .case[data-state="skip"] { border-left-color:#c99738; }
+    .head { display:flex; flex-wrap:wrap; align-items:start; gap:10px; }
+    .head h3 { flex:1; min-width:240px; margin:0; font-size:1.04rem; }
+    .id { display:inline-block; margin-right:8px; color:#4d6b91; font:700 .78rem ui-monospace,Consolas,monospace; }
+    .case p { margin:8px 0; }
+    .label { color:#52657e; font-weight:700; }
+    .case label { display:grid; gap:4px; margin-top:11px; font-weight:650; }
+    .case textarea { width:100%; min-height:44px; resize:vertical; font-weight:400; }
+    .ref { color:#64748b; font-size:.86rem; }
+    .ref code { overflow-wrap:anywhere; }
+    footer { max-width:1160px; margin:auto; padding:0 20px 30px; color:#62738b; font-size:.86rem; }
+    @media print { .toolbar button,.toolbar select,.case textarea { display:none; } .toolbar { position:static; box-shadow:none; } .case { break-inside:avoid; } }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Checklist playtest · 0.1.0-test.15</h1>
+    <p>Từ các sai lệch kịch bản được duyệt ngày 20–21/12, bản vá nạp map test.14, đến các cutscene văn phòng Giáng sinh và sprite mới ngày 22/12/2026.</p>
+    <p>Mỗi mục ghi cách vào cảnh và kết quả cần thấy. Chọn <b>Lỗi</b> và ghi tình huống tái hiện nếu khác mong đợi. Trang tự lưu trên trình duyệt này; nút xuất JSON giúp gửi kết quả hoặc chuyển máy.</p>
+  </header>
+  <main>
+    <div class="toolbar">
+      <strong id="progress">Đang tải checklist…</strong>
+      <label>Lọc <select id="filter"><option value="all">Tất cả</option><option value="pending">Chưa thử</option><option value="fail">Có lỗi</option><option value="pass">Đạt</option><option value="skip">Bỏ qua</option></select></label>
+      <button id="export" type="button">Xuất kết quả JSON</button>
+    </div>
+    <div class="notice">
+      <p><b>Cách test:</b> dùng Test Hub để tới checkpoint phù hợp, nhưng hãy chơi hết đoạn chuyển cảnh trước và sau mục đang kiểm tra. Nếu crash, ghi tên route, lựa chọn, bản lưu và thông báo lỗi.</p>
+      <p>GIFT-002 được duyệt <b>giữ nguyên</b>, nên không nằm trong danh sách cần xác nhận sửa. Hai lỗi tương tác Map019/063 trong <code>open-issues.md</code> vẫn là việc riêng, không được ghi nhầm là lỗi mới của bản này.</p>
+    </div>
+    <div id="sections"></div>
+  </main>
+  <footer>Checklist độc lập với tiến độ WonderChristmas QA V4. Dữ liệu chỉ nằm trong trình duyệt đang mở cho tới khi bạn xuất JSON.</footer>
+  <script>
+  'use strict';
+  const groups = [
+    {name:'Ổn định bản vá test.14', cases:[
+      {id:'LOAD-01',title:'Test Hub vào được cảnh tặng quà',where:'Test Hub → một nhánh tặng quà → Map038 E007',do:'Chọn người nhận và đi tiếp qua cảnh trao quà.',expect:'Map nạp được; không xuất hiện “Game_Map line 43: dump format error” hoặc màn hình đen vĩnh viễn.',ref:'Bản vá test.14 · Data/Map038.rvdata2'},
+      {id:'LOAD-02',title:'Các map đã sửa sai lệch vẫn nạp được',where:'Route quà, cửa hàng và hậu truyện',do:'Vào các Map023, 036, 037, 038, 057, 058, 059, 064, 066 bằng các checkpoint tương ứng.',expect:'Không crash khi transfer; có thể tiếp tục hội thoại ở từng map.',ref:'script-deviation-implementation-2026-12-21.md · test.14'}
+    ]},
+    {name:'Quà và thoại đã đối chiếu DOCX', cases:[
+      {id:'GIFT-001',title:'Quà nhận lại đúng theo nhánh',where:'Map038 E007 · các route quà siêu thị',do:'Thử bộ phá khóa, dao/chảo, khăn len và máy pha cà phê với các người nhận; ưu tiên một nhánh có Gundam.',expect:'Người nhận, lời phản ứng và CG món quà Hải Quỳ nhận lại khớp nhau, không lấy hình hoặc thoại của nhánh khác.',ref:'GIFT-001 · Route Bophakhoa/DaovaChao/Khanlen/Mayphacaphe.docx'},
+      {id:'GIFT-003',title:'Cuộc gọi Alpha dùng giao diện điện thoại',where:'Map038 E007 · nhánh có cuộc gọi Alpha C-61',do:'Đi qua thời điểm nhận cuộc gọi rồi kiểm tra lịch sử điện thoại.',expect:'Cuộc gọi hiện bằng giao diện điện thoại mới, có ảnh Alpha; không lộ hộp thoại chat cũ hay mất tin trước.',ref:'GIFT-003 · Map038 E007'},
+      {id:'GIFT-004',title:'Bộ phá khóa tặng Kohi rẽ đúng hậu truyện',where:'Map038 E007 · bộ phá khóa → Kohi',do:'Chạy từ vòng tặng quà tới khi sang cảnh sau.',expect:'Đi thẳng sang trạng thái hậu truyện; không tự chạy cuộc gọi Alpha, cảnh nhận quà hoặc lời tạm biệt của nhánh khác.',ref:'GIFT-004 · Route Bophakhoa.docx'},
+      {id:'GIFT-005',title:'Shylvie mở bộ dao/chảo',where:'Map038 E007 · dao/chảo → Shylvie',do:'Xem trọn cảnh mở quà và tiếp tục tới CG.',expect:'Có phản ứng, lời giải thích và CG Combodaochao đúng lúc; không thiếu câu hoặc giữ CG quá lâu.',ref:'GIFT-005 · Route DaovaChao.docx'},
+      {id:'GIFT-006',title:'Câu Shylvie đáp Kohi trong nhánh Leo',where:'Map038 E007 · dao/chảo → Leo',do:'Đọc đoạn Kohi, Shylvie và Hakase nói về “thảm họa”.',expect:'Shylvie đáp Kohi trước câu hỏi của Hakase; thứ tự thoại tự nhiên.',ref:'GIFT-006 · Route DaovaChao.docx'},
+      {id:'GIFT-007',title:'Hai suy nghĩ khi chuẩn bị quà cho Shylvie',where:'Map037 E001 · cảnh chuẩn bị quà',do:'Theo nhánh chuẩn bị món cho Shylvie tới đoạn Hải Quỳ tự hỏi.',expect:'Có đủ hai câu tự hỏi đã khôi phục, đúng chỗ và không lặp.',ref:'GIFT-007 · Route Bophakhoa.docx'}
+    ]},
+    {name:'Tin nhắn, sách, đá và ending hint', cases:[
+      {id:'ROUTE-001',title:'Ba cửa hàng từ route hỏi Leo',where:'Map057 ma pháp, Map058 cà phê, Map059 vũ khí',do:'Vào từng cửa hàng, xem tin công bố người nhận và mở điện thoại sau cutscene.',expect:'Tin chạy trong giao diện điện thoại mới, lưu đúng nhóm; tin cũ vẫn còn và không bị ghi đè.',ref:'ROUTE-001 · NhantinLeo.docx'},
+      {id:'ROUTE-002',title:'Tin nhắn sau khi chọn đá',where:'Map064 · thử các viên đá',do:'Chọn từng đá, đặc biệt kim cương Kohi và Congo Tourmaline, rồi đọc lại chat.',expect:'Đúng người nhận trước khi chuyển cảnh; bốn tin của Shylvie chỉ ở nhánh Congo Tourmaline, không xuất hiện ở nhánh kim cương Kohi.',ref:'ROUTE-002 · NhantinShylvie.docx'},
+      {id:'ROUTE-003',title:'Hai lựa chọn sách Atlantis',where:'Map023 E003 page 4/5',do:'Thử cả sách Ma Vương Cổ Đại và Phép Thuật Dịch Chuyển.',expect:'Chat phù hợp phát và được lưu trước lời kể “Đọc tin nhắn xong…”, không tráo nhánh.',ref:'ROUTE-003 · Xuống Atlantis Mua Sách Phép.docx'},
+      {id:'ROUTE-004',title:'Tặng sách cho Hakase',where:'Map038 E120 · nhánh sách Hakase',do:'Đi từ lời chào tới lúc Hakase hỏi cuốn sách.',expect:'Có lời chào tặng quà, lời xin mở, câu trả lời và câu hỏi của Hakase trước lời giải thích của Hải Quỳ.',ref:'ROUTE-004 · Xuống Atlantis Mua Sách Phép.docx'},
+      {id:'ROUTE-005',title:'Hakase hỏi về Rainbow Fluorite',where:'Map066 E001 · hậu truyện đá',do:'Chơi tới đoạn nói về Rainbow Fluorite.',expect:'Có câu hỏi của Hakase trước phần giải thích tiếp theo.',ref:'ROUTE-005 · NhantinShylvie.docx'},
+      {id:'ROUTE-006',title:'Bốn ending hint của Bully Quỳ',where:'Map036 E001 · hint 18, 25, 26, 28',do:'Chạy hoặc mở checkpoint từng ending hint.',expect:'Đủ ý thoại đã bổ sung; pop message, face và camera không lệch hoặc bị cắt.',ref:'ROUTE-006 · AFTER ENDING HINT.docx'}
+    ]},
+    {name:'Cutscene văn phòng Giáng sinh mới', cases:[
+      {id:'XMAS-01',title:'Hải Quỳ bước vào văn phòng',where:'Map038 · nhánh siêu thị, đá, hỏi Leo',do:'Bắt đầu ngay sau cảnh thức dậy.',expect:'Hải Quỳ hiện ở (9,37), đi tới (20,33); camera theo kịp, không nhảy thẳng vào giữa phòng.',ref:'Common Event 22 · Map038 E001 pages 0/11/14'},
+      {id:'XMAS-02',title:'Shylvie bưng trái cây gặp Hải Quỳ',where:'Map038 E001 page 11 · route hỏi Leo',do:'Xem cuộc gặp trước khi Hải Quỳ vào phòng họp.',expect:'Shylvie đi từ phía trên xuống khoảng (20,28) với đĩa trái cây; hai người có balloon và nhảy bất ngờ; sprite trái cây biến mất khi Hải Quỳ rời đi.',ref:'Graphics/Characters/$CV_bungtraicay.png'},
+      {id:'XMAS-03',title:'Chạy vào phòng họp và sửa mã',where:'Map038 E001 pages 0/11/14',do:'Xem Hải Quỳ chạy từ (20,33) tới cửa (13,39), rồi toàn bộ cảnh ở phòng họp.',expect:'Đường chạy có thể theo dõi, không xuyên đồ vật lộ liễu; cảnh phòng họp, camera zoom và animation coding vẫn như trước.',ref:'Common Events 23–25'},
+      {id:'XMAS-04',title:'Rời phòng họp sau khi văn phòng phủ tuyết',where:'Map038 E001 pages 0/11/14',do:'Xem đoạn sau khi Sierra biến đổi văn phòng.',expect:'Hải Quỳ ra từ (13,39), chạy tới (21,34); camera và ánh sáng không che nhân vật hay nhảy vị trí.',ref:'Map038 E001 · WCF Snowball Rhythm'},
+      {id:'XMAS-05',title:'Kohi và Shylvie chứng kiến cảnh tuyết',where:'Map038 · các nhánh có cảnh cứu tuyết',do:'Xem từ lúc Hải Quỳ bị vùi tới trước CG cười.',expect:'Hai người đi vào vị trí rồi mới hiện CG; sprite Hải Quỳ thường không chồng lên sprite tuyết.',ref:'Map038 E001 pages 0/2/11/14'},
+      {id:'XMAS-06',title:'Shylvie vòng lên chụp ảnh',where:'Map038 · nhánh siêu thị, đá, hỏi Leo',do:'Tiếp tục sau CG Kohi/Shylvie cười tới lúc kéo Hải Quỳ ra.',expect:'CG tắt khi bắt đầu chụp; Shylvie đi từ phía dưới vòng lên trên, quay xuống, lặp animation chụp ảnh tới lời thoại cứu người.',ref:'Graphics/Characters/$CVchupanh.png'},
+      {id:'XMAS-07',title:'Leo/Hakase cười trước khi cứu',where:'Map038 · nhánh siêu thị và đá',do:'Xem đoạn Leo cùng Hakase bước vào khi Hải Quỳ còn trong tuyết.',expect:'Cả hai đi từ lối vào, đứng chéo nhau trong khung hình; laugh1 là cố nhịn, laugh2 là cười phá lên; sau đó mới kéo Hải Quỳ ra.',ref:'Map038 E001 pages 0/14 · bốn sheet laugh'},
+      {id:'XMAS-08',title:'Leo/Hakase cười sau khi cứu',where:'Map038 · nhánh hỏi Leo',do:'Xem đoạn Shylvie đưa ảnh cho Leo và Hakase.',expect:'Cả hai chỉ xuất hiện sau cảnh cứu, nhìn ảnh rồi lần lượt đổi từ laugh1 sang laugh2.',ref:'Map038 E001 page 11'},
+      {id:'XMAS-09',title:'Cảnh mì cay tại vùng tuyết riêng',where:'Map038 · nhánh mì cay',do:'Theo cảnh từ bếp tới khi Kohi/Shylvie kéo Hải Quỳ ra.',expect:'Cảnh tuyết ở (30,16), hai người chứng kiến trước CG; Leo/Hakase đến và cười sau khi cứu. Nhánh này không chạy lại cảnh Sierra trong phòng họp.',ref:'Map038 E001 page 2'},
+      {id:'XMAS-10',title:'Chuyển từ cutscene sang free roam',where:'Map038 · ít nhất một route mỗi nhóm',do:'Kết thúc cảnh chuẩn bị tiệc, đi vào/ra phòng và thử nói chuyện, ném tuyết.',expect:'Hải Quỳ và bốn NPC về đúng vị trí, không còn sprite chụp ảnh/cười hoặc bản sao Hải Quỳ; ánh sáng trở lại và điều khiển bình thường.',ref:'Map038 · wcf_wanderer_restore_free_roam'}
+    ]},
+    {name:'Cập nhật và dữ liệu người chơi', cases:[
+      {id:'UPDATE-01',title:'Tự phát hiện bản test.15',where:'Bản game test.14 đã giải nén',do:'Mở game khi có mạng; nếu bản cũ không thông báo thì đóng game và chạy GameUpdate.bat.',expect:'Nhận diện 0.1.0-test.15, cập nhật xong mở được game và dự án Game.rvproj2.',ref:'gameupdate/Update.ps1 · wcf-update.json'},
+      {id:'UPDATE-02',title:'Giữ tiến độ sau cập nhật',where:'Bản game có save và web app QA V4 đang dùng',do:'Ghi lại save, lịch sử điện thoại và một mục đã test trong web app; cập nhật rồi mở lại.',expect:'Save, tin nhắn, lựa chọn menu và tiến độ QA V4 vẫn còn; không cần chơi mới.',ref:'GameUpdate.bat · WonderChristmas_QA_Offline_V4'},
+      {id:'UPDATE-03',title:'Mở game khi mất mạng',where:'Bản đã cập nhật',do:'Ngắt mạng rồi mở Game.exe.',expect:'Không crash vì kiểm tra phiên bản; vẫn vào game được.',ref:'Startup update'}
+    ]}
+  ];
+  const storageKey='wcf-checklist-test15-20261222';
+  let saved={};
+  try { saved=JSON.parse(localStorage.getItem(storageKey)||'{}')||{}; } catch (_) { saved={}; }
+  const root=document.getElementById('sections');
+  const all=[];
+  function make(tag,cls,text){const el=document.createElement(tag);if(cls)el.className=cls;if(text!==undefined)el.textContent=text;return el;}
+  function persist(){try{localStorage.setItem(storageKey,JSON.stringify(saved));}catch(_){} update();}
+  function update(){
+    const count={pending:0,pass:0,fail:0,skip:0};
+    const filter=document.getElementById('filter').value;
+    all.forEach(({item,el})=>{const state=(saved[item.id]||{}).state||'pending';count[state]++;el.hidden=filter!=='all'&&filter!==state;el.dataset.state=state;});
+    document.getElementById('progress').textContent=`${count.pass} đạt · ${count.fail} lỗi · ${count.pending} chưa thử · ${count.skip} bỏ qua / ${all.length} mục`;
+  }
+  groups.forEach((group,groupIndex)=>{
+    const section=make('section');section.id='group-'+groupIndex;
+    section.append(make('h2','',group.name));const wrap=make('div','cases');
+    group.cases.forEach(item=>{
+      const card=make('article','case');card.id=item.id;
+      const head=make('div','head');const title=make('h3');title.append(make('span','id',item.id),document.createTextNode(item.title));head.append(title);
+      const select=make('select');select.setAttribute('aria-label','Kết quả '+item.id);
+      [['pending','Chưa thử'],['pass','Đạt'],['fail','Có lỗi'],['skip','Bỏ qua']].forEach(([value,label])=>{const opt=make('option','',label);opt.value=value;select.append(opt);});
+      select.value=(saved[item.id]||{}).state||'pending';select.addEventListener('change',()=>{saved[item.id]=Object.assign({},saved[item.id],{state:select.value});persist();});head.append(select);card.append(head);
+      [['Vào cảnh',item.where],['Thao tác',item.do],['Mong đợi',item.expect]].forEach(([label,value])=>{const p=make('p');p.append(make('span','label',label+': '),document.createTextNode(value));card.append(p);});
+      card.append(make('p','ref','Đối chiếu: '+item.ref));
+      const noteLabel=make('label','', 'Ghi chú / cách tái hiện lỗi');const notes=make('textarea');notes.value=(saved[item.id]||{}).note||'';notes.addEventListener('input',()=>{saved[item.id]=Object.assign({},saved[item.id],{note:notes.value});persist();});noteLabel.append(notes);card.append(noteLabel);
+      wrap.append(card);all.push({item,el:card});
+    });section.append(wrap);root.append(section);
+  });
+  document.getElementById('filter').addEventListener('change',update);
+  document.getElementById('export').addEventListener('click',()=>{
+    const result={schemaVersion:1,checklist:'WCF 0.1.0-test.15',exportedAt:new Date().toISOString(),cases:Object.fromEntries(all.map(({item})=>[item.id,{state:(saved[item.id]||{}).state||'pending',note:(saved[item.id]||{}).note||''}]))};
+    const url=URL.createObjectURL(new Blob([JSON.stringify(result,null,2)],{type:'application/json'}));const link=make('a');link.href=url;link.download='wcf-test15-checklist-result.json';document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);
+  });
+  update();
+  </script>
+</body>
+</html>
