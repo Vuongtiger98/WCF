@@ -1,5 +1,7 @@
 # Bộ cập nhật game trên Windows
 
+Trạng thái ngày 22/12/2026: đã công bố [bản tester **0.1.0-test.15**](https://github.com/Vuongtiger98/WCF/releases/tag/v0.1.0-test.15) từ commit `11694b3df77f32dd4486b6e87e7f8a0f210383da`. Bản này thêm sprite và diễn xuất văn phòng Giáng sinh, giảm tốc độ di chuyển; [checklist HTML](https://github.com/Vuongtiger98/WCF/releases/download/v0.1.0-test.15/wcf-test15-checklist.html) bao quát từ các sửa sai lệch kịch bản tới hiện tại. Manifest có `requiresNewGame=false`; 32 asset Release khớp tên, dung lượng và SHA-256 với build sạch; [ghi chú phát hành](releases/0.1.0-test.15.md).
+
 Trạng thái ngày 21/12/2026: đã công bố [bản vá tester **0.1.0-test.14**](https://github.com/Vuongtiger98/WCF/releases/tag/v0.1.0-test.14) từ commit `622ee85f3a46a09430b798041470a8bcfd5ff147`. Bản này sửa dữ liệu map gây `dump format error` khi vào cảnh quà từ Test Hub. Bản test.13 đã chuyển về nháp để updater không phát tiếp; updater trong bản thử test.13 đã nhận diện test.14 và báo chín file cần cập nhật. Cả 31 asset Release đã khớp SHA-256 với build cục bộ; [ghi chú phát hành](releases/0.1.0-test.14.md).
 
 Trạng thái ngày 21/12/2026: đã công bố [bản tester **0.1.0-test.13**](https://github.com/Vuongtiger98/WCF/releases/tag/v0.1.0-test.13) từ commit `09e6e754df948942091da82e25fef84834c624c0`. Bản này đồng bộ thoại các route quà, chat điện thoại và tương tác tiệm đá. Cả 31 asset Release đã khớp SHA-256 với build cục bộ; [ghi chú phát hành](releases/0.1.0-test.13.md).
