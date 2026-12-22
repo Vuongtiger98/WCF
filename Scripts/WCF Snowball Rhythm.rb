@@ -244,27 +244,37 @@ class Game_Interpreter
   # jumping between the authored dialogue beats.
   def wcf_party_walk(id, points, speed = 5)
     character = id == -1 ? $game_player : $game_map.events[id]
-    return unless character
+    return false unless character
     old_through = character.instance_variable_get(:@through)
     old_speed = character.instance_variable_get(:@move_speed)
     old_walk = character.instance_variable_get(:@walk_anime)
     old_fix = character.instance_variable_get(:@direction_fix)
-    character.instance_variable_set(:@through, true)
+    # The Christmas office has blocked tiles outside its walkable floor.
+    # Path Finder checks those tiles only while through is disabled.
+    character.instance_variable_set(:@through, false)
     character.instance_variable_set(:@move_speed, speed)
     character.instance_variable_set(:@walk_anime, true)
     character.instance_variable_set(:@direction_fix, false)
     points.each do |tx, ty|
-      while character.x != tx || character.y != ty
-        direction = if character.x < tx then 6
-                    elsif character.x > tx then 4
-                    elsif character.y < ty then 2
-                    else 8 end
-        before = [character.x, character.y]
-        character.move_straight(direction)
-        break if before == [character.x, character.y]
-        Fiber.yield while character.moving?
+      next if character.x == tx && character.y == ty
+      route = RPG::MoveRoute.new
+      route.repeat = false
+      route.skippable = false
+      route.list = [RPG::MoveCommand.new(45, ["find_path(#{tx},#{ty})"]),
+                    RPG::MoveCommand.new(0)]
+      character.force_move_route(route)
+      frames = 0
+      while character.move_route_forcing || character.moving?
+        Fiber.yield
+        frames += 1
+        if frames >= 600
+          character.process_route_end if character.move_route_forcing
+          return false
+        end
       end
+      return false unless character.x == tx && character.y == ty
     end
+    true
   ensure
     if character
       character.instance_variable_set(:@through, old_through)
@@ -277,7 +287,28 @@ class Game_Interpreter
   def wcf_party_meeting_run
     ms_pro_cam_ignore_player(false)
     ms_pro_cam_focus_on(-1)
-    wcf_party_walk(-1, [[20, 39], [13, 39]], 5)
+    wcf_party_walk(-1, [[13, 39]], 5)
+  end
+
+  def wcf_party_meeting_zoom
+    # Keep Hải Quỳ centered at the bottom doorway, where the standard camera
+    # clamp would otherwise pan back toward the middle of the map.
+    ms_pro_cam_lock_camera
+    from_x = $game_map.display_x
+    from_y = $game_map.display_y
+    target_x = $game_player.real_x + 0.5 - Graphics.width / 64.0
+    target_y = $game_player.real_y + 0.5 - Graphics.height / 64.0
+    map_effects.animate(:@zoom_x, 1.85, 22)
+    map_effects.animate(:@zoom_y, 1.85, 22)
+    22.times do |frame|
+      progress = (frame + 1) / 22.0
+      progress = progress * progress * (3 - 2 * progress)
+      $game_map.instance_variable_set(:@display_x,
+        from_x + (target_x - from_x) * progress)
+      $game_map.instance_variable_set(:@display_y,
+        from_y + (target_y - from_y) * progress)
+      Fiber.yield
+    end
   end
 
   def wcf_party_snow_exit(x, y)
@@ -290,9 +321,9 @@ class Game_Interpreter
     ms_pro_cam_ignore_player(false)
     ms_pro_cam_focus_on(-1)
     if [x, y] == [21, 34]
-      wcf_party_walk(-1, [[20, 39], [20, 34], [21, 34]], 5)
+      wcf_party_walk(-1, [[20, 34], [21, 34]], 5)
     else
-      wcf_party_walk(-1, [[20, 39], [20, y], [x, y]], 5)
+      wcf_party_walk(-1, [[x, y]], 5)
     end
   end
 
@@ -366,17 +397,18 @@ class Game_Interpreter
   end
 
   def wcf_party_guests_enter(x, y)
-    # A diagonal pair at the edge of the rescue group, inside its camera frame.
-    positions = [x, y] == [30, 16] ? [[27, 18], [28, 19]] : [[18, 35], [19, 36]]
+    # Stage each guest beyond the visible rescue frame. They enter the shot
+    # by walking along passable floor tiles rather than appearing beside HQ.
+    positions = [x, y] == [30, 16] ? [[27, 18], [28, 19]] : [[19, 35], [18, 36]]
     [[5, '$Leo_giangsinh'], [6, '$Hakasa_GiangSinh']].each_with_index do |(id, graphic), index|
       guest = $game_map.events[id]
       next unless guest
-      guest.moveto(*([x, y] == [30, 16] ? [23, 19] : [9, 37]))
+      guest.moveto(*([x, y] == [30, 16] ? [25, 24] : [9, 37]))
       guest.set_graphic(graphic, 0)
       guest.instance_variable_set(:@direction_fix, false)
       guest.transparent = false
       tx, ty = positions[index]
-      path = [x, y] == [30, 16] ? [[tx, 19], [tx, ty]] : [[tx, 37], [tx, ty]]
+      path = [x, y] == [30, 16] ? [[tx, ty]] : [[tx, 37], [tx, ty]]
       wcf_party_walk(id, path, 5)
       guest.set_direction(8)
     end

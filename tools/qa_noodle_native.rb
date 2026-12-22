@@ -36,8 +36,8 @@ module NoodleQA
   def self.finish(complete, reason)
     return if @finished
     @finished = true
-    expected = CONFIG[:branch] == 'trust' ? [69, 10, 20, 19, 37, 14, 38, 36] :
-      [69, 10, 20, 37, 14, 38, 36]
+    expected = CONFIG[:branch] == 'trust' ? [69, 10, 20, 19, 37, 38, 14, 38, 36] :
+      [69, 10, 20, 37, 38, 14, 38, 36]
     missing = expected - PrologueQA.maps
     issue('ROUTE_MAP_MISSING', :maps => missing) unless missing.empty?
     issue('WRONG_ENDING_HINT', :expected => 18) unless arrival36 && arrival36[:hint] == 18
@@ -140,6 +140,17 @@ module NoodleQA
   def self.observe(scene)
     return if @finished
     map = $game_map
+    if map.map_id == 14 && !@kitchen_sprite_checked &&
+        $game_variables[51] == 3 && $game_switches[55] &&
+        $game_player.character_name != '' && !$game_player.transparent
+      cook = map.events[25]
+      if cook && cook.character_name != '' && !cook.transparent
+        issue('DUPLICATE_HQ_KITCHEN', :player => $game_player.character_name,
+          :event => cook.character_name)
+      end
+      @kitchen_sprite_checked = true
+      PrologueQA.shot('kitchen_hq_check')
+    end
     if last_map != map.map_id
       self.last_map = map.map_id
       PrologueQA.maps << map.map_id
@@ -171,6 +182,25 @@ module NoodleQA
       row[:layers] = layer_names(map)
       PrologueQA.messages << row
       log('MESSAGE ' + row.inspect)
+      if map.map_id == 14 && row[:event] == 25 && !@kitchen_lit_shot
+        @kitchen_lit_shot = true
+        PrologueQA.shot('kitchen_lit_hq_check')
+      end
+      if map.map_id == 38 && row[:event] == 1 &&
+          row[:text].include?('Leo và Hakase vừa về tới nơi')
+        snowman = map.interpreter.instance_variable_get(:@wcf_snowman_buried_sprite)
+        issue('SNOWMAN_MISSING_WHEN_GUESTS_ARRIVE') unless
+          snowman && !snowman.disposed?
+        issue('PLAYER_VISIBLE_WHILE_BURIED') unless $game_player.transparent
+        PrologueQA.shot('guests_arrive_snowman')
+      elsif map.map_id == 38 && row[:event] == 1 &&
+          row[:text].include?('Kohi và Shylvie kéo tôi ra.')
+        snowman = map.interpreter.instance_variable_get(:@wcf_snowman_buried_sprite)
+        issue('SNOWMAN_STILL_VISIBLE_AFTER_RESCUE') if
+          snowman && !snowman.disposed?
+        issue('PLAYER_HIDDEN_AFTER_RESCUE') if $game_player.transparent
+        PrologueQA.shot('rescue_revealed')
+      end
       PrologueQA.shot('snow_rescue_cg') if map.map_id == 38 &&
         row[:event] == 1 && [26, 33].include?(row[:command])
       x, y, w, h = row[:window]
@@ -235,6 +265,15 @@ module NoodleQA
       write('messages.marshal', PrologueQA.messages)
     end
     finish(false, 'Logical frame limit') if PrologueQA.frame > 120000
+  end
+end
+
+class Game_Interpreter
+  alias noodle_qa_party_walk wcf_party_walk
+  def wcf_party_walk(id, points, speed = 5)
+    result = noodle_qa_party_walk(id, points, speed)
+    NoodleQA.issue('PARTY_WALK_FAILED', :actor => id, :target => points) unless result
+    result
   end
 end
 

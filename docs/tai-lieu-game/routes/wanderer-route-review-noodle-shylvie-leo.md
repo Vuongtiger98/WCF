@@ -6,11 +6,13 @@ Tài liệu này ghi lại cấu trúc đã được kiểm tra trong dữ liệ
 
 ## Route mì cay cho Leo
 
-Luồng chính: Map10 (Trong xe buýt) → Map20 (Quán mì cay) → lựa chọn tin tưởng Aira đi qua Map19 (Siêu thị), hoặc tự mua mì mang về → Map37 (phân nhánh chuẩn bị mì cay trước đây ở Map47) → Map14 (Nhà bếp Văn phòng Wanderer) → Map38 (Văn phòng Wanderer Giáng sinh) → Map36 (Ending hint).
+Luồng chính: Map10 (Trong xe buýt) → Map20 (Quán mì cay) → lựa chọn tin tưởng Aira đi qua Map19 (Siêu thị), hoặc tự mua mì mang về → Map37 (phân nhánh chuẩn bị mì cay trước đây ở Map47) → Map38 (gặp Shylvie trong văn phòng thường) → Map14 (gọi Sierra và nấu trong bếp) → Map38 (ra từ cửa bếp, bị tuyết vùi, mở tiệc) → Map36 (Ending hint).
 
 Map20, phân nhánh mì cay trên Map37 và cảnh nấu ăn ở Map14 dùng KUL cho chuyển sáng/tối. Camera lần lượt tập trung vào Hải Quỳ ở quán, cảnh chuẩn bị cạnh giường và khu vực nấu ăn. Cảnh ngủ chuyển qua `HQ_Room_Sleep`, ẩn sprite trong lúc nhân vật được vẽ trực tiếp trên parallax, rồi trở về phòng thường trước thoại thức dậy.
 
 Map38 có phần chuẩn bị tiệc, CG6 hoặc CG7 tùy trạng thái Hải Quỳ, sau đó cho người chơi tự do khám phá văn phòng, vào các phòng riêng, nhà bếp, phòng họp và phòng chế tạo. Người chơi có thể mời Shylvie, Kohi, Leo hoặc Hakase chơi minigame ném tuyết. Chọn tiếp tục với Leo mới chạy cảnh trao mì cay, bình Sting 20 lít dạng placeholder, phần trao quà còn lại, cập nhật Gallery và ending hint.
+
+Trong cảnh Hải Quỳ ra khỏi bếp và bị tuyết vùi, chỉ player hiển thị ở bếp; event nấu mì không có sprite riêng. Shylvie, Kohi, Leo và Hakase bắt đầu di chuyển từ ngoài khung camera. Leo và Hakase tới và cười khi Hải Quỳ còn mắc kẹt; Kohi và Shylvie kéo Hải Quỳ ra sau đó, rồi mới chuyển sang animation dọn tiệc.
 
 ## Route hỏi Leo
 
